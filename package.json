@@ -1,0 +1,12 @@
+{
+  "name": "@cleartoolhub/woodworking-code-and-material-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Verified residential building codes (US/CA/UK/AU/NZ), deck joist span tables, and lumber/sheet-goods MOE mechanics data powering CutBlueprint.",
+  "homepage": "https://cut.cleartoolhub.com",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node scripts/validate.mjs"
+  }
+}

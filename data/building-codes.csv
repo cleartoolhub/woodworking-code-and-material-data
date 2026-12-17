@@ -1,0 +1,34 @@
+id,country,region,codeStandard,unitSystem,stairMaxRiseIn,stairMinRunIn,stairMinWidthIn,stairMinThroatIn,guardrailHeightIn,guardrailThresholdHeightIn,frostDepthIn,deckLiveLoadPsf,rafterMaxNotchRatio,sourceRef
+us-irc-2024,US,United States (IRC 2021/2024 Baseline),"IRC 2021/2024 R311.7, R312 & R507",imperial,7.75,10,36,3.5,36,30,36,40,0.3333,"2021/2024 International Residential Code (IRC) R311.7, R312.1, R507.5, R507.6, R802.7.1"
+us-ny,US,"New York, USA",2020/2025 Residential Code of NY State (IRC),imperial,7.75,10,36,3.5,36,30,48,40,0.3333,"RCNYS R311.7, R403.1.4 & R507 (48 in frost depth typical upstate/Hudson Valley)"
+us-mi,US,"Michigan, USA",Michigan Residential Code (MRC / IRC),imperial,7.75,10,36,3.5,36,30,42,40,0.3333,Michigan Residential Code R311.7 & R403.1.4.1 (42 in frost depth statewide minimum)
+us-mn,US,"Minnesota, USA",2020 Minnesota Residential Code (IRC + Snow Amendments),imperial,7.75,10,36,3.5,36,30,60,50,0.3333,Minnesota Rules Chapter 1309 R301.2 & R403.1.4 (60 in frost depth Northern / 42 in Metro)
+us-il,US,"Illinois, USA",Illinois Local AHJ / IRC 2021,imperial,7.75,10,36,3.5,36,30,42,40,0.3333,IRC 2021 R311.7 & R507; Chicagoland & Northern Illinois 42 in frost line standard
+us-co,US,"Colorado, USA",Colorado Local AHJ / IRC 2021,imperial,7.75,10,36,3.5,36,30,36,40,0.3333,IRC 2021 R311.7 & R507; Front Range 36 in frost depth (Denver / Boulder / Colorado Springs)
+us-tx,US,"Texas, USA",Texas Municipal IRC 2021,imperial,7.75,10,36,3.5,36,30,12,40,0.3333,IRC 2021 R311.7 & R507; Texas 12 in minimum footing depth (expansive clay soils)
+us-ca,US,"California, USA",2022 California Residential Code (CRC Title 24 Part 2.5),imperial,7.75,10,36,3.5,42,30,12,40,0.3333,"2022 California Residential Code R311.7, R312.1.2 (42 in guard height) & R507"
+us-fl,US,"Florida, USA",8th Edition (2023) Florida Building Code - Residential,imperial,7.75,10,36,3.5,36,30,12,40,0.3333,"2023 FBC Residential R311.7, R507 & High-Velocity Hurricane Zone (HVHZ) uplift rules"
+us-wa,US,"Washington, USA",2021 Washington State Residential Code (WSRC),imperial,7.75,10,36,3.5,36,30,18,40,0.3333,2021 WSRC R311.7 & R507 (Puget Sound 18 in frost depth)
+us-pa,US,"Pennsylvania, USA",Pennsylvania UCC (IRC 2018/2021),imperial,7.75,10,36,3.5,36,30,36,40,0.3333,"PA Uniform Construction Code R311.7, R403.1.4 & R507 (36 in frost baseline)"
+us-oh,US,"Ohio, USA",2019/2024 Residential Code of Ohio (RCO),imperial,7.75,10,36,3.5,36,30,36,40,0.3333,"Residential Code of Ohio R311.7, R403.1.4 & R507 (32-36 in frost line)"
+us-ma,US,"Massachusetts, USA",Massachusetts 780 CMR 10th Edition (IRC 2021),imperial,7.75,10,36,3.5,36,30,48,40,0.3333,780 CMR Massachusetts Residential Code R311.7 & R403.1.4 (48 in frost depth)
+us-nj,US,"New Jersey, USA",New Jersey UCC Residential Subcode (IRC 2021),imperial,7.75,10,36,3.5,36,30,36,40,0.3333,NJ UCC N.J.A.C. 5:23 / IRC 2021 (30-36 in frost line)
+us-va,US,"Virginia, USA",2021 Virginia Residential Code (USBC / VRC),imperial,7.75,10,36,3.5,36,30,24,40,0.3333,2021 Virginia USBC Part I R311.7 & R507 (24 in typical Central/Northern VA frost line)
+us-nc,US,"North Carolina, USA",2018/2024 North Carolina Residential Code (NCRC),imperial,7.75,10,36,3.5,36,30,18,40,0.3333,NC Residential Code Appendix M (Wood Decks) & R311.7 (12-18 in Piedmont frost depth)
+us-ga,US,"Georgia, USA",Georgia State Minimum Standard IRC + Amendments,imperial,7.75,10,36,3.5,36,30,12,40,0.3333,Georgia DCA IRC Residential Deck Prescriptive Amendments (12 in frost depth)
+us-az,US,"Arizona, USA",Arizona Local AHJ / IRC 2021,imperial,7.75,10,36,3.5,36,30,12,40,0.3333,IRC 2021 R311.7 & R507; Phoenix/Tucson 12 in minimum footing depth
+us-or,US,"Oregon, USA",2023 Oregon Residential Specialty Code (ORSC),imperial,7.75,10,36,3.5,36,30,18,40,0.3333,2023 ORSC R311.7 & R507 (Willamette Valley 18 in frost depth)
+us-wi,US,"Wisconsin, USA",Wisconsin Uniform Dwelling Code (SPS 321),imperial,7.75,10,36,3.5,36,30,48,45,0.3333,Wisconsin UDC SPS 321.04 & 321.225 (48 in frost line statewide)
+us-mo,US,"Missouri, USA",Missouri Local AHJ / IRC 2021,imperial,7.75,10,36,3.5,36,30,30,40,0.3333,IRC 2021 R311.7 & R507; St. Louis & Kansas City 30-36 in frost depth
+us-tn,US,"Tennessee, USA",Tennessee State IRC 2018/2021,imperial,7.75,10,36,3.5,36,30,18,40,0.3333,IRC 2018/2021 R311.7 & R507 (12-18 in frost depth)
+us-in,US,"Indiana, USA",2020 Indiana Residential Code (675 IAC 14-4.4),imperial,7.75,10,36,3.5,36,30,36,40,0.3333,2020 Indiana Residential Code R311.7 & R403.1.4 (36 in Northern / 30 in Central / 24 in Southern)
+us-md,US,"Maryland, USA",Maryland Building Performance Standards (IRC 2021),imperial,7.75,10,36,3.5,36,30,30,40,0.3333,MD MBPS / IRC 2021 R311.7 & R507 (30 in frost depth typical)
+us-ct,US,"Connecticut, USA",2022 Connecticut State Building Code (IRC 2021),imperial,7.75,10,36,3.5,36,30,42,40,0.3333,2022 CT State Building Code R311.7 & R403.1.4 (42 in frost depth statewide)
+us-ut,US,"Utah, USA",2021 IRC with Utah State Amendments,imperial,7.75,10,36,3.5,36,30,30,40,0.3333,Utah Construction Codes Title 15A / IRC 2021 (30 in Wasatch Front frost depth)
+ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",Ontario Building Code (OBC Part 9.8 & SB-7),imperial,7.874,10.039,33.86,3.543,36,23.62,48,40,0.3333,"Ontario Building Code Part 9.8 (Stairs), Part 9.23 & Supplementary Standard SB-7 (Guards)"
+ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",2024 BC Building Code (Part 9.8 & 9.23),imperial,7.874,10.039,33.86,3.543,36,23.62,24,40,0.3333,2024 British Columbia Building Code Part 9.8 & CSA O86 Span Tables
+ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",National Building Code 2023 Alberta Edition (Part 9),imperial,7.874,10.039,33.86,3.543,36,23.62,60,42,0.3333,National Building Code 2023 Alberta Edition (NBC-AE) Part 9.8 & 9.23
+ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",Nova Scotia Building Code (NBC 2020 Part 9),imperial,7.874,10.039,33.86,3.543,36,23.62,48,45,0.3333,Nova Scotia Building Code Regulations (NBC 2020 Part 9.8 & 9.12 frost 1.2 m)
+uk-part-k,UK,United Kingdom (Approved Document K),UK Building Regulations Approved Document K (Private Stair) & BS EN 338,metric,8.661,8.661,31.5,3.543,35.43,23.62,18,31.3,0.3333,"HM Government Approved Document K Table 1.1 (2013/2022), BS EN 338 (C16/C24) & TDUK/TRADA Span Tables"
+au-ncc,AU,Australia (NCC 2022 / AS 1684),NCC 2022 Housing Provisions Part 11.2 & 11.3 / AS 1684,metric,7.48,9.449,35.43,3.543,39.37,39.37,12,41.8,0.3333,"Australian NCC 2022 Part 11.2 (Stairways), Part 11.3 (Barriers) & AS 1684 Timber Framing Code (MGP10/MGP12/F7)"
+nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),NZBC Clause D1/AS1 & F4/AS1 / NZS 3604:2011,metric,7.48,11.024,35.43,3.543,39.37,39.37,18,41.8,0.3333,"New Zealand Building Code Clause D1/AS1, Clause F4/AS1 & NZS 3604:2011 Table 7.1 (SG8 2.0 kPa)"

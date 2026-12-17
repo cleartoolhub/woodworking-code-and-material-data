@@ -1,0 +1,1981 @@
+id,jurisdictionId,country,region,speciesGroup,lumberSize,spacingOcIn,maxSpanFt,maxSpanM
+us-irc-2024__syp__2x6__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x6,12,9.92,3.024
+us-irc-2024__syp__2x6__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x6,16,9,2.743
+us-irc-2024__syp__2x6__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x6,24,7.58,2.31
+us-irc-2024__syp__2x8__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x8,12,13.08,3.987
+us-irc-2024__syp__2x8__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x8,16,11.83,3.606
+us-irc-2024__syp__2x8__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x8,24,9.67,2.947
+us-irc-2024__syp__2x10__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x10,12,16.17,4.929
+us-irc-2024__syp__2x10__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x10,16,14,4.267
+us-irc-2024__syp__2x10__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x10,24,11.42,3.481
+us-irc-2024__syp__2x12__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x12,12,18,5.486
+us-irc-2024__syp__2x12__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x12,16,16.5,5.029
+us-irc-2024__syp__2x12__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),syp,2x12,24,13.5,4.115
+us-irc-2024__df__2x6__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x6,12,9.5,2.896
+us-irc-2024__df__2x6__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x6,16,8.33,2.539
+us-irc-2024__df__2x6__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x6,24,6.83,2.082
+us-irc-2024__df__2x8__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x8,12,12.5,3.81
+us-irc-2024__df__2x8__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x8,16,11.08,3.377
+us-irc-2024__df__2x8__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x8,24,9.08,2.768
+us-irc-2024__df__2x10__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x10,12,15.67,4.776
+us-irc-2024__df__2x10__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x10,16,13.58,4.139
+us-irc-2024__df__2x10__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x10,24,11.08,3.377
+us-irc-2024__df__2x12__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x12,12,18,5.486
+us-irc-2024__df__2x12__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x12,16,15.75,4.801
+us-irc-2024__df__2x12__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),df,2x12,24,12.83,3.911
+us-irc-2024__spf__2x6__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x6,12,8.5,2.591
+us-irc-2024__spf__2x6__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x6,16,7.58,2.31
+us-irc-2024__spf__2x6__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x6,24,6.17,1.881
+us-irc-2024__spf__2x8__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x8,12,11.17,3.405
+us-irc-2024__spf__2x8__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x8,16,9.83,2.996
+us-irc-2024__spf__2x8__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x8,24,8,2.438
+us-irc-2024__spf__2x10__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x10,12,13.67,4.167
+us-irc-2024__spf__2x10__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x10,16,11.83,3.606
+us-irc-2024__spf__2x10__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x10,24,9.67,2.947
+us-irc-2024__spf__2x12__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x12,12,15.83,4.825
+us-irc-2024__spf__2x12__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x12,16,13.75,4.191
+us-irc-2024__spf__2x12__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),spf,2x12,24,11.25,3.429
+us-irc-2024__hf__2x6__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x6,12,9,2.743
+us-irc-2024__hf__2x6__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x6,16,8,2.438
+us-irc-2024__hf__2x6__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x6,24,6.5,1.981
+us-irc-2024__hf__2x8__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x8,12,11.83,3.606
+us-irc-2024__hf__2x8__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x8,16,10.5,3.2
+us-irc-2024__hf__2x8__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x8,24,8.58,2.615
+us-irc-2024__hf__2x10__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x10,12,14.75,4.496
+us-irc-2024__hf__2x10__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x10,16,12.83,3.911
+us-irc-2024__hf__2x10__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x10,24,10.42,3.176
+us-irc-2024__hf__2x12__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x12,12,17.08,5.206
+us-irc-2024__hf__2x12__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x12,16,14.83,4.52
+us-irc-2024__hf__2x12__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),hf,2x12,24,12.08,3.682
+us-irc-2024__cedar__2x6__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x6,12,8,2.438
+us-irc-2024__cedar__2x6__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x6,16,7.17,2.185
+us-irc-2024__cedar__2x6__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x6,24,5.83,1.777
+us-irc-2024__cedar__2x8__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x8,12,10.5,3.2
+us-irc-2024__cedar__2x8__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x8,16,9.33,2.844
+us-irc-2024__cedar__2x8__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x8,24,7.58,2.31
+us-irc-2024__cedar__2x10__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x10,12,12.75,3.886
+us-irc-2024__cedar__2x10__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x10,16,11.08,3.377
+us-irc-2024__cedar__2x10__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x10,24,9,2.743
+us-irc-2024__cedar__2x12__12oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x12,12,14.83,4.52
+us-irc-2024__cedar__2x12__16oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x12,16,12.83,3.911
+us-irc-2024__cedar__2x12__24oc,us-irc-2024,US,United States (IRC 2021/2024 Baseline),cedar,2x12,24,10.5,3.2
+us-ny__syp__2x6__12oc,us-ny,US,"New York, USA",syp,2x6,12,9.92,3.024
+us-ny__syp__2x6__16oc,us-ny,US,"New York, USA",syp,2x6,16,9,2.743
+us-ny__syp__2x6__24oc,us-ny,US,"New York, USA",syp,2x6,24,7.58,2.31
+us-ny__syp__2x8__12oc,us-ny,US,"New York, USA",syp,2x8,12,13.08,3.987
+us-ny__syp__2x8__16oc,us-ny,US,"New York, USA",syp,2x8,16,11.83,3.606
+us-ny__syp__2x8__24oc,us-ny,US,"New York, USA",syp,2x8,24,9.67,2.947
+us-ny__syp__2x10__12oc,us-ny,US,"New York, USA",syp,2x10,12,16.17,4.929
+us-ny__syp__2x10__16oc,us-ny,US,"New York, USA",syp,2x10,16,14,4.267
+us-ny__syp__2x10__24oc,us-ny,US,"New York, USA",syp,2x10,24,11.42,3.481
+us-ny__syp__2x12__12oc,us-ny,US,"New York, USA",syp,2x12,12,18,5.486
+us-ny__syp__2x12__16oc,us-ny,US,"New York, USA",syp,2x12,16,16.5,5.029
+us-ny__syp__2x12__24oc,us-ny,US,"New York, USA",syp,2x12,24,13.5,4.115
+us-ny__df__2x6__12oc,us-ny,US,"New York, USA",df,2x6,12,9.5,2.896
+us-ny__df__2x6__16oc,us-ny,US,"New York, USA",df,2x6,16,8.33,2.539
+us-ny__df__2x6__24oc,us-ny,US,"New York, USA",df,2x6,24,6.83,2.082
+us-ny__df__2x8__12oc,us-ny,US,"New York, USA",df,2x8,12,12.5,3.81
+us-ny__df__2x8__16oc,us-ny,US,"New York, USA",df,2x8,16,11.08,3.377
+us-ny__df__2x8__24oc,us-ny,US,"New York, USA",df,2x8,24,9.08,2.768
+us-ny__df__2x10__12oc,us-ny,US,"New York, USA",df,2x10,12,15.67,4.776
+us-ny__df__2x10__16oc,us-ny,US,"New York, USA",df,2x10,16,13.58,4.139
+us-ny__df__2x10__24oc,us-ny,US,"New York, USA",df,2x10,24,11.08,3.377
+us-ny__df__2x12__12oc,us-ny,US,"New York, USA",df,2x12,12,18,5.486
+us-ny__df__2x12__16oc,us-ny,US,"New York, USA",df,2x12,16,15.75,4.801
+us-ny__df__2x12__24oc,us-ny,US,"New York, USA",df,2x12,24,12.83,3.911
+us-ny__spf__2x6__12oc,us-ny,US,"New York, USA",spf,2x6,12,8.5,2.591
+us-ny__spf__2x6__16oc,us-ny,US,"New York, USA",spf,2x6,16,7.58,2.31
+us-ny__spf__2x6__24oc,us-ny,US,"New York, USA",spf,2x6,24,6.17,1.881
+us-ny__spf__2x8__12oc,us-ny,US,"New York, USA",spf,2x8,12,11.17,3.405
+us-ny__spf__2x8__16oc,us-ny,US,"New York, USA",spf,2x8,16,9.83,2.996
+us-ny__spf__2x8__24oc,us-ny,US,"New York, USA",spf,2x8,24,8,2.438
+us-ny__spf__2x10__12oc,us-ny,US,"New York, USA",spf,2x10,12,13.67,4.167
+us-ny__spf__2x10__16oc,us-ny,US,"New York, USA",spf,2x10,16,11.83,3.606
+us-ny__spf__2x10__24oc,us-ny,US,"New York, USA",spf,2x10,24,9.67,2.947
+us-ny__spf__2x12__12oc,us-ny,US,"New York, USA",spf,2x12,12,15.83,4.825
+us-ny__spf__2x12__16oc,us-ny,US,"New York, USA",spf,2x12,16,13.75,4.191
+us-ny__spf__2x12__24oc,us-ny,US,"New York, USA",spf,2x12,24,11.25,3.429
+us-ny__hf__2x6__12oc,us-ny,US,"New York, USA",hf,2x6,12,9,2.743
+us-ny__hf__2x6__16oc,us-ny,US,"New York, USA",hf,2x6,16,8,2.438
+us-ny__hf__2x6__24oc,us-ny,US,"New York, USA",hf,2x6,24,6.5,1.981
+us-ny__hf__2x8__12oc,us-ny,US,"New York, USA",hf,2x8,12,11.83,3.606
+us-ny__hf__2x8__16oc,us-ny,US,"New York, USA",hf,2x8,16,10.5,3.2
+us-ny__hf__2x8__24oc,us-ny,US,"New York, USA",hf,2x8,24,8.58,2.615
+us-ny__hf__2x10__12oc,us-ny,US,"New York, USA",hf,2x10,12,14.75,4.496
+us-ny__hf__2x10__16oc,us-ny,US,"New York, USA",hf,2x10,16,12.83,3.911
+us-ny__hf__2x10__24oc,us-ny,US,"New York, USA",hf,2x10,24,10.42,3.176
+us-ny__hf__2x12__12oc,us-ny,US,"New York, USA",hf,2x12,12,17.08,5.206
+us-ny__hf__2x12__16oc,us-ny,US,"New York, USA",hf,2x12,16,14.83,4.52
+us-ny__hf__2x12__24oc,us-ny,US,"New York, USA",hf,2x12,24,12.08,3.682
+us-ny__cedar__2x6__12oc,us-ny,US,"New York, USA",cedar,2x6,12,8,2.438
+us-ny__cedar__2x6__16oc,us-ny,US,"New York, USA",cedar,2x6,16,7.17,2.185
+us-ny__cedar__2x6__24oc,us-ny,US,"New York, USA",cedar,2x6,24,5.83,1.777
+us-ny__cedar__2x8__12oc,us-ny,US,"New York, USA",cedar,2x8,12,10.5,3.2
+us-ny__cedar__2x8__16oc,us-ny,US,"New York, USA",cedar,2x8,16,9.33,2.844
+us-ny__cedar__2x8__24oc,us-ny,US,"New York, USA",cedar,2x8,24,7.58,2.31
+us-ny__cedar__2x10__12oc,us-ny,US,"New York, USA",cedar,2x10,12,12.75,3.886
+us-ny__cedar__2x10__16oc,us-ny,US,"New York, USA",cedar,2x10,16,11.08,3.377
+us-ny__cedar__2x10__24oc,us-ny,US,"New York, USA",cedar,2x10,24,9,2.743
+us-ny__cedar__2x12__12oc,us-ny,US,"New York, USA",cedar,2x12,12,14.83,4.52
+us-ny__cedar__2x12__16oc,us-ny,US,"New York, USA",cedar,2x12,16,12.83,3.911
+us-ny__cedar__2x12__24oc,us-ny,US,"New York, USA",cedar,2x12,24,10.5,3.2
+us-mi__syp__2x6__12oc,us-mi,US,"Michigan, USA",syp,2x6,12,9.92,3.024
+us-mi__syp__2x6__16oc,us-mi,US,"Michigan, USA",syp,2x6,16,9,2.743
+us-mi__syp__2x6__24oc,us-mi,US,"Michigan, USA",syp,2x6,24,7.58,2.31
+us-mi__syp__2x8__12oc,us-mi,US,"Michigan, USA",syp,2x8,12,13.08,3.987
+us-mi__syp__2x8__16oc,us-mi,US,"Michigan, USA",syp,2x8,16,11.83,3.606
+us-mi__syp__2x8__24oc,us-mi,US,"Michigan, USA",syp,2x8,24,9.67,2.947
+us-mi__syp__2x10__12oc,us-mi,US,"Michigan, USA",syp,2x10,12,16.17,4.929
+us-mi__syp__2x10__16oc,us-mi,US,"Michigan, USA",syp,2x10,16,14,4.267
+us-mi__syp__2x10__24oc,us-mi,US,"Michigan, USA",syp,2x10,24,11.42,3.481
+us-mi__syp__2x12__12oc,us-mi,US,"Michigan, USA",syp,2x12,12,18,5.486
+us-mi__syp__2x12__16oc,us-mi,US,"Michigan, USA",syp,2x12,16,16.5,5.029
+us-mi__syp__2x12__24oc,us-mi,US,"Michigan, USA",syp,2x12,24,13.5,4.115
+us-mi__df__2x6__12oc,us-mi,US,"Michigan, USA",df,2x6,12,9.5,2.896
+us-mi__df__2x6__16oc,us-mi,US,"Michigan, USA",df,2x6,16,8.33,2.539
+us-mi__df__2x6__24oc,us-mi,US,"Michigan, USA",df,2x6,24,6.83,2.082
+us-mi__df__2x8__12oc,us-mi,US,"Michigan, USA",df,2x8,12,12.5,3.81
+us-mi__df__2x8__16oc,us-mi,US,"Michigan, USA",df,2x8,16,11.08,3.377
+us-mi__df__2x8__24oc,us-mi,US,"Michigan, USA",df,2x8,24,9.08,2.768
+us-mi__df__2x10__12oc,us-mi,US,"Michigan, USA",df,2x10,12,15.67,4.776
+us-mi__df__2x10__16oc,us-mi,US,"Michigan, USA",df,2x10,16,13.58,4.139
+us-mi__df__2x10__24oc,us-mi,US,"Michigan, USA",df,2x10,24,11.08,3.377
+us-mi__df__2x12__12oc,us-mi,US,"Michigan, USA",df,2x12,12,18,5.486
+us-mi__df__2x12__16oc,us-mi,US,"Michigan, USA",df,2x12,16,15.75,4.801
+us-mi__df__2x12__24oc,us-mi,US,"Michigan, USA",df,2x12,24,12.83,3.911
+us-mi__spf__2x6__12oc,us-mi,US,"Michigan, USA",spf,2x6,12,8.5,2.591
+us-mi__spf__2x6__16oc,us-mi,US,"Michigan, USA",spf,2x6,16,7.58,2.31
+us-mi__spf__2x6__24oc,us-mi,US,"Michigan, USA",spf,2x6,24,6.17,1.881
+us-mi__spf__2x8__12oc,us-mi,US,"Michigan, USA",spf,2x8,12,11.17,3.405
+us-mi__spf__2x8__16oc,us-mi,US,"Michigan, USA",spf,2x8,16,9.83,2.996
+us-mi__spf__2x8__24oc,us-mi,US,"Michigan, USA",spf,2x8,24,8,2.438
+us-mi__spf__2x10__12oc,us-mi,US,"Michigan, USA",spf,2x10,12,13.67,4.167
+us-mi__spf__2x10__16oc,us-mi,US,"Michigan, USA",spf,2x10,16,11.83,3.606
+us-mi__spf__2x10__24oc,us-mi,US,"Michigan, USA",spf,2x10,24,9.67,2.947
+us-mi__spf__2x12__12oc,us-mi,US,"Michigan, USA",spf,2x12,12,15.83,4.825
+us-mi__spf__2x12__16oc,us-mi,US,"Michigan, USA",spf,2x12,16,13.75,4.191
+us-mi__spf__2x12__24oc,us-mi,US,"Michigan, USA",spf,2x12,24,11.25,3.429
+us-mi__hf__2x6__12oc,us-mi,US,"Michigan, USA",hf,2x6,12,9,2.743
+us-mi__hf__2x6__16oc,us-mi,US,"Michigan, USA",hf,2x6,16,8,2.438
+us-mi__hf__2x6__24oc,us-mi,US,"Michigan, USA",hf,2x6,24,6.5,1.981
+us-mi__hf__2x8__12oc,us-mi,US,"Michigan, USA",hf,2x8,12,11.83,3.606
+us-mi__hf__2x8__16oc,us-mi,US,"Michigan, USA",hf,2x8,16,10.5,3.2
+us-mi__hf__2x8__24oc,us-mi,US,"Michigan, USA",hf,2x8,24,8.58,2.615
+us-mi__hf__2x10__12oc,us-mi,US,"Michigan, USA",hf,2x10,12,14.75,4.496
+us-mi__hf__2x10__16oc,us-mi,US,"Michigan, USA",hf,2x10,16,12.83,3.911
+us-mi__hf__2x10__24oc,us-mi,US,"Michigan, USA",hf,2x10,24,10.42,3.176
+us-mi__hf__2x12__12oc,us-mi,US,"Michigan, USA",hf,2x12,12,17.08,5.206
+us-mi__hf__2x12__16oc,us-mi,US,"Michigan, USA",hf,2x12,16,14.83,4.52
+us-mi__hf__2x12__24oc,us-mi,US,"Michigan, USA",hf,2x12,24,12.08,3.682
+us-mi__cedar__2x6__12oc,us-mi,US,"Michigan, USA",cedar,2x6,12,8,2.438
+us-mi__cedar__2x6__16oc,us-mi,US,"Michigan, USA",cedar,2x6,16,7.17,2.185
+us-mi__cedar__2x6__24oc,us-mi,US,"Michigan, USA",cedar,2x6,24,5.83,1.777
+us-mi__cedar__2x8__12oc,us-mi,US,"Michigan, USA",cedar,2x8,12,10.5,3.2
+us-mi__cedar__2x8__16oc,us-mi,US,"Michigan, USA",cedar,2x8,16,9.33,2.844
+us-mi__cedar__2x8__24oc,us-mi,US,"Michigan, USA",cedar,2x8,24,7.58,2.31
+us-mi__cedar__2x10__12oc,us-mi,US,"Michigan, USA",cedar,2x10,12,12.75,3.886
+us-mi__cedar__2x10__16oc,us-mi,US,"Michigan, USA",cedar,2x10,16,11.08,3.377
+us-mi__cedar__2x10__24oc,us-mi,US,"Michigan, USA",cedar,2x10,24,9,2.743
+us-mi__cedar__2x12__12oc,us-mi,US,"Michigan, USA",cedar,2x12,12,14.83,4.52
+us-mi__cedar__2x12__16oc,us-mi,US,"Michigan, USA",cedar,2x12,16,12.83,3.911
+us-mi__cedar__2x12__24oc,us-mi,US,"Michigan, USA",cedar,2x12,24,10.5,3.2
+us-mn__syp__2x6__12oc,us-mn,US,"Minnesota, USA",syp,2x6,12,9.13,2.783
+us-mn__syp__2x6__16oc,us-mn,US,"Minnesota, USA",syp,2x6,16,8.28,2.524
+us-mn__syp__2x6__24oc,us-mn,US,"Minnesota, USA",syp,2x6,24,6.97,2.124
+us-mn__syp__2x8__12oc,us-mn,US,"Minnesota, USA",syp,2x8,12,12.03,3.667
+us-mn__syp__2x8__16oc,us-mn,US,"Minnesota, USA",syp,2x8,16,10.88,3.316
+us-mn__syp__2x8__24oc,us-mn,US,"Minnesota, USA",syp,2x8,24,8.9,2.713
+us-mn__syp__2x10__12oc,us-mn,US,"Minnesota, USA",syp,2x10,12,14.88,4.535
+us-mn__syp__2x10__16oc,us-mn,US,"Minnesota, USA",syp,2x10,16,12.88,3.926
+us-mn__syp__2x10__24oc,us-mn,US,"Minnesota, USA",syp,2x10,24,10.51,3.203
+us-mn__syp__2x12__12oc,us-mn,US,"Minnesota, USA",syp,2x12,12,16.56,5.047
+us-mn__syp__2x12__16oc,us-mn,US,"Minnesota, USA",syp,2x12,16,15.18,4.627
+us-mn__syp__2x12__24oc,us-mn,US,"Minnesota, USA",syp,2x12,24,12.42,3.786
+us-mn__df__2x6__12oc,us-mn,US,"Minnesota, USA",df,2x6,12,8.74,2.664
+us-mn__df__2x6__16oc,us-mn,US,"Minnesota, USA",df,2x6,16,7.66,2.335
+us-mn__df__2x6__24oc,us-mn,US,"Minnesota, USA",df,2x6,24,6.28,1.914
+us-mn__df__2x8__12oc,us-mn,US,"Minnesota, USA",df,2x8,12,11.5,3.505
+us-mn__df__2x8__16oc,us-mn,US,"Minnesota, USA",df,2x8,16,10.19,3.106
+us-mn__df__2x8__24oc,us-mn,US,"Minnesota, USA",df,2x8,24,8.35,2.545
+us-mn__df__2x10__12oc,us-mn,US,"Minnesota, USA",df,2x10,12,14.42,4.395
+us-mn__df__2x10__16oc,us-mn,US,"Minnesota, USA",df,2x10,16,12.49,3.807
+us-mn__df__2x10__24oc,us-mn,US,"Minnesota, USA",df,2x10,24,10.19,3.106
+us-mn__df__2x12__12oc,us-mn,US,"Minnesota, USA",df,2x12,12,16.56,5.047
+us-mn__df__2x12__16oc,us-mn,US,"Minnesota, USA",df,2x12,16,14.49,4.417
+us-mn__df__2x12__24oc,us-mn,US,"Minnesota, USA",df,2x12,24,11.8,3.597
+us-mn__spf__2x6__12oc,us-mn,US,"Minnesota, USA",spf,2x6,12,7.82,2.384
+us-mn__spf__2x6__16oc,us-mn,US,"Minnesota, USA",spf,2x6,16,6.97,2.124
+us-mn__spf__2x6__24oc,us-mn,US,"Minnesota, USA",spf,2x6,24,5.68,1.731
+us-mn__spf__2x8__12oc,us-mn,US,"Minnesota, USA",spf,2x8,12,10.28,3.133
+us-mn__spf__2x8__16oc,us-mn,US,"Minnesota, USA",spf,2x8,16,9.04,2.755
+us-mn__spf__2x8__24oc,us-mn,US,"Minnesota, USA",spf,2x8,24,7.36,2.243
+us-mn__spf__2x10__12oc,us-mn,US,"Minnesota, USA",spf,2x10,12,12.58,3.834
+us-mn__spf__2x10__16oc,us-mn,US,"Minnesota, USA",spf,2x10,16,10.88,3.316
+us-mn__spf__2x10__24oc,us-mn,US,"Minnesota, USA",spf,2x10,24,8.9,2.713
+us-mn__spf__2x12__12oc,us-mn,US,"Minnesota, USA",spf,2x12,12,14.56,4.438
+us-mn__spf__2x12__16oc,us-mn,US,"Minnesota, USA",spf,2x12,16,12.65,3.856
+us-mn__spf__2x12__24oc,us-mn,US,"Minnesota, USA",spf,2x12,24,10.35,3.155
+us-mn__hf__2x6__12oc,us-mn,US,"Minnesota, USA",hf,2x6,12,8.28,2.524
+us-mn__hf__2x6__16oc,us-mn,US,"Minnesota, USA",hf,2x6,16,7.36,2.243
+us-mn__hf__2x6__24oc,us-mn,US,"Minnesota, USA",hf,2x6,24,5.98,1.823
+us-mn__hf__2x8__12oc,us-mn,US,"Minnesota, USA",hf,2x8,12,10.88,3.316
+us-mn__hf__2x8__16oc,us-mn,US,"Minnesota, USA",hf,2x8,16,9.66,2.944
+us-mn__hf__2x8__24oc,us-mn,US,"Minnesota, USA",hf,2x8,24,7.89,2.405
+us-mn__hf__2x10__12oc,us-mn,US,"Minnesota, USA",hf,2x10,12,13.57,4.136
+us-mn__hf__2x10__16oc,us-mn,US,"Minnesota, USA",hf,2x10,16,11.8,3.597
+us-mn__hf__2x10__24oc,us-mn,US,"Minnesota, USA",hf,2x10,24,9.59,2.923
+us-mn__hf__2x12__12oc,us-mn,US,"Minnesota, USA",hf,2x12,12,15.71,4.788
+us-mn__hf__2x12__16oc,us-mn,US,"Minnesota, USA",hf,2x12,16,13.64,4.157
+us-mn__hf__2x12__24oc,us-mn,US,"Minnesota, USA",hf,2x12,24,11.11,3.386
+us-mn__cedar__2x6__12oc,us-mn,US,"Minnesota, USA",cedar,2x6,12,7.36,2.243
+us-mn__cedar__2x6__16oc,us-mn,US,"Minnesota, USA",cedar,2x6,16,6.6,2.012
+us-mn__cedar__2x6__24oc,us-mn,US,"Minnesota, USA",cedar,2x6,24,5.36,1.634
+us-mn__cedar__2x8__12oc,us-mn,US,"Minnesota, USA",cedar,2x8,12,9.66,2.944
+us-mn__cedar__2x8__16oc,us-mn,US,"Minnesota, USA",cedar,2x8,16,8.58,2.615
+us-mn__cedar__2x8__24oc,us-mn,US,"Minnesota, USA",cedar,2x8,24,6.97,2.124
+us-mn__cedar__2x10__12oc,us-mn,US,"Minnesota, USA",cedar,2x10,12,11.73,3.575
+us-mn__cedar__2x10__16oc,us-mn,US,"Minnesota, USA",cedar,2x10,16,10.19,3.106
+us-mn__cedar__2x10__24oc,us-mn,US,"Minnesota, USA",cedar,2x10,24,8.28,2.524
+us-mn__cedar__2x12__12oc,us-mn,US,"Minnesota, USA",cedar,2x12,12,13.64,4.157
+us-mn__cedar__2x12__16oc,us-mn,US,"Minnesota, USA",cedar,2x12,16,11.8,3.597
+us-mn__cedar__2x12__24oc,us-mn,US,"Minnesota, USA",cedar,2x12,24,9.66,2.944
+us-il__syp__2x6__12oc,us-il,US,"Illinois, USA",syp,2x6,12,9.92,3.024
+us-il__syp__2x6__16oc,us-il,US,"Illinois, USA",syp,2x6,16,9,2.743
+us-il__syp__2x6__24oc,us-il,US,"Illinois, USA",syp,2x6,24,7.58,2.31
+us-il__syp__2x8__12oc,us-il,US,"Illinois, USA",syp,2x8,12,13.08,3.987
+us-il__syp__2x8__16oc,us-il,US,"Illinois, USA",syp,2x8,16,11.83,3.606
+us-il__syp__2x8__24oc,us-il,US,"Illinois, USA",syp,2x8,24,9.67,2.947
+us-il__syp__2x10__12oc,us-il,US,"Illinois, USA",syp,2x10,12,16.17,4.929
+us-il__syp__2x10__16oc,us-il,US,"Illinois, USA",syp,2x10,16,14,4.267
+us-il__syp__2x10__24oc,us-il,US,"Illinois, USA",syp,2x10,24,11.42,3.481
+us-il__syp__2x12__12oc,us-il,US,"Illinois, USA",syp,2x12,12,18,5.486
+us-il__syp__2x12__16oc,us-il,US,"Illinois, USA",syp,2x12,16,16.5,5.029
+us-il__syp__2x12__24oc,us-il,US,"Illinois, USA",syp,2x12,24,13.5,4.115
+us-il__df__2x6__12oc,us-il,US,"Illinois, USA",df,2x6,12,9.5,2.896
+us-il__df__2x6__16oc,us-il,US,"Illinois, USA",df,2x6,16,8.33,2.539
+us-il__df__2x6__24oc,us-il,US,"Illinois, USA",df,2x6,24,6.83,2.082
+us-il__df__2x8__12oc,us-il,US,"Illinois, USA",df,2x8,12,12.5,3.81
+us-il__df__2x8__16oc,us-il,US,"Illinois, USA",df,2x8,16,11.08,3.377
+us-il__df__2x8__24oc,us-il,US,"Illinois, USA",df,2x8,24,9.08,2.768
+us-il__df__2x10__12oc,us-il,US,"Illinois, USA",df,2x10,12,15.67,4.776
+us-il__df__2x10__16oc,us-il,US,"Illinois, USA",df,2x10,16,13.58,4.139
+us-il__df__2x10__24oc,us-il,US,"Illinois, USA",df,2x10,24,11.08,3.377
+us-il__df__2x12__12oc,us-il,US,"Illinois, USA",df,2x12,12,18,5.486
+us-il__df__2x12__16oc,us-il,US,"Illinois, USA",df,2x12,16,15.75,4.801
+us-il__df__2x12__24oc,us-il,US,"Illinois, USA",df,2x12,24,12.83,3.911
+us-il__spf__2x6__12oc,us-il,US,"Illinois, USA",spf,2x6,12,8.5,2.591
+us-il__spf__2x6__16oc,us-il,US,"Illinois, USA",spf,2x6,16,7.58,2.31
+us-il__spf__2x6__24oc,us-il,US,"Illinois, USA",spf,2x6,24,6.17,1.881
+us-il__spf__2x8__12oc,us-il,US,"Illinois, USA",spf,2x8,12,11.17,3.405
+us-il__spf__2x8__16oc,us-il,US,"Illinois, USA",spf,2x8,16,9.83,2.996
+us-il__spf__2x8__24oc,us-il,US,"Illinois, USA",spf,2x8,24,8,2.438
+us-il__spf__2x10__12oc,us-il,US,"Illinois, USA",spf,2x10,12,13.67,4.167
+us-il__spf__2x10__16oc,us-il,US,"Illinois, USA",spf,2x10,16,11.83,3.606
+us-il__spf__2x10__24oc,us-il,US,"Illinois, USA",spf,2x10,24,9.67,2.947
+us-il__spf__2x12__12oc,us-il,US,"Illinois, USA",spf,2x12,12,15.83,4.825
+us-il__spf__2x12__16oc,us-il,US,"Illinois, USA",spf,2x12,16,13.75,4.191
+us-il__spf__2x12__24oc,us-il,US,"Illinois, USA",spf,2x12,24,11.25,3.429
+us-il__hf__2x6__12oc,us-il,US,"Illinois, USA",hf,2x6,12,9,2.743
+us-il__hf__2x6__16oc,us-il,US,"Illinois, USA",hf,2x6,16,8,2.438
+us-il__hf__2x6__24oc,us-il,US,"Illinois, USA",hf,2x6,24,6.5,1.981
+us-il__hf__2x8__12oc,us-il,US,"Illinois, USA",hf,2x8,12,11.83,3.606
+us-il__hf__2x8__16oc,us-il,US,"Illinois, USA",hf,2x8,16,10.5,3.2
+us-il__hf__2x8__24oc,us-il,US,"Illinois, USA",hf,2x8,24,8.58,2.615
+us-il__hf__2x10__12oc,us-il,US,"Illinois, USA",hf,2x10,12,14.75,4.496
+us-il__hf__2x10__16oc,us-il,US,"Illinois, USA",hf,2x10,16,12.83,3.911
+us-il__hf__2x10__24oc,us-il,US,"Illinois, USA",hf,2x10,24,10.42,3.176
+us-il__hf__2x12__12oc,us-il,US,"Illinois, USA",hf,2x12,12,17.08,5.206
+us-il__hf__2x12__16oc,us-il,US,"Illinois, USA",hf,2x12,16,14.83,4.52
+us-il__hf__2x12__24oc,us-il,US,"Illinois, USA",hf,2x12,24,12.08,3.682
+us-il__cedar__2x6__12oc,us-il,US,"Illinois, USA",cedar,2x6,12,8,2.438
+us-il__cedar__2x6__16oc,us-il,US,"Illinois, USA",cedar,2x6,16,7.17,2.185
+us-il__cedar__2x6__24oc,us-il,US,"Illinois, USA",cedar,2x6,24,5.83,1.777
+us-il__cedar__2x8__12oc,us-il,US,"Illinois, USA",cedar,2x8,12,10.5,3.2
+us-il__cedar__2x8__16oc,us-il,US,"Illinois, USA",cedar,2x8,16,9.33,2.844
+us-il__cedar__2x8__24oc,us-il,US,"Illinois, USA",cedar,2x8,24,7.58,2.31
+us-il__cedar__2x10__12oc,us-il,US,"Illinois, USA",cedar,2x10,12,12.75,3.886
+us-il__cedar__2x10__16oc,us-il,US,"Illinois, USA",cedar,2x10,16,11.08,3.377
+us-il__cedar__2x10__24oc,us-il,US,"Illinois, USA",cedar,2x10,24,9,2.743
+us-il__cedar__2x12__12oc,us-il,US,"Illinois, USA",cedar,2x12,12,14.83,4.52
+us-il__cedar__2x12__16oc,us-il,US,"Illinois, USA",cedar,2x12,16,12.83,3.911
+us-il__cedar__2x12__24oc,us-il,US,"Illinois, USA",cedar,2x12,24,10.5,3.2
+us-co__syp__2x6__12oc,us-co,US,"Colorado, USA",syp,2x6,12,9.92,3.024
+us-co__syp__2x6__16oc,us-co,US,"Colorado, USA",syp,2x6,16,9,2.743
+us-co__syp__2x6__24oc,us-co,US,"Colorado, USA",syp,2x6,24,7.58,2.31
+us-co__syp__2x8__12oc,us-co,US,"Colorado, USA",syp,2x8,12,13.08,3.987
+us-co__syp__2x8__16oc,us-co,US,"Colorado, USA",syp,2x8,16,11.83,3.606
+us-co__syp__2x8__24oc,us-co,US,"Colorado, USA",syp,2x8,24,9.67,2.947
+us-co__syp__2x10__12oc,us-co,US,"Colorado, USA",syp,2x10,12,16.17,4.929
+us-co__syp__2x10__16oc,us-co,US,"Colorado, USA",syp,2x10,16,14,4.267
+us-co__syp__2x10__24oc,us-co,US,"Colorado, USA",syp,2x10,24,11.42,3.481
+us-co__syp__2x12__12oc,us-co,US,"Colorado, USA",syp,2x12,12,18,5.486
+us-co__syp__2x12__16oc,us-co,US,"Colorado, USA",syp,2x12,16,16.5,5.029
+us-co__syp__2x12__24oc,us-co,US,"Colorado, USA",syp,2x12,24,13.5,4.115
+us-co__df__2x6__12oc,us-co,US,"Colorado, USA",df,2x6,12,9.5,2.896
+us-co__df__2x6__16oc,us-co,US,"Colorado, USA",df,2x6,16,8.33,2.539
+us-co__df__2x6__24oc,us-co,US,"Colorado, USA",df,2x6,24,6.83,2.082
+us-co__df__2x8__12oc,us-co,US,"Colorado, USA",df,2x8,12,12.5,3.81
+us-co__df__2x8__16oc,us-co,US,"Colorado, USA",df,2x8,16,11.08,3.377
+us-co__df__2x8__24oc,us-co,US,"Colorado, USA",df,2x8,24,9.08,2.768
+us-co__df__2x10__12oc,us-co,US,"Colorado, USA",df,2x10,12,15.67,4.776
+us-co__df__2x10__16oc,us-co,US,"Colorado, USA",df,2x10,16,13.58,4.139
+us-co__df__2x10__24oc,us-co,US,"Colorado, USA",df,2x10,24,11.08,3.377
+us-co__df__2x12__12oc,us-co,US,"Colorado, USA",df,2x12,12,18,5.486
+us-co__df__2x12__16oc,us-co,US,"Colorado, USA",df,2x12,16,15.75,4.801
+us-co__df__2x12__24oc,us-co,US,"Colorado, USA",df,2x12,24,12.83,3.911
+us-co__spf__2x6__12oc,us-co,US,"Colorado, USA",spf,2x6,12,8.5,2.591
+us-co__spf__2x6__16oc,us-co,US,"Colorado, USA",spf,2x6,16,7.58,2.31
+us-co__spf__2x6__24oc,us-co,US,"Colorado, USA",spf,2x6,24,6.17,1.881
+us-co__spf__2x8__12oc,us-co,US,"Colorado, USA",spf,2x8,12,11.17,3.405
+us-co__spf__2x8__16oc,us-co,US,"Colorado, USA",spf,2x8,16,9.83,2.996
+us-co__spf__2x8__24oc,us-co,US,"Colorado, USA",spf,2x8,24,8,2.438
+us-co__spf__2x10__12oc,us-co,US,"Colorado, USA",spf,2x10,12,13.67,4.167
+us-co__spf__2x10__16oc,us-co,US,"Colorado, USA",spf,2x10,16,11.83,3.606
+us-co__spf__2x10__24oc,us-co,US,"Colorado, USA",spf,2x10,24,9.67,2.947
+us-co__spf__2x12__12oc,us-co,US,"Colorado, USA",spf,2x12,12,15.83,4.825
+us-co__spf__2x12__16oc,us-co,US,"Colorado, USA",spf,2x12,16,13.75,4.191
+us-co__spf__2x12__24oc,us-co,US,"Colorado, USA",spf,2x12,24,11.25,3.429
+us-co__hf__2x6__12oc,us-co,US,"Colorado, USA",hf,2x6,12,9,2.743
+us-co__hf__2x6__16oc,us-co,US,"Colorado, USA",hf,2x6,16,8,2.438
+us-co__hf__2x6__24oc,us-co,US,"Colorado, USA",hf,2x6,24,6.5,1.981
+us-co__hf__2x8__12oc,us-co,US,"Colorado, USA",hf,2x8,12,11.83,3.606
+us-co__hf__2x8__16oc,us-co,US,"Colorado, USA",hf,2x8,16,10.5,3.2
+us-co__hf__2x8__24oc,us-co,US,"Colorado, USA",hf,2x8,24,8.58,2.615
+us-co__hf__2x10__12oc,us-co,US,"Colorado, USA",hf,2x10,12,14.75,4.496
+us-co__hf__2x10__16oc,us-co,US,"Colorado, USA",hf,2x10,16,12.83,3.911
+us-co__hf__2x10__24oc,us-co,US,"Colorado, USA",hf,2x10,24,10.42,3.176
+us-co__hf__2x12__12oc,us-co,US,"Colorado, USA",hf,2x12,12,17.08,5.206
+us-co__hf__2x12__16oc,us-co,US,"Colorado, USA",hf,2x12,16,14.83,4.52
+us-co__hf__2x12__24oc,us-co,US,"Colorado, USA",hf,2x12,24,12.08,3.682
+us-co__cedar__2x6__12oc,us-co,US,"Colorado, USA",cedar,2x6,12,8,2.438
+us-co__cedar__2x6__16oc,us-co,US,"Colorado, USA",cedar,2x6,16,7.17,2.185
+us-co__cedar__2x6__24oc,us-co,US,"Colorado, USA",cedar,2x6,24,5.83,1.777
+us-co__cedar__2x8__12oc,us-co,US,"Colorado, USA",cedar,2x8,12,10.5,3.2
+us-co__cedar__2x8__16oc,us-co,US,"Colorado, USA",cedar,2x8,16,9.33,2.844
+us-co__cedar__2x8__24oc,us-co,US,"Colorado, USA",cedar,2x8,24,7.58,2.31
+us-co__cedar__2x10__12oc,us-co,US,"Colorado, USA",cedar,2x10,12,12.75,3.886
+us-co__cedar__2x10__16oc,us-co,US,"Colorado, USA",cedar,2x10,16,11.08,3.377
+us-co__cedar__2x10__24oc,us-co,US,"Colorado, USA",cedar,2x10,24,9,2.743
+us-co__cedar__2x12__12oc,us-co,US,"Colorado, USA",cedar,2x12,12,14.83,4.52
+us-co__cedar__2x12__16oc,us-co,US,"Colorado, USA",cedar,2x12,16,12.83,3.911
+us-co__cedar__2x12__24oc,us-co,US,"Colorado, USA",cedar,2x12,24,10.5,3.2
+us-tx__syp__2x6__12oc,us-tx,US,"Texas, USA",syp,2x6,12,9.92,3.024
+us-tx__syp__2x6__16oc,us-tx,US,"Texas, USA",syp,2x6,16,9,2.743
+us-tx__syp__2x6__24oc,us-tx,US,"Texas, USA",syp,2x6,24,7.58,2.31
+us-tx__syp__2x8__12oc,us-tx,US,"Texas, USA",syp,2x8,12,13.08,3.987
+us-tx__syp__2x8__16oc,us-tx,US,"Texas, USA",syp,2x8,16,11.83,3.606
+us-tx__syp__2x8__24oc,us-tx,US,"Texas, USA",syp,2x8,24,9.67,2.947
+us-tx__syp__2x10__12oc,us-tx,US,"Texas, USA",syp,2x10,12,16.17,4.929
+us-tx__syp__2x10__16oc,us-tx,US,"Texas, USA",syp,2x10,16,14,4.267
+us-tx__syp__2x10__24oc,us-tx,US,"Texas, USA",syp,2x10,24,11.42,3.481
+us-tx__syp__2x12__12oc,us-tx,US,"Texas, USA",syp,2x12,12,18,5.486
+us-tx__syp__2x12__16oc,us-tx,US,"Texas, USA",syp,2x12,16,16.5,5.029
+us-tx__syp__2x12__24oc,us-tx,US,"Texas, USA",syp,2x12,24,13.5,4.115
+us-tx__df__2x6__12oc,us-tx,US,"Texas, USA",df,2x6,12,9.5,2.896
+us-tx__df__2x6__16oc,us-tx,US,"Texas, USA",df,2x6,16,8.33,2.539
+us-tx__df__2x6__24oc,us-tx,US,"Texas, USA",df,2x6,24,6.83,2.082
+us-tx__df__2x8__12oc,us-tx,US,"Texas, USA",df,2x8,12,12.5,3.81
+us-tx__df__2x8__16oc,us-tx,US,"Texas, USA",df,2x8,16,11.08,3.377
+us-tx__df__2x8__24oc,us-tx,US,"Texas, USA",df,2x8,24,9.08,2.768
+us-tx__df__2x10__12oc,us-tx,US,"Texas, USA",df,2x10,12,15.67,4.776
+us-tx__df__2x10__16oc,us-tx,US,"Texas, USA",df,2x10,16,13.58,4.139
+us-tx__df__2x10__24oc,us-tx,US,"Texas, USA",df,2x10,24,11.08,3.377
+us-tx__df__2x12__12oc,us-tx,US,"Texas, USA",df,2x12,12,18,5.486
+us-tx__df__2x12__16oc,us-tx,US,"Texas, USA",df,2x12,16,15.75,4.801
+us-tx__df__2x12__24oc,us-tx,US,"Texas, USA",df,2x12,24,12.83,3.911
+us-tx__spf__2x6__12oc,us-tx,US,"Texas, USA",spf,2x6,12,8.5,2.591
+us-tx__spf__2x6__16oc,us-tx,US,"Texas, USA",spf,2x6,16,7.58,2.31
+us-tx__spf__2x6__24oc,us-tx,US,"Texas, USA",spf,2x6,24,6.17,1.881
+us-tx__spf__2x8__12oc,us-tx,US,"Texas, USA",spf,2x8,12,11.17,3.405
+us-tx__spf__2x8__16oc,us-tx,US,"Texas, USA",spf,2x8,16,9.83,2.996
+us-tx__spf__2x8__24oc,us-tx,US,"Texas, USA",spf,2x8,24,8,2.438
+us-tx__spf__2x10__12oc,us-tx,US,"Texas, USA",spf,2x10,12,13.67,4.167
+us-tx__spf__2x10__16oc,us-tx,US,"Texas, USA",spf,2x10,16,11.83,3.606
+us-tx__spf__2x10__24oc,us-tx,US,"Texas, USA",spf,2x10,24,9.67,2.947
+us-tx__spf__2x12__12oc,us-tx,US,"Texas, USA",spf,2x12,12,15.83,4.825
+us-tx__spf__2x12__16oc,us-tx,US,"Texas, USA",spf,2x12,16,13.75,4.191
+us-tx__spf__2x12__24oc,us-tx,US,"Texas, USA",spf,2x12,24,11.25,3.429
+us-tx__hf__2x6__12oc,us-tx,US,"Texas, USA",hf,2x6,12,9,2.743
+us-tx__hf__2x6__16oc,us-tx,US,"Texas, USA",hf,2x6,16,8,2.438
+us-tx__hf__2x6__24oc,us-tx,US,"Texas, USA",hf,2x6,24,6.5,1.981
+us-tx__hf__2x8__12oc,us-tx,US,"Texas, USA",hf,2x8,12,11.83,3.606
+us-tx__hf__2x8__16oc,us-tx,US,"Texas, USA",hf,2x8,16,10.5,3.2
+us-tx__hf__2x8__24oc,us-tx,US,"Texas, USA",hf,2x8,24,8.58,2.615
+us-tx__hf__2x10__12oc,us-tx,US,"Texas, USA",hf,2x10,12,14.75,4.496
+us-tx__hf__2x10__16oc,us-tx,US,"Texas, USA",hf,2x10,16,12.83,3.911
+us-tx__hf__2x10__24oc,us-tx,US,"Texas, USA",hf,2x10,24,10.42,3.176
+us-tx__hf__2x12__12oc,us-tx,US,"Texas, USA",hf,2x12,12,17.08,5.206
+us-tx__hf__2x12__16oc,us-tx,US,"Texas, USA",hf,2x12,16,14.83,4.52
+us-tx__hf__2x12__24oc,us-tx,US,"Texas, USA",hf,2x12,24,12.08,3.682
+us-tx__cedar__2x6__12oc,us-tx,US,"Texas, USA",cedar,2x6,12,8,2.438
+us-tx__cedar__2x6__16oc,us-tx,US,"Texas, USA",cedar,2x6,16,7.17,2.185
+us-tx__cedar__2x6__24oc,us-tx,US,"Texas, USA",cedar,2x6,24,5.83,1.777
+us-tx__cedar__2x8__12oc,us-tx,US,"Texas, USA",cedar,2x8,12,10.5,3.2
+us-tx__cedar__2x8__16oc,us-tx,US,"Texas, USA",cedar,2x8,16,9.33,2.844
+us-tx__cedar__2x8__24oc,us-tx,US,"Texas, USA",cedar,2x8,24,7.58,2.31
+us-tx__cedar__2x10__12oc,us-tx,US,"Texas, USA",cedar,2x10,12,12.75,3.886
+us-tx__cedar__2x10__16oc,us-tx,US,"Texas, USA",cedar,2x10,16,11.08,3.377
+us-tx__cedar__2x10__24oc,us-tx,US,"Texas, USA",cedar,2x10,24,9,2.743
+us-tx__cedar__2x12__12oc,us-tx,US,"Texas, USA",cedar,2x12,12,14.83,4.52
+us-tx__cedar__2x12__16oc,us-tx,US,"Texas, USA",cedar,2x12,16,12.83,3.911
+us-tx__cedar__2x12__24oc,us-tx,US,"Texas, USA",cedar,2x12,24,10.5,3.2
+us-ca__syp__2x6__12oc,us-ca,US,"California, USA",syp,2x6,12,9.92,3.024
+us-ca__syp__2x6__16oc,us-ca,US,"California, USA",syp,2x6,16,9,2.743
+us-ca__syp__2x6__24oc,us-ca,US,"California, USA",syp,2x6,24,7.58,2.31
+us-ca__syp__2x8__12oc,us-ca,US,"California, USA",syp,2x8,12,13.08,3.987
+us-ca__syp__2x8__16oc,us-ca,US,"California, USA",syp,2x8,16,11.83,3.606
+us-ca__syp__2x8__24oc,us-ca,US,"California, USA",syp,2x8,24,9.67,2.947
+us-ca__syp__2x10__12oc,us-ca,US,"California, USA",syp,2x10,12,16.17,4.929
+us-ca__syp__2x10__16oc,us-ca,US,"California, USA",syp,2x10,16,14,4.267
+us-ca__syp__2x10__24oc,us-ca,US,"California, USA",syp,2x10,24,11.42,3.481
+us-ca__syp__2x12__12oc,us-ca,US,"California, USA",syp,2x12,12,18,5.486
+us-ca__syp__2x12__16oc,us-ca,US,"California, USA",syp,2x12,16,16.5,5.029
+us-ca__syp__2x12__24oc,us-ca,US,"California, USA",syp,2x12,24,13.5,4.115
+us-ca__df__2x6__12oc,us-ca,US,"California, USA",df,2x6,12,9.5,2.896
+us-ca__df__2x6__16oc,us-ca,US,"California, USA",df,2x6,16,8.33,2.539
+us-ca__df__2x6__24oc,us-ca,US,"California, USA",df,2x6,24,6.83,2.082
+us-ca__df__2x8__12oc,us-ca,US,"California, USA",df,2x8,12,12.5,3.81
+us-ca__df__2x8__16oc,us-ca,US,"California, USA",df,2x8,16,11.08,3.377
+us-ca__df__2x8__24oc,us-ca,US,"California, USA",df,2x8,24,9.08,2.768
+us-ca__df__2x10__12oc,us-ca,US,"California, USA",df,2x10,12,15.67,4.776
+us-ca__df__2x10__16oc,us-ca,US,"California, USA",df,2x10,16,13.58,4.139
+us-ca__df__2x10__24oc,us-ca,US,"California, USA",df,2x10,24,11.08,3.377
+us-ca__df__2x12__12oc,us-ca,US,"California, USA",df,2x12,12,18,5.486
+us-ca__df__2x12__16oc,us-ca,US,"California, USA",df,2x12,16,15.75,4.801
+us-ca__df__2x12__24oc,us-ca,US,"California, USA",df,2x12,24,12.83,3.911
+us-ca__spf__2x6__12oc,us-ca,US,"California, USA",spf,2x6,12,8.5,2.591
+us-ca__spf__2x6__16oc,us-ca,US,"California, USA",spf,2x6,16,7.58,2.31
+us-ca__spf__2x6__24oc,us-ca,US,"California, USA",spf,2x6,24,6.17,1.881
+us-ca__spf__2x8__12oc,us-ca,US,"California, USA",spf,2x8,12,11.17,3.405
+us-ca__spf__2x8__16oc,us-ca,US,"California, USA",spf,2x8,16,9.83,2.996
+us-ca__spf__2x8__24oc,us-ca,US,"California, USA",spf,2x8,24,8,2.438
+us-ca__spf__2x10__12oc,us-ca,US,"California, USA",spf,2x10,12,13.67,4.167
+us-ca__spf__2x10__16oc,us-ca,US,"California, USA",spf,2x10,16,11.83,3.606
+us-ca__spf__2x10__24oc,us-ca,US,"California, USA",spf,2x10,24,9.67,2.947
+us-ca__spf__2x12__12oc,us-ca,US,"California, USA",spf,2x12,12,15.83,4.825
+us-ca__spf__2x12__16oc,us-ca,US,"California, USA",spf,2x12,16,13.75,4.191
+us-ca__spf__2x12__24oc,us-ca,US,"California, USA",spf,2x12,24,11.25,3.429
+us-ca__hf__2x6__12oc,us-ca,US,"California, USA",hf,2x6,12,9,2.743
+us-ca__hf__2x6__16oc,us-ca,US,"California, USA",hf,2x6,16,8,2.438
+us-ca__hf__2x6__24oc,us-ca,US,"California, USA",hf,2x6,24,6.5,1.981
+us-ca__hf__2x8__12oc,us-ca,US,"California, USA",hf,2x8,12,11.83,3.606
+us-ca__hf__2x8__16oc,us-ca,US,"California, USA",hf,2x8,16,10.5,3.2
+us-ca__hf__2x8__24oc,us-ca,US,"California, USA",hf,2x8,24,8.58,2.615
+us-ca__hf__2x10__12oc,us-ca,US,"California, USA",hf,2x10,12,14.75,4.496
+us-ca__hf__2x10__16oc,us-ca,US,"California, USA",hf,2x10,16,12.83,3.911
+us-ca__hf__2x10__24oc,us-ca,US,"California, USA",hf,2x10,24,10.42,3.176
+us-ca__hf__2x12__12oc,us-ca,US,"California, USA",hf,2x12,12,17.08,5.206
+us-ca__hf__2x12__16oc,us-ca,US,"California, USA",hf,2x12,16,14.83,4.52
+us-ca__hf__2x12__24oc,us-ca,US,"California, USA",hf,2x12,24,12.08,3.682
+us-ca__cedar__2x6__12oc,us-ca,US,"California, USA",cedar,2x6,12,8,2.438
+us-ca__cedar__2x6__16oc,us-ca,US,"California, USA",cedar,2x6,16,7.17,2.185
+us-ca__cedar__2x6__24oc,us-ca,US,"California, USA",cedar,2x6,24,5.83,1.777
+us-ca__cedar__2x8__12oc,us-ca,US,"California, USA",cedar,2x8,12,10.5,3.2
+us-ca__cedar__2x8__16oc,us-ca,US,"California, USA",cedar,2x8,16,9.33,2.844
+us-ca__cedar__2x8__24oc,us-ca,US,"California, USA",cedar,2x8,24,7.58,2.31
+us-ca__cedar__2x10__12oc,us-ca,US,"California, USA",cedar,2x10,12,12.75,3.886
+us-ca__cedar__2x10__16oc,us-ca,US,"California, USA",cedar,2x10,16,11.08,3.377
+us-ca__cedar__2x10__24oc,us-ca,US,"California, USA",cedar,2x10,24,9,2.743
+us-ca__cedar__2x12__12oc,us-ca,US,"California, USA",cedar,2x12,12,14.83,4.52
+us-ca__cedar__2x12__16oc,us-ca,US,"California, USA",cedar,2x12,16,12.83,3.911
+us-ca__cedar__2x12__24oc,us-ca,US,"California, USA",cedar,2x12,24,10.5,3.2
+us-fl__syp__2x6__12oc,us-fl,US,"Florida, USA",syp,2x6,12,9.92,3.024
+us-fl__syp__2x6__16oc,us-fl,US,"Florida, USA",syp,2x6,16,9,2.743
+us-fl__syp__2x6__24oc,us-fl,US,"Florida, USA",syp,2x6,24,7.58,2.31
+us-fl__syp__2x8__12oc,us-fl,US,"Florida, USA",syp,2x8,12,13.08,3.987
+us-fl__syp__2x8__16oc,us-fl,US,"Florida, USA",syp,2x8,16,11.83,3.606
+us-fl__syp__2x8__24oc,us-fl,US,"Florida, USA",syp,2x8,24,9.67,2.947
+us-fl__syp__2x10__12oc,us-fl,US,"Florida, USA",syp,2x10,12,16.17,4.929
+us-fl__syp__2x10__16oc,us-fl,US,"Florida, USA",syp,2x10,16,14,4.267
+us-fl__syp__2x10__24oc,us-fl,US,"Florida, USA",syp,2x10,24,11.42,3.481
+us-fl__syp__2x12__12oc,us-fl,US,"Florida, USA",syp,2x12,12,18,5.486
+us-fl__syp__2x12__16oc,us-fl,US,"Florida, USA",syp,2x12,16,16.5,5.029
+us-fl__syp__2x12__24oc,us-fl,US,"Florida, USA",syp,2x12,24,13.5,4.115
+us-fl__df__2x6__12oc,us-fl,US,"Florida, USA",df,2x6,12,9.5,2.896
+us-fl__df__2x6__16oc,us-fl,US,"Florida, USA",df,2x6,16,8.33,2.539
+us-fl__df__2x6__24oc,us-fl,US,"Florida, USA",df,2x6,24,6.83,2.082
+us-fl__df__2x8__12oc,us-fl,US,"Florida, USA",df,2x8,12,12.5,3.81
+us-fl__df__2x8__16oc,us-fl,US,"Florida, USA",df,2x8,16,11.08,3.377
+us-fl__df__2x8__24oc,us-fl,US,"Florida, USA",df,2x8,24,9.08,2.768
+us-fl__df__2x10__12oc,us-fl,US,"Florida, USA",df,2x10,12,15.67,4.776
+us-fl__df__2x10__16oc,us-fl,US,"Florida, USA",df,2x10,16,13.58,4.139
+us-fl__df__2x10__24oc,us-fl,US,"Florida, USA",df,2x10,24,11.08,3.377
+us-fl__df__2x12__12oc,us-fl,US,"Florida, USA",df,2x12,12,18,5.486
+us-fl__df__2x12__16oc,us-fl,US,"Florida, USA",df,2x12,16,15.75,4.801
+us-fl__df__2x12__24oc,us-fl,US,"Florida, USA",df,2x12,24,12.83,3.911
+us-fl__spf__2x6__12oc,us-fl,US,"Florida, USA",spf,2x6,12,8.5,2.591
+us-fl__spf__2x6__16oc,us-fl,US,"Florida, USA",spf,2x6,16,7.58,2.31
+us-fl__spf__2x6__24oc,us-fl,US,"Florida, USA",spf,2x6,24,6.17,1.881
+us-fl__spf__2x8__12oc,us-fl,US,"Florida, USA",spf,2x8,12,11.17,3.405
+us-fl__spf__2x8__16oc,us-fl,US,"Florida, USA",spf,2x8,16,9.83,2.996
+us-fl__spf__2x8__24oc,us-fl,US,"Florida, USA",spf,2x8,24,8,2.438
+us-fl__spf__2x10__12oc,us-fl,US,"Florida, USA",spf,2x10,12,13.67,4.167
+us-fl__spf__2x10__16oc,us-fl,US,"Florida, USA",spf,2x10,16,11.83,3.606
+us-fl__spf__2x10__24oc,us-fl,US,"Florida, USA",spf,2x10,24,9.67,2.947
+us-fl__spf__2x12__12oc,us-fl,US,"Florida, USA",spf,2x12,12,15.83,4.825
+us-fl__spf__2x12__16oc,us-fl,US,"Florida, USA",spf,2x12,16,13.75,4.191
+us-fl__spf__2x12__24oc,us-fl,US,"Florida, USA",spf,2x12,24,11.25,3.429
+us-fl__hf__2x6__12oc,us-fl,US,"Florida, USA",hf,2x6,12,9,2.743
+us-fl__hf__2x6__16oc,us-fl,US,"Florida, USA",hf,2x6,16,8,2.438
+us-fl__hf__2x6__24oc,us-fl,US,"Florida, USA",hf,2x6,24,6.5,1.981
+us-fl__hf__2x8__12oc,us-fl,US,"Florida, USA",hf,2x8,12,11.83,3.606
+us-fl__hf__2x8__16oc,us-fl,US,"Florida, USA",hf,2x8,16,10.5,3.2
+us-fl__hf__2x8__24oc,us-fl,US,"Florida, USA",hf,2x8,24,8.58,2.615
+us-fl__hf__2x10__12oc,us-fl,US,"Florida, USA",hf,2x10,12,14.75,4.496
+us-fl__hf__2x10__16oc,us-fl,US,"Florida, USA",hf,2x10,16,12.83,3.911
+us-fl__hf__2x10__24oc,us-fl,US,"Florida, USA",hf,2x10,24,10.42,3.176
+us-fl__hf__2x12__12oc,us-fl,US,"Florida, USA",hf,2x12,12,17.08,5.206
+us-fl__hf__2x12__16oc,us-fl,US,"Florida, USA",hf,2x12,16,14.83,4.52
+us-fl__hf__2x12__24oc,us-fl,US,"Florida, USA",hf,2x12,24,12.08,3.682
+us-fl__cedar__2x6__12oc,us-fl,US,"Florida, USA",cedar,2x6,12,8,2.438
+us-fl__cedar__2x6__16oc,us-fl,US,"Florida, USA",cedar,2x6,16,7.17,2.185
+us-fl__cedar__2x6__24oc,us-fl,US,"Florida, USA",cedar,2x6,24,5.83,1.777
+us-fl__cedar__2x8__12oc,us-fl,US,"Florida, USA",cedar,2x8,12,10.5,3.2
+us-fl__cedar__2x8__16oc,us-fl,US,"Florida, USA",cedar,2x8,16,9.33,2.844
+us-fl__cedar__2x8__24oc,us-fl,US,"Florida, USA",cedar,2x8,24,7.58,2.31
+us-fl__cedar__2x10__12oc,us-fl,US,"Florida, USA",cedar,2x10,12,12.75,3.886
+us-fl__cedar__2x10__16oc,us-fl,US,"Florida, USA",cedar,2x10,16,11.08,3.377
+us-fl__cedar__2x10__24oc,us-fl,US,"Florida, USA",cedar,2x10,24,9,2.743
+us-fl__cedar__2x12__12oc,us-fl,US,"Florida, USA",cedar,2x12,12,14.83,4.52
+us-fl__cedar__2x12__16oc,us-fl,US,"Florida, USA",cedar,2x12,16,12.83,3.911
+us-fl__cedar__2x12__24oc,us-fl,US,"Florida, USA",cedar,2x12,24,10.5,3.2
+us-wa__syp__2x6__12oc,us-wa,US,"Washington, USA",syp,2x6,12,9.92,3.024
+us-wa__syp__2x6__16oc,us-wa,US,"Washington, USA",syp,2x6,16,9,2.743
+us-wa__syp__2x6__24oc,us-wa,US,"Washington, USA",syp,2x6,24,7.58,2.31
+us-wa__syp__2x8__12oc,us-wa,US,"Washington, USA",syp,2x8,12,13.08,3.987
+us-wa__syp__2x8__16oc,us-wa,US,"Washington, USA",syp,2x8,16,11.83,3.606
+us-wa__syp__2x8__24oc,us-wa,US,"Washington, USA",syp,2x8,24,9.67,2.947
+us-wa__syp__2x10__12oc,us-wa,US,"Washington, USA",syp,2x10,12,16.17,4.929
+us-wa__syp__2x10__16oc,us-wa,US,"Washington, USA",syp,2x10,16,14,4.267
+us-wa__syp__2x10__24oc,us-wa,US,"Washington, USA",syp,2x10,24,11.42,3.481
+us-wa__syp__2x12__12oc,us-wa,US,"Washington, USA",syp,2x12,12,18,5.486
+us-wa__syp__2x12__16oc,us-wa,US,"Washington, USA",syp,2x12,16,16.5,5.029
+us-wa__syp__2x12__24oc,us-wa,US,"Washington, USA",syp,2x12,24,13.5,4.115
+us-wa__df__2x6__12oc,us-wa,US,"Washington, USA",df,2x6,12,9.5,2.896
+us-wa__df__2x6__16oc,us-wa,US,"Washington, USA",df,2x6,16,8.33,2.539
+us-wa__df__2x6__24oc,us-wa,US,"Washington, USA",df,2x6,24,6.83,2.082
+us-wa__df__2x8__12oc,us-wa,US,"Washington, USA",df,2x8,12,12.5,3.81
+us-wa__df__2x8__16oc,us-wa,US,"Washington, USA",df,2x8,16,11.08,3.377
+us-wa__df__2x8__24oc,us-wa,US,"Washington, USA",df,2x8,24,9.08,2.768
+us-wa__df__2x10__12oc,us-wa,US,"Washington, USA",df,2x10,12,15.67,4.776
+us-wa__df__2x10__16oc,us-wa,US,"Washington, USA",df,2x10,16,13.58,4.139
+us-wa__df__2x10__24oc,us-wa,US,"Washington, USA",df,2x10,24,11.08,3.377
+us-wa__df__2x12__12oc,us-wa,US,"Washington, USA",df,2x12,12,18,5.486
+us-wa__df__2x12__16oc,us-wa,US,"Washington, USA",df,2x12,16,15.75,4.801
+us-wa__df__2x12__24oc,us-wa,US,"Washington, USA",df,2x12,24,12.83,3.911
+us-wa__spf__2x6__12oc,us-wa,US,"Washington, USA",spf,2x6,12,8.5,2.591
+us-wa__spf__2x6__16oc,us-wa,US,"Washington, USA",spf,2x6,16,7.58,2.31
+us-wa__spf__2x6__24oc,us-wa,US,"Washington, USA",spf,2x6,24,6.17,1.881
+us-wa__spf__2x8__12oc,us-wa,US,"Washington, USA",spf,2x8,12,11.17,3.405
+us-wa__spf__2x8__16oc,us-wa,US,"Washington, USA",spf,2x8,16,9.83,2.996
+us-wa__spf__2x8__24oc,us-wa,US,"Washington, USA",spf,2x8,24,8,2.438
+us-wa__spf__2x10__12oc,us-wa,US,"Washington, USA",spf,2x10,12,13.67,4.167
+us-wa__spf__2x10__16oc,us-wa,US,"Washington, USA",spf,2x10,16,11.83,3.606
+us-wa__spf__2x10__24oc,us-wa,US,"Washington, USA",spf,2x10,24,9.67,2.947
+us-wa__spf__2x12__12oc,us-wa,US,"Washington, USA",spf,2x12,12,15.83,4.825
+us-wa__spf__2x12__16oc,us-wa,US,"Washington, USA",spf,2x12,16,13.75,4.191
+us-wa__spf__2x12__24oc,us-wa,US,"Washington, USA",spf,2x12,24,11.25,3.429
+us-wa__hf__2x6__12oc,us-wa,US,"Washington, USA",hf,2x6,12,9,2.743
+us-wa__hf__2x6__16oc,us-wa,US,"Washington, USA",hf,2x6,16,8,2.438
+us-wa__hf__2x6__24oc,us-wa,US,"Washington, USA",hf,2x6,24,6.5,1.981
+us-wa__hf__2x8__12oc,us-wa,US,"Washington, USA",hf,2x8,12,11.83,3.606
+us-wa__hf__2x8__16oc,us-wa,US,"Washington, USA",hf,2x8,16,10.5,3.2
+us-wa__hf__2x8__24oc,us-wa,US,"Washington, USA",hf,2x8,24,8.58,2.615
+us-wa__hf__2x10__12oc,us-wa,US,"Washington, USA",hf,2x10,12,14.75,4.496
+us-wa__hf__2x10__16oc,us-wa,US,"Washington, USA",hf,2x10,16,12.83,3.911
+us-wa__hf__2x10__24oc,us-wa,US,"Washington, USA",hf,2x10,24,10.42,3.176
+us-wa__hf__2x12__12oc,us-wa,US,"Washington, USA",hf,2x12,12,17.08,5.206
+us-wa__hf__2x12__16oc,us-wa,US,"Washington, USA",hf,2x12,16,14.83,4.52
+us-wa__hf__2x12__24oc,us-wa,US,"Washington, USA",hf,2x12,24,12.08,3.682
+us-wa__cedar__2x6__12oc,us-wa,US,"Washington, USA",cedar,2x6,12,8,2.438
+us-wa__cedar__2x6__16oc,us-wa,US,"Washington, USA",cedar,2x6,16,7.17,2.185
+us-wa__cedar__2x6__24oc,us-wa,US,"Washington, USA",cedar,2x6,24,5.83,1.777
+us-wa__cedar__2x8__12oc,us-wa,US,"Washington, USA",cedar,2x8,12,10.5,3.2
+us-wa__cedar__2x8__16oc,us-wa,US,"Washington, USA",cedar,2x8,16,9.33,2.844
+us-wa__cedar__2x8__24oc,us-wa,US,"Washington, USA",cedar,2x8,24,7.58,2.31
+us-wa__cedar__2x10__12oc,us-wa,US,"Washington, USA",cedar,2x10,12,12.75,3.886
+us-wa__cedar__2x10__16oc,us-wa,US,"Washington, USA",cedar,2x10,16,11.08,3.377
+us-wa__cedar__2x10__24oc,us-wa,US,"Washington, USA",cedar,2x10,24,9,2.743
+us-wa__cedar__2x12__12oc,us-wa,US,"Washington, USA",cedar,2x12,12,14.83,4.52
+us-wa__cedar__2x12__16oc,us-wa,US,"Washington, USA",cedar,2x12,16,12.83,3.911
+us-wa__cedar__2x12__24oc,us-wa,US,"Washington, USA",cedar,2x12,24,10.5,3.2
+us-pa__syp__2x6__12oc,us-pa,US,"Pennsylvania, USA",syp,2x6,12,9.92,3.024
+us-pa__syp__2x6__16oc,us-pa,US,"Pennsylvania, USA",syp,2x6,16,9,2.743
+us-pa__syp__2x6__24oc,us-pa,US,"Pennsylvania, USA",syp,2x6,24,7.58,2.31
+us-pa__syp__2x8__12oc,us-pa,US,"Pennsylvania, USA",syp,2x8,12,13.08,3.987
+us-pa__syp__2x8__16oc,us-pa,US,"Pennsylvania, USA",syp,2x8,16,11.83,3.606
+us-pa__syp__2x8__24oc,us-pa,US,"Pennsylvania, USA",syp,2x8,24,9.67,2.947
+us-pa__syp__2x10__12oc,us-pa,US,"Pennsylvania, USA",syp,2x10,12,16.17,4.929
+us-pa__syp__2x10__16oc,us-pa,US,"Pennsylvania, USA",syp,2x10,16,14,4.267
+us-pa__syp__2x10__24oc,us-pa,US,"Pennsylvania, USA",syp,2x10,24,11.42,3.481
+us-pa__syp__2x12__12oc,us-pa,US,"Pennsylvania, USA",syp,2x12,12,18,5.486
+us-pa__syp__2x12__16oc,us-pa,US,"Pennsylvania, USA",syp,2x12,16,16.5,5.029
+us-pa__syp__2x12__24oc,us-pa,US,"Pennsylvania, USA",syp,2x12,24,13.5,4.115
+us-pa__df__2x6__12oc,us-pa,US,"Pennsylvania, USA",df,2x6,12,9.5,2.896
+us-pa__df__2x6__16oc,us-pa,US,"Pennsylvania, USA",df,2x6,16,8.33,2.539
+us-pa__df__2x6__24oc,us-pa,US,"Pennsylvania, USA",df,2x6,24,6.83,2.082
+us-pa__df__2x8__12oc,us-pa,US,"Pennsylvania, USA",df,2x8,12,12.5,3.81
+us-pa__df__2x8__16oc,us-pa,US,"Pennsylvania, USA",df,2x8,16,11.08,3.377
+us-pa__df__2x8__24oc,us-pa,US,"Pennsylvania, USA",df,2x8,24,9.08,2.768
+us-pa__df__2x10__12oc,us-pa,US,"Pennsylvania, USA",df,2x10,12,15.67,4.776
+us-pa__df__2x10__16oc,us-pa,US,"Pennsylvania, USA",df,2x10,16,13.58,4.139
+us-pa__df__2x10__24oc,us-pa,US,"Pennsylvania, USA",df,2x10,24,11.08,3.377
+us-pa__df__2x12__12oc,us-pa,US,"Pennsylvania, USA",df,2x12,12,18,5.486
+us-pa__df__2x12__16oc,us-pa,US,"Pennsylvania, USA",df,2x12,16,15.75,4.801
+us-pa__df__2x12__24oc,us-pa,US,"Pennsylvania, USA",df,2x12,24,12.83,3.911
+us-pa__spf__2x6__12oc,us-pa,US,"Pennsylvania, USA",spf,2x6,12,8.5,2.591
+us-pa__spf__2x6__16oc,us-pa,US,"Pennsylvania, USA",spf,2x6,16,7.58,2.31
+us-pa__spf__2x6__24oc,us-pa,US,"Pennsylvania, USA",spf,2x6,24,6.17,1.881
+us-pa__spf__2x8__12oc,us-pa,US,"Pennsylvania, USA",spf,2x8,12,11.17,3.405
+us-pa__spf__2x8__16oc,us-pa,US,"Pennsylvania, USA",spf,2x8,16,9.83,2.996
+us-pa__spf__2x8__24oc,us-pa,US,"Pennsylvania, USA",spf,2x8,24,8,2.438
+us-pa__spf__2x10__12oc,us-pa,US,"Pennsylvania, USA",spf,2x10,12,13.67,4.167
+us-pa__spf__2x10__16oc,us-pa,US,"Pennsylvania, USA",spf,2x10,16,11.83,3.606
+us-pa__spf__2x10__24oc,us-pa,US,"Pennsylvania, USA",spf,2x10,24,9.67,2.947
+us-pa__spf__2x12__12oc,us-pa,US,"Pennsylvania, USA",spf,2x12,12,15.83,4.825
+us-pa__spf__2x12__16oc,us-pa,US,"Pennsylvania, USA",spf,2x12,16,13.75,4.191
+us-pa__spf__2x12__24oc,us-pa,US,"Pennsylvania, USA",spf,2x12,24,11.25,3.429
+us-pa__hf__2x6__12oc,us-pa,US,"Pennsylvania, USA",hf,2x6,12,9,2.743
+us-pa__hf__2x6__16oc,us-pa,US,"Pennsylvania, USA",hf,2x6,16,8,2.438
+us-pa__hf__2x6__24oc,us-pa,US,"Pennsylvania, USA",hf,2x6,24,6.5,1.981
+us-pa__hf__2x8__12oc,us-pa,US,"Pennsylvania, USA",hf,2x8,12,11.83,3.606
+us-pa__hf__2x8__16oc,us-pa,US,"Pennsylvania, USA",hf,2x8,16,10.5,3.2
+us-pa__hf__2x8__24oc,us-pa,US,"Pennsylvania, USA",hf,2x8,24,8.58,2.615
+us-pa__hf__2x10__12oc,us-pa,US,"Pennsylvania, USA",hf,2x10,12,14.75,4.496
+us-pa__hf__2x10__16oc,us-pa,US,"Pennsylvania, USA",hf,2x10,16,12.83,3.911
+us-pa__hf__2x10__24oc,us-pa,US,"Pennsylvania, USA",hf,2x10,24,10.42,3.176
+us-pa__hf__2x12__12oc,us-pa,US,"Pennsylvania, USA",hf,2x12,12,17.08,5.206
+us-pa__hf__2x12__16oc,us-pa,US,"Pennsylvania, USA",hf,2x12,16,14.83,4.52
+us-pa__hf__2x12__24oc,us-pa,US,"Pennsylvania, USA",hf,2x12,24,12.08,3.682
+us-pa__cedar__2x6__12oc,us-pa,US,"Pennsylvania, USA",cedar,2x6,12,8,2.438
+us-pa__cedar__2x6__16oc,us-pa,US,"Pennsylvania, USA",cedar,2x6,16,7.17,2.185
+us-pa__cedar__2x6__24oc,us-pa,US,"Pennsylvania, USA",cedar,2x6,24,5.83,1.777
+us-pa__cedar__2x8__12oc,us-pa,US,"Pennsylvania, USA",cedar,2x8,12,10.5,3.2
+us-pa__cedar__2x8__16oc,us-pa,US,"Pennsylvania, USA",cedar,2x8,16,9.33,2.844
+us-pa__cedar__2x8__24oc,us-pa,US,"Pennsylvania, USA",cedar,2x8,24,7.58,2.31
+us-pa__cedar__2x10__12oc,us-pa,US,"Pennsylvania, USA",cedar,2x10,12,12.75,3.886
+us-pa__cedar__2x10__16oc,us-pa,US,"Pennsylvania, USA",cedar,2x10,16,11.08,3.377
+us-pa__cedar__2x10__24oc,us-pa,US,"Pennsylvania, USA",cedar,2x10,24,9,2.743
+us-pa__cedar__2x12__12oc,us-pa,US,"Pennsylvania, USA",cedar,2x12,12,14.83,4.52
+us-pa__cedar__2x12__16oc,us-pa,US,"Pennsylvania, USA",cedar,2x12,16,12.83,3.911
+us-pa__cedar__2x12__24oc,us-pa,US,"Pennsylvania, USA",cedar,2x12,24,10.5,3.2
+us-oh__syp__2x6__12oc,us-oh,US,"Ohio, USA",syp,2x6,12,9.92,3.024
+us-oh__syp__2x6__16oc,us-oh,US,"Ohio, USA",syp,2x6,16,9,2.743
+us-oh__syp__2x6__24oc,us-oh,US,"Ohio, USA",syp,2x6,24,7.58,2.31
+us-oh__syp__2x8__12oc,us-oh,US,"Ohio, USA",syp,2x8,12,13.08,3.987
+us-oh__syp__2x8__16oc,us-oh,US,"Ohio, USA",syp,2x8,16,11.83,3.606
+us-oh__syp__2x8__24oc,us-oh,US,"Ohio, USA",syp,2x8,24,9.67,2.947
+us-oh__syp__2x10__12oc,us-oh,US,"Ohio, USA",syp,2x10,12,16.17,4.929
+us-oh__syp__2x10__16oc,us-oh,US,"Ohio, USA",syp,2x10,16,14,4.267
+us-oh__syp__2x10__24oc,us-oh,US,"Ohio, USA",syp,2x10,24,11.42,3.481
+us-oh__syp__2x12__12oc,us-oh,US,"Ohio, USA",syp,2x12,12,18,5.486
+us-oh__syp__2x12__16oc,us-oh,US,"Ohio, USA",syp,2x12,16,16.5,5.029
+us-oh__syp__2x12__24oc,us-oh,US,"Ohio, USA",syp,2x12,24,13.5,4.115
+us-oh__df__2x6__12oc,us-oh,US,"Ohio, USA",df,2x6,12,9.5,2.896
+us-oh__df__2x6__16oc,us-oh,US,"Ohio, USA",df,2x6,16,8.33,2.539
+us-oh__df__2x6__24oc,us-oh,US,"Ohio, USA",df,2x6,24,6.83,2.082
+us-oh__df__2x8__12oc,us-oh,US,"Ohio, USA",df,2x8,12,12.5,3.81
+us-oh__df__2x8__16oc,us-oh,US,"Ohio, USA",df,2x8,16,11.08,3.377
+us-oh__df__2x8__24oc,us-oh,US,"Ohio, USA",df,2x8,24,9.08,2.768
+us-oh__df__2x10__12oc,us-oh,US,"Ohio, USA",df,2x10,12,15.67,4.776
+us-oh__df__2x10__16oc,us-oh,US,"Ohio, USA",df,2x10,16,13.58,4.139
+us-oh__df__2x10__24oc,us-oh,US,"Ohio, USA",df,2x10,24,11.08,3.377
+us-oh__df__2x12__12oc,us-oh,US,"Ohio, USA",df,2x12,12,18,5.486
+us-oh__df__2x12__16oc,us-oh,US,"Ohio, USA",df,2x12,16,15.75,4.801
+us-oh__df__2x12__24oc,us-oh,US,"Ohio, USA",df,2x12,24,12.83,3.911
+us-oh__spf__2x6__12oc,us-oh,US,"Ohio, USA",spf,2x6,12,8.5,2.591
+us-oh__spf__2x6__16oc,us-oh,US,"Ohio, USA",spf,2x6,16,7.58,2.31
+us-oh__spf__2x6__24oc,us-oh,US,"Ohio, USA",spf,2x6,24,6.17,1.881
+us-oh__spf__2x8__12oc,us-oh,US,"Ohio, USA",spf,2x8,12,11.17,3.405
+us-oh__spf__2x8__16oc,us-oh,US,"Ohio, USA",spf,2x8,16,9.83,2.996
+us-oh__spf__2x8__24oc,us-oh,US,"Ohio, USA",spf,2x8,24,8,2.438
+us-oh__spf__2x10__12oc,us-oh,US,"Ohio, USA",spf,2x10,12,13.67,4.167
+us-oh__spf__2x10__16oc,us-oh,US,"Ohio, USA",spf,2x10,16,11.83,3.606
+us-oh__spf__2x10__24oc,us-oh,US,"Ohio, USA",spf,2x10,24,9.67,2.947
+us-oh__spf__2x12__12oc,us-oh,US,"Ohio, USA",spf,2x12,12,15.83,4.825
+us-oh__spf__2x12__16oc,us-oh,US,"Ohio, USA",spf,2x12,16,13.75,4.191
+us-oh__spf__2x12__24oc,us-oh,US,"Ohio, USA",spf,2x12,24,11.25,3.429
+us-oh__hf__2x6__12oc,us-oh,US,"Ohio, USA",hf,2x6,12,9,2.743
+us-oh__hf__2x6__16oc,us-oh,US,"Ohio, USA",hf,2x6,16,8,2.438
+us-oh__hf__2x6__24oc,us-oh,US,"Ohio, USA",hf,2x6,24,6.5,1.981
+us-oh__hf__2x8__12oc,us-oh,US,"Ohio, USA",hf,2x8,12,11.83,3.606
+us-oh__hf__2x8__16oc,us-oh,US,"Ohio, USA",hf,2x8,16,10.5,3.2
+us-oh__hf__2x8__24oc,us-oh,US,"Ohio, USA",hf,2x8,24,8.58,2.615
+us-oh__hf__2x10__12oc,us-oh,US,"Ohio, USA",hf,2x10,12,14.75,4.496
+us-oh__hf__2x10__16oc,us-oh,US,"Ohio, USA",hf,2x10,16,12.83,3.911
+us-oh__hf__2x10__24oc,us-oh,US,"Ohio, USA",hf,2x10,24,10.42,3.176
+us-oh__hf__2x12__12oc,us-oh,US,"Ohio, USA",hf,2x12,12,17.08,5.206
+us-oh__hf__2x12__16oc,us-oh,US,"Ohio, USA",hf,2x12,16,14.83,4.52
+us-oh__hf__2x12__24oc,us-oh,US,"Ohio, USA",hf,2x12,24,12.08,3.682
+us-oh__cedar__2x6__12oc,us-oh,US,"Ohio, USA",cedar,2x6,12,8,2.438
+us-oh__cedar__2x6__16oc,us-oh,US,"Ohio, USA",cedar,2x6,16,7.17,2.185
+us-oh__cedar__2x6__24oc,us-oh,US,"Ohio, USA",cedar,2x6,24,5.83,1.777
+us-oh__cedar__2x8__12oc,us-oh,US,"Ohio, USA",cedar,2x8,12,10.5,3.2
+us-oh__cedar__2x8__16oc,us-oh,US,"Ohio, USA",cedar,2x8,16,9.33,2.844
+us-oh__cedar__2x8__24oc,us-oh,US,"Ohio, USA",cedar,2x8,24,7.58,2.31
+us-oh__cedar__2x10__12oc,us-oh,US,"Ohio, USA",cedar,2x10,12,12.75,3.886
+us-oh__cedar__2x10__16oc,us-oh,US,"Ohio, USA",cedar,2x10,16,11.08,3.377
+us-oh__cedar__2x10__24oc,us-oh,US,"Ohio, USA",cedar,2x10,24,9,2.743
+us-oh__cedar__2x12__12oc,us-oh,US,"Ohio, USA",cedar,2x12,12,14.83,4.52
+us-oh__cedar__2x12__16oc,us-oh,US,"Ohio, USA",cedar,2x12,16,12.83,3.911
+us-oh__cedar__2x12__24oc,us-oh,US,"Ohio, USA",cedar,2x12,24,10.5,3.2
+us-ma__syp__2x6__12oc,us-ma,US,"Massachusetts, USA",syp,2x6,12,9.92,3.024
+us-ma__syp__2x6__16oc,us-ma,US,"Massachusetts, USA",syp,2x6,16,9,2.743
+us-ma__syp__2x6__24oc,us-ma,US,"Massachusetts, USA",syp,2x6,24,7.58,2.31
+us-ma__syp__2x8__12oc,us-ma,US,"Massachusetts, USA",syp,2x8,12,13.08,3.987
+us-ma__syp__2x8__16oc,us-ma,US,"Massachusetts, USA",syp,2x8,16,11.83,3.606
+us-ma__syp__2x8__24oc,us-ma,US,"Massachusetts, USA",syp,2x8,24,9.67,2.947
+us-ma__syp__2x10__12oc,us-ma,US,"Massachusetts, USA",syp,2x10,12,16.17,4.929
+us-ma__syp__2x10__16oc,us-ma,US,"Massachusetts, USA",syp,2x10,16,14,4.267
+us-ma__syp__2x10__24oc,us-ma,US,"Massachusetts, USA",syp,2x10,24,11.42,3.481
+us-ma__syp__2x12__12oc,us-ma,US,"Massachusetts, USA",syp,2x12,12,18,5.486
+us-ma__syp__2x12__16oc,us-ma,US,"Massachusetts, USA",syp,2x12,16,16.5,5.029
+us-ma__syp__2x12__24oc,us-ma,US,"Massachusetts, USA",syp,2x12,24,13.5,4.115
+us-ma__df__2x6__12oc,us-ma,US,"Massachusetts, USA",df,2x6,12,9.5,2.896
+us-ma__df__2x6__16oc,us-ma,US,"Massachusetts, USA",df,2x6,16,8.33,2.539
+us-ma__df__2x6__24oc,us-ma,US,"Massachusetts, USA",df,2x6,24,6.83,2.082
+us-ma__df__2x8__12oc,us-ma,US,"Massachusetts, USA",df,2x8,12,12.5,3.81
+us-ma__df__2x8__16oc,us-ma,US,"Massachusetts, USA",df,2x8,16,11.08,3.377
+us-ma__df__2x8__24oc,us-ma,US,"Massachusetts, USA",df,2x8,24,9.08,2.768
+us-ma__df__2x10__12oc,us-ma,US,"Massachusetts, USA",df,2x10,12,15.67,4.776
+us-ma__df__2x10__16oc,us-ma,US,"Massachusetts, USA",df,2x10,16,13.58,4.139
+us-ma__df__2x10__24oc,us-ma,US,"Massachusetts, USA",df,2x10,24,11.08,3.377
+us-ma__df__2x12__12oc,us-ma,US,"Massachusetts, USA",df,2x12,12,18,5.486
+us-ma__df__2x12__16oc,us-ma,US,"Massachusetts, USA",df,2x12,16,15.75,4.801
+us-ma__df__2x12__24oc,us-ma,US,"Massachusetts, USA",df,2x12,24,12.83,3.911
+us-ma__spf__2x6__12oc,us-ma,US,"Massachusetts, USA",spf,2x6,12,8.5,2.591
+us-ma__spf__2x6__16oc,us-ma,US,"Massachusetts, USA",spf,2x6,16,7.58,2.31
+us-ma__spf__2x6__24oc,us-ma,US,"Massachusetts, USA",spf,2x6,24,6.17,1.881
+us-ma__spf__2x8__12oc,us-ma,US,"Massachusetts, USA",spf,2x8,12,11.17,3.405
+us-ma__spf__2x8__16oc,us-ma,US,"Massachusetts, USA",spf,2x8,16,9.83,2.996
+us-ma__spf__2x8__24oc,us-ma,US,"Massachusetts, USA",spf,2x8,24,8,2.438
+us-ma__spf__2x10__12oc,us-ma,US,"Massachusetts, USA",spf,2x10,12,13.67,4.167
+us-ma__spf__2x10__16oc,us-ma,US,"Massachusetts, USA",spf,2x10,16,11.83,3.606
+us-ma__spf__2x10__24oc,us-ma,US,"Massachusetts, USA",spf,2x10,24,9.67,2.947
+us-ma__spf__2x12__12oc,us-ma,US,"Massachusetts, USA",spf,2x12,12,15.83,4.825
+us-ma__spf__2x12__16oc,us-ma,US,"Massachusetts, USA",spf,2x12,16,13.75,4.191
+us-ma__spf__2x12__24oc,us-ma,US,"Massachusetts, USA",spf,2x12,24,11.25,3.429
+us-ma__hf__2x6__12oc,us-ma,US,"Massachusetts, USA",hf,2x6,12,9,2.743
+us-ma__hf__2x6__16oc,us-ma,US,"Massachusetts, USA",hf,2x6,16,8,2.438
+us-ma__hf__2x6__24oc,us-ma,US,"Massachusetts, USA",hf,2x6,24,6.5,1.981
+us-ma__hf__2x8__12oc,us-ma,US,"Massachusetts, USA",hf,2x8,12,11.83,3.606
+us-ma__hf__2x8__16oc,us-ma,US,"Massachusetts, USA",hf,2x8,16,10.5,3.2
+us-ma__hf__2x8__24oc,us-ma,US,"Massachusetts, USA",hf,2x8,24,8.58,2.615
+us-ma__hf__2x10__12oc,us-ma,US,"Massachusetts, USA",hf,2x10,12,14.75,4.496
+us-ma__hf__2x10__16oc,us-ma,US,"Massachusetts, USA",hf,2x10,16,12.83,3.911
+us-ma__hf__2x10__24oc,us-ma,US,"Massachusetts, USA",hf,2x10,24,10.42,3.176
+us-ma__hf__2x12__12oc,us-ma,US,"Massachusetts, USA",hf,2x12,12,17.08,5.206
+us-ma__hf__2x12__16oc,us-ma,US,"Massachusetts, USA",hf,2x12,16,14.83,4.52
+us-ma__hf__2x12__24oc,us-ma,US,"Massachusetts, USA",hf,2x12,24,12.08,3.682
+us-ma__cedar__2x6__12oc,us-ma,US,"Massachusetts, USA",cedar,2x6,12,8,2.438
+us-ma__cedar__2x6__16oc,us-ma,US,"Massachusetts, USA",cedar,2x6,16,7.17,2.185
+us-ma__cedar__2x6__24oc,us-ma,US,"Massachusetts, USA",cedar,2x6,24,5.83,1.777
+us-ma__cedar__2x8__12oc,us-ma,US,"Massachusetts, USA",cedar,2x8,12,10.5,3.2
+us-ma__cedar__2x8__16oc,us-ma,US,"Massachusetts, USA",cedar,2x8,16,9.33,2.844
+us-ma__cedar__2x8__24oc,us-ma,US,"Massachusetts, USA",cedar,2x8,24,7.58,2.31
+us-ma__cedar__2x10__12oc,us-ma,US,"Massachusetts, USA",cedar,2x10,12,12.75,3.886
+us-ma__cedar__2x10__16oc,us-ma,US,"Massachusetts, USA",cedar,2x10,16,11.08,3.377
+us-ma__cedar__2x10__24oc,us-ma,US,"Massachusetts, USA",cedar,2x10,24,9,2.743
+us-ma__cedar__2x12__12oc,us-ma,US,"Massachusetts, USA",cedar,2x12,12,14.83,4.52
+us-ma__cedar__2x12__16oc,us-ma,US,"Massachusetts, USA",cedar,2x12,16,12.83,3.911
+us-ma__cedar__2x12__24oc,us-ma,US,"Massachusetts, USA",cedar,2x12,24,10.5,3.2
+us-nj__syp__2x6__12oc,us-nj,US,"New Jersey, USA",syp,2x6,12,9.92,3.024
+us-nj__syp__2x6__16oc,us-nj,US,"New Jersey, USA",syp,2x6,16,9,2.743
+us-nj__syp__2x6__24oc,us-nj,US,"New Jersey, USA",syp,2x6,24,7.58,2.31
+us-nj__syp__2x8__12oc,us-nj,US,"New Jersey, USA",syp,2x8,12,13.08,3.987
+us-nj__syp__2x8__16oc,us-nj,US,"New Jersey, USA",syp,2x8,16,11.83,3.606
+us-nj__syp__2x8__24oc,us-nj,US,"New Jersey, USA",syp,2x8,24,9.67,2.947
+us-nj__syp__2x10__12oc,us-nj,US,"New Jersey, USA",syp,2x10,12,16.17,4.929
+us-nj__syp__2x10__16oc,us-nj,US,"New Jersey, USA",syp,2x10,16,14,4.267
+us-nj__syp__2x10__24oc,us-nj,US,"New Jersey, USA",syp,2x10,24,11.42,3.481
+us-nj__syp__2x12__12oc,us-nj,US,"New Jersey, USA",syp,2x12,12,18,5.486
+us-nj__syp__2x12__16oc,us-nj,US,"New Jersey, USA",syp,2x12,16,16.5,5.029
+us-nj__syp__2x12__24oc,us-nj,US,"New Jersey, USA",syp,2x12,24,13.5,4.115
+us-nj__df__2x6__12oc,us-nj,US,"New Jersey, USA",df,2x6,12,9.5,2.896
+us-nj__df__2x6__16oc,us-nj,US,"New Jersey, USA",df,2x6,16,8.33,2.539
+us-nj__df__2x6__24oc,us-nj,US,"New Jersey, USA",df,2x6,24,6.83,2.082
+us-nj__df__2x8__12oc,us-nj,US,"New Jersey, USA",df,2x8,12,12.5,3.81
+us-nj__df__2x8__16oc,us-nj,US,"New Jersey, USA",df,2x8,16,11.08,3.377
+us-nj__df__2x8__24oc,us-nj,US,"New Jersey, USA",df,2x8,24,9.08,2.768
+us-nj__df__2x10__12oc,us-nj,US,"New Jersey, USA",df,2x10,12,15.67,4.776
+us-nj__df__2x10__16oc,us-nj,US,"New Jersey, USA",df,2x10,16,13.58,4.139
+us-nj__df__2x10__24oc,us-nj,US,"New Jersey, USA",df,2x10,24,11.08,3.377
+us-nj__df__2x12__12oc,us-nj,US,"New Jersey, USA",df,2x12,12,18,5.486
+us-nj__df__2x12__16oc,us-nj,US,"New Jersey, USA",df,2x12,16,15.75,4.801
+us-nj__df__2x12__24oc,us-nj,US,"New Jersey, USA",df,2x12,24,12.83,3.911
+us-nj__spf__2x6__12oc,us-nj,US,"New Jersey, USA",spf,2x6,12,8.5,2.591
+us-nj__spf__2x6__16oc,us-nj,US,"New Jersey, USA",spf,2x6,16,7.58,2.31
+us-nj__spf__2x6__24oc,us-nj,US,"New Jersey, USA",spf,2x6,24,6.17,1.881
+us-nj__spf__2x8__12oc,us-nj,US,"New Jersey, USA",spf,2x8,12,11.17,3.405
+us-nj__spf__2x8__16oc,us-nj,US,"New Jersey, USA",spf,2x8,16,9.83,2.996
+us-nj__spf__2x8__24oc,us-nj,US,"New Jersey, USA",spf,2x8,24,8,2.438
+us-nj__spf__2x10__12oc,us-nj,US,"New Jersey, USA",spf,2x10,12,13.67,4.167
+us-nj__spf__2x10__16oc,us-nj,US,"New Jersey, USA",spf,2x10,16,11.83,3.606
+us-nj__spf__2x10__24oc,us-nj,US,"New Jersey, USA",spf,2x10,24,9.67,2.947
+us-nj__spf__2x12__12oc,us-nj,US,"New Jersey, USA",spf,2x12,12,15.83,4.825
+us-nj__spf__2x12__16oc,us-nj,US,"New Jersey, USA",spf,2x12,16,13.75,4.191
+us-nj__spf__2x12__24oc,us-nj,US,"New Jersey, USA",spf,2x12,24,11.25,3.429
+us-nj__hf__2x6__12oc,us-nj,US,"New Jersey, USA",hf,2x6,12,9,2.743
+us-nj__hf__2x6__16oc,us-nj,US,"New Jersey, USA",hf,2x6,16,8,2.438
+us-nj__hf__2x6__24oc,us-nj,US,"New Jersey, USA",hf,2x6,24,6.5,1.981
+us-nj__hf__2x8__12oc,us-nj,US,"New Jersey, USA",hf,2x8,12,11.83,3.606
+us-nj__hf__2x8__16oc,us-nj,US,"New Jersey, USA",hf,2x8,16,10.5,3.2
+us-nj__hf__2x8__24oc,us-nj,US,"New Jersey, USA",hf,2x8,24,8.58,2.615
+us-nj__hf__2x10__12oc,us-nj,US,"New Jersey, USA",hf,2x10,12,14.75,4.496
+us-nj__hf__2x10__16oc,us-nj,US,"New Jersey, USA",hf,2x10,16,12.83,3.911
+us-nj__hf__2x10__24oc,us-nj,US,"New Jersey, USA",hf,2x10,24,10.42,3.176
+us-nj__hf__2x12__12oc,us-nj,US,"New Jersey, USA",hf,2x12,12,17.08,5.206
+us-nj__hf__2x12__16oc,us-nj,US,"New Jersey, USA",hf,2x12,16,14.83,4.52
+us-nj__hf__2x12__24oc,us-nj,US,"New Jersey, USA",hf,2x12,24,12.08,3.682
+us-nj__cedar__2x6__12oc,us-nj,US,"New Jersey, USA",cedar,2x6,12,8,2.438
+us-nj__cedar__2x6__16oc,us-nj,US,"New Jersey, USA",cedar,2x6,16,7.17,2.185
+us-nj__cedar__2x6__24oc,us-nj,US,"New Jersey, USA",cedar,2x6,24,5.83,1.777
+us-nj__cedar__2x8__12oc,us-nj,US,"New Jersey, USA",cedar,2x8,12,10.5,3.2
+us-nj__cedar__2x8__16oc,us-nj,US,"New Jersey, USA",cedar,2x8,16,9.33,2.844
+us-nj__cedar__2x8__24oc,us-nj,US,"New Jersey, USA",cedar,2x8,24,7.58,2.31
+us-nj__cedar__2x10__12oc,us-nj,US,"New Jersey, USA",cedar,2x10,12,12.75,3.886
+us-nj__cedar__2x10__16oc,us-nj,US,"New Jersey, USA",cedar,2x10,16,11.08,3.377
+us-nj__cedar__2x10__24oc,us-nj,US,"New Jersey, USA",cedar,2x10,24,9,2.743
+us-nj__cedar__2x12__12oc,us-nj,US,"New Jersey, USA",cedar,2x12,12,14.83,4.52
+us-nj__cedar__2x12__16oc,us-nj,US,"New Jersey, USA",cedar,2x12,16,12.83,3.911
+us-nj__cedar__2x12__24oc,us-nj,US,"New Jersey, USA",cedar,2x12,24,10.5,3.2
+us-va__syp__2x6__12oc,us-va,US,"Virginia, USA",syp,2x6,12,9.92,3.024
+us-va__syp__2x6__16oc,us-va,US,"Virginia, USA",syp,2x6,16,9,2.743
+us-va__syp__2x6__24oc,us-va,US,"Virginia, USA",syp,2x6,24,7.58,2.31
+us-va__syp__2x8__12oc,us-va,US,"Virginia, USA",syp,2x8,12,13.08,3.987
+us-va__syp__2x8__16oc,us-va,US,"Virginia, USA",syp,2x8,16,11.83,3.606
+us-va__syp__2x8__24oc,us-va,US,"Virginia, USA",syp,2x8,24,9.67,2.947
+us-va__syp__2x10__12oc,us-va,US,"Virginia, USA",syp,2x10,12,16.17,4.929
+us-va__syp__2x10__16oc,us-va,US,"Virginia, USA",syp,2x10,16,14,4.267
+us-va__syp__2x10__24oc,us-va,US,"Virginia, USA",syp,2x10,24,11.42,3.481
+us-va__syp__2x12__12oc,us-va,US,"Virginia, USA",syp,2x12,12,18,5.486
+us-va__syp__2x12__16oc,us-va,US,"Virginia, USA",syp,2x12,16,16.5,5.029
+us-va__syp__2x12__24oc,us-va,US,"Virginia, USA",syp,2x12,24,13.5,4.115
+us-va__df__2x6__12oc,us-va,US,"Virginia, USA",df,2x6,12,9.5,2.896
+us-va__df__2x6__16oc,us-va,US,"Virginia, USA",df,2x6,16,8.33,2.539
+us-va__df__2x6__24oc,us-va,US,"Virginia, USA",df,2x6,24,6.83,2.082
+us-va__df__2x8__12oc,us-va,US,"Virginia, USA",df,2x8,12,12.5,3.81
+us-va__df__2x8__16oc,us-va,US,"Virginia, USA",df,2x8,16,11.08,3.377
+us-va__df__2x8__24oc,us-va,US,"Virginia, USA",df,2x8,24,9.08,2.768
+us-va__df__2x10__12oc,us-va,US,"Virginia, USA",df,2x10,12,15.67,4.776
+us-va__df__2x10__16oc,us-va,US,"Virginia, USA",df,2x10,16,13.58,4.139
+us-va__df__2x10__24oc,us-va,US,"Virginia, USA",df,2x10,24,11.08,3.377
+us-va__df__2x12__12oc,us-va,US,"Virginia, USA",df,2x12,12,18,5.486
+us-va__df__2x12__16oc,us-va,US,"Virginia, USA",df,2x12,16,15.75,4.801
+us-va__df__2x12__24oc,us-va,US,"Virginia, USA",df,2x12,24,12.83,3.911
+us-va__spf__2x6__12oc,us-va,US,"Virginia, USA",spf,2x6,12,8.5,2.591
+us-va__spf__2x6__16oc,us-va,US,"Virginia, USA",spf,2x6,16,7.58,2.31
+us-va__spf__2x6__24oc,us-va,US,"Virginia, USA",spf,2x6,24,6.17,1.881
+us-va__spf__2x8__12oc,us-va,US,"Virginia, USA",spf,2x8,12,11.17,3.405
+us-va__spf__2x8__16oc,us-va,US,"Virginia, USA",spf,2x8,16,9.83,2.996
+us-va__spf__2x8__24oc,us-va,US,"Virginia, USA",spf,2x8,24,8,2.438
+us-va__spf__2x10__12oc,us-va,US,"Virginia, USA",spf,2x10,12,13.67,4.167
+us-va__spf__2x10__16oc,us-va,US,"Virginia, USA",spf,2x10,16,11.83,3.606
+us-va__spf__2x10__24oc,us-va,US,"Virginia, USA",spf,2x10,24,9.67,2.947
+us-va__spf__2x12__12oc,us-va,US,"Virginia, USA",spf,2x12,12,15.83,4.825
+us-va__spf__2x12__16oc,us-va,US,"Virginia, USA",spf,2x12,16,13.75,4.191
+us-va__spf__2x12__24oc,us-va,US,"Virginia, USA",spf,2x12,24,11.25,3.429
+us-va__hf__2x6__12oc,us-va,US,"Virginia, USA",hf,2x6,12,9,2.743
+us-va__hf__2x6__16oc,us-va,US,"Virginia, USA",hf,2x6,16,8,2.438
+us-va__hf__2x6__24oc,us-va,US,"Virginia, USA",hf,2x6,24,6.5,1.981
+us-va__hf__2x8__12oc,us-va,US,"Virginia, USA",hf,2x8,12,11.83,3.606
+us-va__hf__2x8__16oc,us-va,US,"Virginia, USA",hf,2x8,16,10.5,3.2
+us-va__hf__2x8__24oc,us-va,US,"Virginia, USA",hf,2x8,24,8.58,2.615
+us-va__hf__2x10__12oc,us-va,US,"Virginia, USA",hf,2x10,12,14.75,4.496
+us-va__hf__2x10__16oc,us-va,US,"Virginia, USA",hf,2x10,16,12.83,3.911
+us-va__hf__2x10__24oc,us-va,US,"Virginia, USA",hf,2x10,24,10.42,3.176
+us-va__hf__2x12__12oc,us-va,US,"Virginia, USA",hf,2x12,12,17.08,5.206
+us-va__hf__2x12__16oc,us-va,US,"Virginia, USA",hf,2x12,16,14.83,4.52
+us-va__hf__2x12__24oc,us-va,US,"Virginia, USA",hf,2x12,24,12.08,3.682
+us-va__cedar__2x6__12oc,us-va,US,"Virginia, USA",cedar,2x6,12,8,2.438
+us-va__cedar__2x6__16oc,us-va,US,"Virginia, USA",cedar,2x6,16,7.17,2.185
+us-va__cedar__2x6__24oc,us-va,US,"Virginia, USA",cedar,2x6,24,5.83,1.777
+us-va__cedar__2x8__12oc,us-va,US,"Virginia, USA",cedar,2x8,12,10.5,3.2
+us-va__cedar__2x8__16oc,us-va,US,"Virginia, USA",cedar,2x8,16,9.33,2.844
+us-va__cedar__2x8__24oc,us-va,US,"Virginia, USA",cedar,2x8,24,7.58,2.31
+us-va__cedar__2x10__12oc,us-va,US,"Virginia, USA",cedar,2x10,12,12.75,3.886
+us-va__cedar__2x10__16oc,us-va,US,"Virginia, USA",cedar,2x10,16,11.08,3.377
+us-va__cedar__2x10__24oc,us-va,US,"Virginia, USA",cedar,2x10,24,9,2.743
+us-va__cedar__2x12__12oc,us-va,US,"Virginia, USA",cedar,2x12,12,14.83,4.52
+us-va__cedar__2x12__16oc,us-va,US,"Virginia, USA",cedar,2x12,16,12.83,3.911
+us-va__cedar__2x12__24oc,us-va,US,"Virginia, USA",cedar,2x12,24,10.5,3.2
+us-nc__syp__2x6__12oc,us-nc,US,"North Carolina, USA",syp,2x6,12,9.92,3.024
+us-nc__syp__2x6__16oc,us-nc,US,"North Carolina, USA",syp,2x6,16,9,2.743
+us-nc__syp__2x6__24oc,us-nc,US,"North Carolina, USA",syp,2x6,24,7.58,2.31
+us-nc__syp__2x8__12oc,us-nc,US,"North Carolina, USA",syp,2x8,12,13.08,3.987
+us-nc__syp__2x8__16oc,us-nc,US,"North Carolina, USA",syp,2x8,16,11.83,3.606
+us-nc__syp__2x8__24oc,us-nc,US,"North Carolina, USA",syp,2x8,24,9.67,2.947
+us-nc__syp__2x10__12oc,us-nc,US,"North Carolina, USA",syp,2x10,12,16.17,4.929
+us-nc__syp__2x10__16oc,us-nc,US,"North Carolina, USA",syp,2x10,16,14,4.267
+us-nc__syp__2x10__24oc,us-nc,US,"North Carolina, USA",syp,2x10,24,11.42,3.481
+us-nc__syp__2x12__12oc,us-nc,US,"North Carolina, USA",syp,2x12,12,18,5.486
+us-nc__syp__2x12__16oc,us-nc,US,"North Carolina, USA",syp,2x12,16,16.5,5.029
+us-nc__syp__2x12__24oc,us-nc,US,"North Carolina, USA",syp,2x12,24,13.5,4.115
+us-nc__df__2x6__12oc,us-nc,US,"North Carolina, USA",df,2x6,12,9.5,2.896
+us-nc__df__2x6__16oc,us-nc,US,"North Carolina, USA",df,2x6,16,8.33,2.539
+us-nc__df__2x6__24oc,us-nc,US,"North Carolina, USA",df,2x6,24,6.83,2.082
+us-nc__df__2x8__12oc,us-nc,US,"North Carolina, USA",df,2x8,12,12.5,3.81
+us-nc__df__2x8__16oc,us-nc,US,"North Carolina, USA",df,2x8,16,11.08,3.377
+us-nc__df__2x8__24oc,us-nc,US,"North Carolina, USA",df,2x8,24,9.08,2.768
+us-nc__df__2x10__12oc,us-nc,US,"North Carolina, USA",df,2x10,12,15.67,4.776
+us-nc__df__2x10__16oc,us-nc,US,"North Carolina, USA",df,2x10,16,13.58,4.139
+us-nc__df__2x10__24oc,us-nc,US,"North Carolina, USA",df,2x10,24,11.08,3.377
+us-nc__df__2x12__12oc,us-nc,US,"North Carolina, USA",df,2x12,12,18,5.486
+us-nc__df__2x12__16oc,us-nc,US,"North Carolina, USA",df,2x12,16,15.75,4.801
+us-nc__df__2x12__24oc,us-nc,US,"North Carolina, USA",df,2x12,24,12.83,3.911
+us-nc__spf__2x6__12oc,us-nc,US,"North Carolina, USA",spf,2x6,12,8.5,2.591
+us-nc__spf__2x6__16oc,us-nc,US,"North Carolina, USA",spf,2x6,16,7.58,2.31
+us-nc__spf__2x6__24oc,us-nc,US,"North Carolina, USA",spf,2x6,24,6.17,1.881
+us-nc__spf__2x8__12oc,us-nc,US,"North Carolina, USA",spf,2x8,12,11.17,3.405
+us-nc__spf__2x8__16oc,us-nc,US,"North Carolina, USA",spf,2x8,16,9.83,2.996
+us-nc__spf__2x8__24oc,us-nc,US,"North Carolina, USA",spf,2x8,24,8,2.438
+us-nc__spf__2x10__12oc,us-nc,US,"North Carolina, USA",spf,2x10,12,13.67,4.167
+us-nc__spf__2x10__16oc,us-nc,US,"North Carolina, USA",spf,2x10,16,11.83,3.606
+us-nc__spf__2x10__24oc,us-nc,US,"North Carolina, USA",spf,2x10,24,9.67,2.947
+us-nc__spf__2x12__12oc,us-nc,US,"North Carolina, USA",spf,2x12,12,15.83,4.825
+us-nc__spf__2x12__16oc,us-nc,US,"North Carolina, USA",spf,2x12,16,13.75,4.191
+us-nc__spf__2x12__24oc,us-nc,US,"North Carolina, USA",spf,2x12,24,11.25,3.429
+us-nc__hf__2x6__12oc,us-nc,US,"North Carolina, USA",hf,2x6,12,9,2.743
+us-nc__hf__2x6__16oc,us-nc,US,"North Carolina, USA",hf,2x6,16,8,2.438
+us-nc__hf__2x6__24oc,us-nc,US,"North Carolina, USA",hf,2x6,24,6.5,1.981
+us-nc__hf__2x8__12oc,us-nc,US,"North Carolina, USA",hf,2x8,12,11.83,3.606
+us-nc__hf__2x8__16oc,us-nc,US,"North Carolina, USA",hf,2x8,16,10.5,3.2
+us-nc__hf__2x8__24oc,us-nc,US,"North Carolina, USA",hf,2x8,24,8.58,2.615
+us-nc__hf__2x10__12oc,us-nc,US,"North Carolina, USA",hf,2x10,12,14.75,4.496
+us-nc__hf__2x10__16oc,us-nc,US,"North Carolina, USA",hf,2x10,16,12.83,3.911
+us-nc__hf__2x10__24oc,us-nc,US,"North Carolina, USA",hf,2x10,24,10.42,3.176
+us-nc__hf__2x12__12oc,us-nc,US,"North Carolina, USA",hf,2x12,12,17.08,5.206
+us-nc__hf__2x12__16oc,us-nc,US,"North Carolina, USA",hf,2x12,16,14.83,4.52
+us-nc__hf__2x12__24oc,us-nc,US,"North Carolina, USA",hf,2x12,24,12.08,3.682
+us-nc__cedar__2x6__12oc,us-nc,US,"North Carolina, USA",cedar,2x6,12,8,2.438
+us-nc__cedar__2x6__16oc,us-nc,US,"North Carolina, USA",cedar,2x6,16,7.17,2.185
+us-nc__cedar__2x6__24oc,us-nc,US,"North Carolina, USA",cedar,2x6,24,5.83,1.777
+us-nc__cedar__2x8__12oc,us-nc,US,"North Carolina, USA",cedar,2x8,12,10.5,3.2
+us-nc__cedar__2x8__16oc,us-nc,US,"North Carolina, USA",cedar,2x8,16,9.33,2.844
+us-nc__cedar__2x8__24oc,us-nc,US,"North Carolina, USA",cedar,2x8,24,7.58,2.31
+us-nc__cedar__2x10__12oc,us-nc,US,"North Carolina, USA",cedar,2x10,12,12.75,3.886
+us-nc__cedar__2x10__16oc,us-nc,US,"North Carolina, USA",cedar,2x10,16,11.08,3.377
+us-nc__cedar__2x10__24oc,us-nc,US,"North Carolina, USA",cedar,2x10,24,9,2.743
+us-nc__cedar__2x12__12oc,us-nc,US,"North Carolina, USA",cedar,2x12,12,14.83,4.52
+us-nc__cedar__2x12__16oc,us-nc,US,"North Carolina, USA",cedar,2x12,16,12.83,3.911
+us-nc__cedar__2x12__24oc,us-nc,US,"North Carolina, USA",cedar,2x12,24,10.5,3.2
+us-ga__syp__2x6__12oc,us-ga,US,"Georgia, USA",syp,2x6,12,9.92,3.024
+us-ga__syp__2x6__16oc,us-ga,US,"Georgia, USA",syp,2x6,16,9,2.743
+us-ga__syp__2x6__24oc,us-ga,US,"Georgia, USA",syp,2x6,24,7.58,2.31
+us-ga__syp__2x8__12oc,us-ga,US,"Georgia, USA",syp,2x8,12,13.08,3.987
+us-ga__syp__2x8__16oc,us-ga,US,"Georgia, USA",syp,2x8,16,11.83,3.606
+us-ga__syp__2x8__24oc,us-ga,US,"Georgia, USA",syp,2x8,24,9.67,2.947
+us-ga__syp__2x10__12oc,us-ga,US,"Georgia, USA",syp,2x10,12,16.17,4.929
+us-ga__syp__2x10__16oc,us-ga,US,"Georgia, USA",syp,2x10,16,14,4.267
+us-ga__syp__2x10__24oc,us-ga,US,"Georgia, USA",syp,2x10,24,11.42,3.481
+us-ga__syp__2x12__12oc,us-ga,US,"Georgia, USA",syp,2x12,12,18,5.486
+us-ga__syp__2x12__16oc,us-ga,US,"Georgia, USA",syp,2x12,16,16.5,5.029
+us-ga__syp__2x12__24oc,us-ga,US,"Georgia, USA",syp,2x12,24,13.5,4.115
+us-ga__df__2x6__12oc,us-ga,US,"Georgia, USA",df,2x6,12,9.5,2.896
+us-ga__df__2x6__16oc,us-ga,US,"Georgia, USA",df,2x6,16,8.33,2.539
+us-ga__df__2x6__24oc,us-ga,US,"Georgia, USA",df,2x6,24,6.83,2.082
+us-ga__df__2x8__12oc,us-ga,US,"Georgia, USA",df,2x8,12,12.5,3.81
+us-ga__df__2x8__16oc,us-ga,US,"Georgia, USA",df,2x8,16,11.08,3.377
+us-ga__df__2x8__24oc,us-ga,US,"Georgia, USA",df,2x8,24,9.08,2.768
+us-ga__df__2x10__12oc,us-ga,US,"Georgia, USA",df,2x10,12,15.67,4.776
+us-ga__df__2x10__16oc,us-ga,US,"Georgia, USA",df,2x10,16,13.58,4.139
+us-ga__df__2x10__24oc,us-ga,US,"Georgia, USA",df,2x10,24,11.08,3.377
+us-ga__df__2x12__12oc,us-ga,US,"Georgia, USA",df,2x12,12,18,5.486
+us-ga__df__2x12__16oc,us-ga,US,"Georgia, USA",df,2x12,16,15.75,4.801
+us-ga__df__2x12__24oc,us-ga,US,"Georgia, USA",df,2x12,24,12.83,3.911
+us-ga__spf__2x6__12oc,us-ga,US,"Georgia, USA",spf,2x6,12,8.5,2.591
+us-ga__spf__2x6__16oc,us-ga,US,"Georgia, USA",spf,2x6,16,7.58,2.31
+us-ga__spf__2x6__24oc,us-ga,US,"Georgia, USA",spf,2x6,24,6.17,1.881
+us-ga__spf__2x8__12oc,us-ga,US,"Georgia, USA",spf,2x8,12,11.17,3.405
+us-ga__spf__2x8__16oc,us-ga,US,"Georgia, USA",spf,2x8,16,9.83,2.996
+us-ga__spf__2x8__24oc,us-ga,US,"Georgia, USA",spf,2x8,24,8,2.438
+us-ga__spf__2x10__12oc,us-ga,US,"Georgia, USA",spf,2x10,12,13.67,4.167
+us-ga__spf__2x10__16oc,us-ga,US,"Georgia, USA",spf,2x10,16,11.83,3.606
+us-ga__spf__2x10__24oc,us-ga,US,"Georgia, USA",spf,2x10,24,9.67,2.947
+us-ga__spf__2x12__12oc,us-ga,US,"Georgia, USA",spf,2x12,12,15.83,4.825
+us-ga__spf__2x12__16oc,us-ga,US,"Georgia, USA",spf,2x12,16,13.75,4.191
+us-ga__spf__2x12__24oc,us-ga,US,"Georgia, USA",spf,2x12,24,11.25,3.429
+us-ga__hf__2x6__12oc,us-ga,US,"Georgia, USA",hf,2x6,12,9,2.743
+us-ga__hf__2x6__16oc,us-ga,US,"Georgia, USA",hf,2x6,16,8,2.438
+us-ga__hf__2x6__24oc,us-ga,US,"Georgia, USA",hf,2x6,24,6.5,1.981
+us-ga__hf__2x8__12oc,us-ga,US,"Georgia, USA",hf,2x8,12,11.83,3.606
+us-ga__hf__2x8__16oc,us-ga,US,"Georgia, USA",hf,2x8,16,10.5,3.2
+us-ga__hf__2x8__24oc,us-ga,US,"Georgia, USA",hf,2x8,24,8.58,2.615
+us-ga__hf__2x10__12oc,us-ga,US,"Georgia, USA",hf,2x10,12,14.75,4.496
+us-ga__hf__2x10__16oc,us-ga,US,"Georgia, USA",hf,2x10,16,12.83,3.911
+us-ga__hf__2x10__24oc,us-ga,US,"Georgia, USA",hf,2x10,24,10.42,3.176
+us-ga__hf__2x12__12oc,us-ga,US,"Georgia, USA",hf,2x12,12,17.08,5.206
+us-ga__hf__2x12__16oc,us-ga,US,"Georgia, USA",hf,2x12,16,14.83,4.52
+us-ga__hf__2x12__24oc,us-ga,US,"Georgia, USA",hf,2x12,24,12.08,3.682
+us-ga__cedar__2x6__12oc,us-ga,US,"Georgia, USA",cedar,2x6,12,8,2.438
+us-ga__cedar__2x6__16oc,us-ga,US,"Georgia, USA",cedar,2x6,16,7.17,2.185
+us-ga__cedar__2x6__24oc,us-ga,US,"Georgia, USA",cedar,2x6,24,5.83,1.777
+us-ga__cedar__2x8__12oc,us-ga,US,"Georgia, USA",cedar,2x8,12,10.5,3.2
+us-ga__cedar__2x8__16oc,us-ga,US,"Georgia, USA",cedar,2x8,16,9.33,2.844
+us-ga__cedar__2x8__24oc,us-ga,US,"Georgia, USA",cedar,2x8,24,7.58,2.31
+us-ga__cedar__2x10__12oc,us-ga,US,"Georgia, USA",cedar,2x10,12,12.75,3.886
+us-ga__cedar__2x10__16oc,us-ga,US,"Georgia, USA",cedar,2x10,16,11.08,3.377
+us-ga__cedar__2x10__24oc,us-ga,US,"Georgia, USA",cedar,2x10,24,9,2.743
+us-ga__cedar__2x12__12oc,us-ga,US,"Georgia, USA",cedar,2x12,12,14.83,4.52
+us-ga__cedar__2x12__16oc,us-ga,US,"Georgia, USA",cedar,2x12,16,12.83,3.911
+us-ga__cedar__2x12__24oc,us-ga,US,"Georgia, USA",cedar,2x12,24,10.5,3.2
+us-az__syp__2x6__12oc,us-az,US,"Arizona, USA",syp,2x6,12,9.92,3.024
+us-az__syp__2x6__16oc,us-az,US,"Arizona, USA",syp,2x6,16,9,2.743
+us-az__syp__2x6__24oc,us-az,US,"Arizona, USA",syp,2x6,24,7.58,2.31
+us-az__syp__2x8__12oc,us-az,US,"Arizona, USA",syp,2x8,12,13.08,3.987
+us-az__syp__2x8__16oc,us-az,US,"Arizona, USA",syp,2x8,16,11.83,3.606
+us-az__syp__2x8__24oc,us-az,US,"Arizona, USA",syp,2x8,24,9.67,2.947
+us-az__syp__2x10__12oc,us-az,US,"Arizona, USA",syp,2x10,12,16.17,4.929
+us-az__syp__2x10__16oc,us-az,US,"Arizona, USA",syp,2x10,16,14,4.267
+us-az__syp__2x10__24oc,us-az,US,"Arizona, USA",syp,2x10,24,11.42,3.481
+us-az__syp__2x12__12oc,us-az,US,"Arizona, USA",syp,2x12,12,18,5.486
+us-az__syp__2x12__16oc,us-az,US,"Arizona, USA",syp,2x12,16,16.5,5.029
+us-az__syp__2x12__24oc,us-az,US,"Arizona, USA",syp,2x12,24,13.5,4.115
+us-az__df__2x6__12oc,us-az,US,"Arizona, USA",df,2x6,12,9.5,2.896
+us-az__df__2x6__16oc,us-az,US,"Arizona, USA",df,2x6,16,8.33,2.539
+us-az__df__2x6__24oc,us-az,US,"Arizona, USA",df,2x6,24,6.83,2.082
+us-az__df__2x8__12oc,us-az,US,"Arizona, USA",df,2x8,12,12.5,3.81
+us-az__df__2x8__16oc,us-az,US,"Arizona, USA",df,2x8,16,11.08,3.377
+us-az__df__2x8__24oc,us-az,US,"Arizona, USA",df,2x8,24,9.08,2.768
+us-az__df__2x10__12oc,us-az,US,"Arizona, USA",df,2x10,12,15.67,4.776
+us-az__df__2x10__16oc,us-az,US,"Arizona, USA",df,2x10,16,13.58,4.139
+us-az__df__2x10__24oc,us-az,US,"Arizona, USA",df,2x10,24,11.08,3.377
+us-az__df__2x12__12oc,us-az,US,"Arizona, USA",df,2x12,12,18,5.486
+us-az__df__2x12__16oc,us-az,US,"Arizona, USA",df,2x12,16,15.75,4.801
+us-az__df__2x12__24oc,us-az,US,"Arizona, USA",df,2x12,24,12.83,3.911
+us-az__spf__2x6__12oc,us-az,US,"Arizona, USA",spf,2x6,12,8.5,2.591
+us-az__spf__2x6__16oc,us-az,US,"Arizona, USA",spf,2x6,16,7.58,2.31
+us-az__spf__2x6__24oc,us-az,US,"Arizona, USA",spf,2x6,24,6.17,1.881
+us-az__spf__2x8__12oc,us-az,US,"Arizona, USA",spf,2x8,12,11.17,3.405
+us-az__spf__2x8__16oc,us-az,US,"Arizona, USA",spf,2x8,16,9.83,2.996
+us-az__spf__2x8__24oc,us-az,US,"Arizona, USA",spf,2x8,24,8,2.438
+us-az__spf__2x10__12oc,us-az,US,"Arizona, USA",spf,2x10,12,13.67,4.167
+us-az__spf__2x10__16oc,us-az,US,"Arizona, USA",spf,2x10,16,11.83,3.606
+us-az__spf__2x10__24oc,us-az,US,"Arizona, USA",spf,2x10,24,9.67,2.947
+us-az__spf__2x12__12oc,us-az,US,"Arizona, USA",spf,2x12,12,15.83,4.825
+us-az__spf__2x12__16oc,us-az,US,"Arizona, USA",spf,2x12,16,13.75,4.191
+us-az__spf__2x12__24oc,us-az,US,"Arizona, USA",spf,2x12,24,11.25,3.429
+us-az__hf__2x6__12oc,us-az,US,"Arizona, USA",hf,2x6,12,9,2.743
+us-az__hf__2x6__16oc,us-az,US,"Arizona, USA",hf,2x6,16,8,2.438
+us-az__hf__2x6__24oc,us-az,US,"Arizona, USA",hf,2x6,24,6.5,1.981
+us-az__hf__2x8__12oc,us-az,US,"Arizona, USA",hf,2x8,12,11.83,3.606
+us-az__hf__2x8__16oc,us-az,US,"Arizona, USA",hf,2x8,16,10.5,3.2
+us-az__hf__2x8__24oc,us-az,US,"Arizona, USA",hf,2x8,24,8.58,2.615
+us-az__hf__2x10__12oc,us-az,US,"Arizona, USA",hf,2x10,12,14.75,4.496
+us-az__hf__2x10__16oc,us-az,US,"Arizona, USA",hf,2x10,16,12.83,3.911
+us-az__hf__2x10__24oc,us-az,US,"Arizona, USA",hf,2x10,24,10.42,3.176
+us-az__hf__2x12__12oc,us-az,US,"Arizona, USA",hf,2x12,12,17.08,5.206
+us-az__hf__2x12__16oc,us-az,US,"Arizona, USA",hf,2x12,16,14.83,4.52
+us-az__hf__2x12__24oc,us-az,US,"Arizona, USA",hf,2x12,24,12.08,3.682
+us-az__cedar__2x6__12oc,us-az,US,"Arizona, USA",cedar,2x6,12,8,2.438
+us-az__cedar__2x6__16oc,us-az,US,"Arizona, USA",cedar,2x6,16,7.17,2.185
+us-az__cedar__2x6__24oc,us-az,US,"Arizona, USA",cedar,2x6,24,5.83,1.777
+us-az__cedar__2x8__12oc,us-az,US,"Arizona, USA",cedar,2x8,12,10.5,3.2
+us-az__cedar__2x8__16oc,us-az,US,"Arizona, USA",cedar,2x8,16,9.33,2.844
+us-az__cedar__2x8__24oc,us-az,US,"Arizona, USA",cedar,2x8,24,7.58,2.31
+us-az__cedar__2x10__12oc,us-az,US,"Arizona, USA",cedar,2x10,12,12.75,3.886
+us-az__cedar__2x10__16oc,us-az,US,"Arizona, USA",cedar,2x10,16,11.08,3.377
+us-az__cedar__2x10__24oc,us-az,US,"Arizona, USA",cedar,2x10,24,9,2.743
+us-az__cedar__2x12__12oc,us-az,US,"Arizona, USA",cedar,2x12,12,14.83,4.52
+us-az__cedar__2x12__16oc,us-az,US,"Arizona, USA",cedar,2x12,16,12.83,3.911
+us-az__cedar__2x12__24oc,us-az,US,"Arizona, USA",cedar,2x12,24,10.5,3.2
+us-or__syp__2x6__12oc,us-or,US,"Oregon, USA",syp,2x6,12,9.92,3.024
+us-or__syp__2x6__16oc,us-or,US,"Oregon, USA",syp,2x6,16,9,2.743
+us-or__syp__2x6__24oc,us-or,US,"Oregon, USA",syp,2x6,24,7.58,2.31
+us-or__syp__2x8__12oc,us-or,US,"Oregon, USA",syp,2x8,12,13.08,3.987
+us-or__syp__2x8__16oc,us-or,US,"Oregon, USA",syp,2x8,16,11.83,3.606
+us-or__syp__2x8__24oc,us-or,US,"Oregon, USA",syp,2x8,24,9.67,2.947
+us-or__syp__2x10__12oc,us-or,US,"Oregon, USA",syp,2x10,12,16.17,4.929
+us-or__syp__2x10__16oc,us-or,US,"Oregon, USA",syp,2x10,16,14,4.267
+us-or__syp__2x10__24oc,us-or,US,"Oregon, USA",syp,2x10,24,11.42,3.481
+us-or__syp__2x12__12oc,us-or,US,"Oregon, USA",syp,2x12,12,18,5.486
+us-or__syp__2x12__16oc,us-or,US,"Oregon, USA",syp,2x12,16,16.5,5.029
+us-or__syp__2x12__24oc,us-or,US,"Oregon, USA",syp,2x12,24,13.5,4.115
+us-or__df__2x6__12oc,us-or,US,"Oregon, USA",df,2x6,12,9.5,2.896
+us-or__df__2x6__16oc,us-or,US,"Oregon, USA",df,2x6,16,8.33,2.539
+us-or__df__2x6__24oc,us-or,US,"Oregon, USA",df,2x6,24,6.83,2.082
+us-or__df__2x8__12oc,us-or,US,"Oregon, USA",df,2x8,12,12.5,3.81
+us-or__df__2x8__16oc,us-or,US,"Oregon, USA",df,2x8,16,11.08,3.377
+us-or__df__2x8__24oc,us-or,US,"Oregon, USA",df,2x8,24,9.08,2.768
+us-or__df__2x10__12oc,us-or,US,"Oregon, USA",df,2x10,12,15.67,4.776
+us-or__df__2x10__16oc,us-or,US,"Oregon, USA",df,2x10,16,13.58,4.139
+us-or__df__2x10__24oc,us-or,US,"Oregon, USA",df,2x10,24,11.08,3.377
+us-or__df__2x12__12oc,us-or,US,"Oregon, USA",df,2x12,12,18,5.486
+us-or__df__2x12__16oc,us-or,US,"Oregon, USA",df,2x12,16,15.75,4.801
+us-or__df__2x12__24oc,us-or,US,"Oregon, USA",df,2x12,24,12.83,3.911
+us-or__spf__2x6__12oc,us-or,US,"Oregon, USA",spf,2x6,12,8.5,2.591
+us-or__spf__2x6__16oc,us-or,US,"Oregon, USA",spf,2x6,16,7.58,2.31
+us-or__spf__2x6__24oc,us-or,US,"Oregon, USA",spf,2x6,24,6.17,1.881
+us-or__spf__2x8__12oc,us-or,US,"Oregon, USA",spf,2x8,12,11.17,3.405
+us-or__spf__2x8__16oc,us-or,US,"Oregon, USA",spf,2x8,16,9.83,2.996
+us-or__spf__2x8__24oc,us-or,US,"Oregon, USA",spf,2x8,24,8,2.438
+us-or__spf__2x10__12oc,us-or,US,"Oregon, USA",spf,2x10,12,13.67,4.167
+us-or__spf__2x10__16oc,us-or,US,"Oregon, USA",spf,2x10,16,11.83,3.606
+us-or__spf__2x10__24oc,us-or,US,"Oregon, USA",spf,2x10,24,9.67,2.947
+us-or__spf__2x12__12oc,us-or,US,"Oregon, USA",spf,2x12,12,15.83,4.825
+us-or__spf__2x12__16oc,us-or,US,"Oregon, USA",spf,2x12,16,13.75,4.191
+us-or__spf__2x12__24oc,us-or,US,"Oregon, USA",spf,2x12,24,11.25,3.429
+us-or__hf__2x6__12oc,us-or,US,"Oregon, USA",hf,2x6,12,9,2.743
+us-or__hf__2x6__16oc,us-or,US,"Oregon, USA",hf,2x6,16,8,2.438
+us-or__hf__2x6__24oc,us-or,US,"Oregon, USA",hf,2x6,24,6.5,1.981
+us-or__hf__2x8__12oc,us-or,US,"Oregon, USA",hf,2x8,12,11.83,3.606
+us-or__hf__2x8__16oc,us-or,US,"Oregon, USA",hf,2x8,16,10.5,3.2
+us-or__hf__2x8__24oc,us-or,US,"Oregon, USA",hf,2x8,24,8.58,2.615
+us-or__hf__2x10__12oc,us-or,US,"Oregon, USA",hf,2x10,12,14.75,4.496
+us-or__hf__2x10__16oc,us-or,US,"Oregon, USA",hf,2x10,16,12.83,3.911
+us-or__hf__2x10__24oc,us-or,US,"Oregon, USA",hf,2x10,24,10.42,3.176
+us-or__hf__2x12__12oc,us-or,US,"Oregon, USA",hf,2x12,12,17.08,5.206
+us-or__hf__2x12__16oc,us-or,US,"Oregon, USA",hf,2x12,16,14.83,4.52
+us-or__hf__2x12__24oc,us-or,US,"Oregon, USA",hf,2x12,24,12.08,3.682
+us-or__cedar__2x6__12oc,us-or,US,"Oregon, USA",cedar,2x6,12,8,2.438
+us-or__cedar__2x6__16oc,us-or,US,"Oregon, USA",cedar,2x6,16,7.17,2.185
+us-or__cedar__2x6__24oc,us-or,US,"Oregon, USA",cedar,2x6,24,5.83,1.777
+us-or__cedar__2x8__12oc,us-or,US,"Oregon, USA",cedar,2x8,12,10.5,3.2
+us-or__cedar__2x8__16oc,us-or,US,"Oregon, USA",cedar,2x8,16,9.33,2.844
+us-or__cedar__2x8__24oc,us-or,US,"Oregon, USA",cedar,2x8,24,7.58,2.31
+us-or__cedar__2x10__12oc,us-or,US,"Oregon, USA",cedar,2x10,12,12.75,3.886
+us-or__cedar__2x10__16oc,us-or,US,"Oregon, USA",cedar,2x10,16,11.08,3.377
+us-or__cedar__2x10__24oc,us-or,US,"Oregon, USA",cedar,2x10,24,9,2.743
+us-or__cedar__2x12__12oc,us-or,US,"Oregon, USA",cedar,2x12,12,14.83,4.52
+us-or__cedar__2x12__16oc,us-or,US,"Oregon, USA",cedar,2x12,16,12.83,3.911
+us-or__cedar__2x12__24oc,us-or,US,"Oregon, USA",cedar,2x12,24,10.5,3.2
+us-wi__syp__2x6__12oc,us-wi,US,"Wisconsin, USA",syp,2x6,12,9.42,2.871
+us-wi__syp__2x6__16oc,us-wi,US,"Wisconsin, USA",syp,2x6,16,8.55,2.606
+us-wi__syp__2x6__24oc,us-wi,US,"Wisconsin, USA",syp,2x6,24,7.2,2.195
+us-wi__syp__2x8__12oc,us-wi,US,"Wisconsin, USA",syp,2x8,12,12.43,3.789
+us-wi__syp__2x8__16oc,us-wi,US,"Wisconsin, USA",syp,2x8,16,11.24,3.426
+us-wi__syp__2x8__24oc,us-wi,US,"Wisconsin, USA",syp,2x8,24,9.19,2.801
+us-wi__syp__2x10__12oc,us-wi,US,"Wisconsin, USA",syp,2x10,12,15.36,4.682
+us-wi__syp__2x10__16oc,us-wi,US,"Wisconsin, USA",syp,2x10,16,13.3,4.054
+us-wi__syp__2x10__24oc,us-wi,US,"Wisconsin, USA",syp,2x10,24,10.85,3.307
+us-wi__syp__2x12__12oc,us-wi,US,"Wisconsin, USA",syp,2x12,12,17.1,5.212
+us-wi__syp__2x12__16oc,us-wi,US,"Wisconsin, USA",syp,2x12,16,15.67,4.776
+us-wi__syp__2x12__24oc,us-wi,US,"Wisconsin, USA",syp,2x12,24,12.82,3.908
+us-wi__df__2x6__12oc,us-wi,US,"Wisconsin, USA",df,2x6,12,9.03,2.752
+us-wi__df__2x6__16oc,us-wi,US,"Wisconsin, USA",df,2x6,16,7.91,2.411
+us-wi__df__2x6__24oc,us-wi,US,"Wisconsin, USA",df,2x6,24,6.49,1.978
+us-wi__df__2x8__12oc,us-wi,US,"Wisconsin, USA",df,2x8,12,11.88,3.621
+us-wi__df__2x8__16oc,us-wi,US,"Wisconsin, USA",df,2x8,16,10.53,3.21
+us-wi__df__2x8__24oc,us-wi,US,"Wisconsin, USA",df,2x8,24,8.63,2.63
+us-wi__df__2x10__12oc,us-wi,US,"Wisconsin, USA",df,2x10,12,14.89,4.538
+us-wi__df__2x10__16oc,us-wi,US,"Wisconsin, USA",df,2x10,16,12.9,3.932
+us-wi__df__2x10__24oc,us-wi,US,"Wisconsin, USA",df,2x10,24,10.53,3.21
+us-wi__df__2x12__12oc,us-wi,US,"Wisconsin, USA",df,2x12,12,17.1,5.212
+us-wi__df__2x12__16oc,us-wi,US,"Wisconsin, USA",df,2x12,16,14.96,4.56
+us-wi__df__2x12__24oc,us-wi,US,"Wisconsin, USA",df,2x12,24,12.19,3.716
+us-wi__spf__2x6__12oc,us-wi,US,"Wisconsin, USA",spf,2x6,12,8.07,2.46
+us-wi__spf__2x6__16oc,us-wi,US,"Wisconsin, USA",spf,2x6,16,7.2,2.195
+us-wi__spf__2x6__24oc,us-wi,US,"Wisconsin, USA",spf,2x6,24,5.86,1.786
+us-wi__spf__2x8__12oc,us-wi,US,"Wisconsin, USA",spf,2x8,12,10.61,3.234
+us-wi__spf__2x8__16oc,us-wi,US,"Wisconsin, USA",spf,2x8,16,9.34,2.847
+us-wi__spf__2x8__24oc,us-wi,US,"Wisconsin, USA",spf,2x8,24,7.6,2.316
+us-wi__spf__2x10__12oc,us-wi,US,"Wisconsin, USA",spf,2x10,12,12.99,3.959
+us-wi__spf__2x10__16oc,us-wi,US,"Wisconsin, USA",spf,2x10,16,11.24,3.426
+us-wi__spf__2x10__24oc,us-wi,US,"Wisconsin, USA",spf,2x10,24,9.19,2.801
+us-wi__spf__2x12__12oc,us-wi,US,"Wisconsin, USA",spf,2x12,12,15.04,4.584
+us-wi__spf__2x12__16oc,us-wi,US,"Wisconsin, USA",spf,2x12,16,13.06,3.981
+us-wi__spf__2x12__24oc,us-wi,US,"Wisconsin, USA",spf,2x12,24,10.69,3.258
+us-wi__hf__2x6__12oc,us-wi,US,"Wisconsin, USA",hf,2x6,12,8.55,2.606
+us-wi__hf__2x6__16oc,us-wi,US,"Wisconsin, USA",hf,2x6,16,7.6,2.316
+us-wi__hf__2x6__24oc,us-wi,US,"Wisconsin, USA",hf,2x6,24,6.17,1.881
+us-wi__hf__2x8__12oc,us-wi,US,"Wisconsin, USA",hf,2x8,12,11.24,3.426
+us-wi__hf__2x8__16oc,us-wi,US,"Wisconsin, USA",hf,2x8,16,9.97,3.039
+us-wi__hf__2x8__24oc,us-wi,US,"Wisconsin, USA",hf,2x8,24,8.15,2.484
+us-wi__hf__2x10__12oc,us-wi,US,"Wisconsin, USA",hf,2x10,12,14.01,4.27
+us-wi__hf__2x10__16oc,us-wi,US,"Wisconsin, USA",hf,2x10,16,12.19,3.716
+us-wi__hf__2x10__24oc,us-wi,US,"Wisconsin, USA",hf,2x10,24,9.9,3.018
+us-wi__hf__2x12__12oc,us-wi,US,"Wisconsin, USA",hf,2x12,12,16.23,4.947
+us-wi__hf__2x12__16oc,us-wi,US,"Wisconsin, USA",hf,2x12,16,14.09,4.295
+us-wi__hf__2x12__24oc,us-wi,US,"Wisconsin, USA",hf,2x12,24,11.48,3.499
+us-wi__cedar__2x6__12oc,us-wi,US,"Wisconsin, USA",cedar,2x6,12,7.6,2.316
+us-wi__cedar__2x6__16oc,us-wi,US,"Wisconsin, USA",cedar,2x6,16,6.81,2.076
+us-wi__cedar__2x6__24oc,us-wi,US,"Wisconsin, USA",cedar,2x6,24,5.54,1.689
+us-wi__cedar__2x8__12oc,us-wi,US,"Wisconsin, USA",cedar,2x8,12,9.97,3.039
+us-wi__cedar__2x8__16oc,us-wi,US,"Wisconsin, USA",cedar,2x8,16,8.86,2.701
+us-wi__cedar__2x8__24oc,us-wi,US,"Wisconsin, USA",cedar,2x8,24,7.2,2.195
+us-wi__cedar__2x10__12oc,us-wi,US,"Wisconsin, USA",cedar,2x10,12,12.11,3.691
+us-wi__cedar__2x10__16oc,us-wi,US,"Wisconsin, USA",cedar,2x10,16,10.53,3.21
+us-wi__cedar__2x10__24oc,us-wi,US,"Wisconsin, USA",cedar,2x10,24,8.55,2.606
+us-wi__cedar__2x12__12oc,us-wi,US,"Wisconsin, USA",cedar,2x12,12,14.09,4.295
+us-wi__cedar__2x12__16oc,us-wi,US,"Wisconsin, USA",cedar,2x12,16,12.19,3.716
+us-wi__cedar__2x12__24oc,us-wi,US,"Wisconsin, USA",cedar,2x12,24,9.97,3.039
+us-mo__syp__2x6__12oc,us-mo,US,"Missouri, USA",syp,2x6,12,9.92,3.024
+us-mo__syp__2x6__16oc,us-mo,US,"Missouri, USA",syp,2x6,16,9,2.743
+us-mo__syp__2x6__24oc,us-mo,US,"Missouri, USA",syp,2x6,24,7.58,2.31
+us-mo__syp__2x8__12oc,us-mo,US,"Missouri, USA",syp,2x8,12,13.08,3.987
+us-mo__syp__2x8__16oc,us-mo,US,"Missouri, USA",syp,2x8,16,11.83,3.606
+us-mo__syp__2x8__24oc,us-mo,US,"Missouri, USA",syp,2x8,24,9.67,2.947
+us-mo__syp__2x10__12oc,us-mo,US,"Missouri, USA",syp,2x10,12,16.17,4.929
+us-mo__syp__2x10__16oc,us-mo,US,"Missouri, USA",syp,2x10,16,14,4.267
+us-mo__syp__2x10__24oc,us-mo,US,"Missouri, USA",syp,2x10,24,11.42,3.481
+us-mo__syp__2x12__12oc,us-mo,US,"Missouri, USA",syp,2x12,12,18,5.486
+us-mo__syp__2x12__16oc,us-mo,US,"Missouri, USA",syp,2x12,16,16.5,5.029
+us-mo__syp__2x12__24oc,us-mo,US,"Missouri, USA",syp,2x12,24,13.5,4.115
+us-mo__df__2x6__12oc,us-mo,US,"Missouri, USA",df,2x6,12,9.5,2.896
+us-mo__df__2x6__16oc,us-mo,US,"Missouri, USA",df,2x6,16,8.33,2.539
+us-mo__df__2x6__24oc,us-mo,US,"Missouri, USA",df,2x6,24,6.83,2.082
+us-mo__df__2x8__12oc,us-mo,US,"Missouri, USA",df,2x8,12,12.5,3.81
+us-mo__df__2x8__16oc,us-mo,US,"Missouri, USA",df,2x8,16,11.08,3.377
+us-mo__df__2x8__24oc,us-mo,US,"Missouri, USA",df,2x8,24,9.08,2.768
+us-mo__df__2x10__12oc,us-mo,US,"Missouri, USA",df,2x10,12,15.67,4.776
+us-mo__df__2x10__16oc,us-mo,US,"Missouri, USA",df,2x10,16,13.58,4.139
+us-mo__df__2x10__24oc,us-mo,US,"Missouri, USA",df,2x10,24,11.08,3.377
+us-mo__df__2x12__12oc,us-mo,US,"Missouri, USA",df,2x12,12,18,5.486
+us-mo__df__2x12__16oc,us-mo,US,"Missouri, USA",df,2x12,16,15.75,4.801
+us-mo__df__2x12__24oc,us-mo,US,"Missouri, USA",df,2x12,24,12.83,3.911
+us-mo__spf__2x6__12oc,us-mo,US,"Missouri, USA",spf,2x6,12,8.5,2.591
+us-mo__spf__2x6__16oc,us-mo,US,"Missouri, USA",spf,2x6,16,7.58,2.31
+us-mo__spf__2x6__24oc,us-mo,US,"Missouri, USA",spf,2x6,24,6.17,1.881
+us-mo__spf__2x8__12oc,us-mo,US,"Missouri, USA",spf,2x8,12,11.17,3.405
+us-mo__spf__2x8__16oc,us-mo,US,"Missouri, USA",spf,2x8,16,9.83,2.996
+us-mo__spf__2x8__24oc,us-mo,US,"Missouri, USA",spf,2x8,24,8,2.438
+us-mo__spf__2x10__12oc,us-mo,US,"Missouri, USA",spf,2x10,12,13.67,4.167
+us-mo__spf__2x10__16oc,us-mo,US,"Missouri, USA",spf,2x10,16,11.83,3.606
+us-mo__spf__2x10__24oc,us-mo,US,"Missouri, USA",spf,2x10,24,9.67,2.947
+us-mo__spf__2x12__12oc,us-mo,US,"Missouri, USA",spf,2x12,12,15.83,4.825
+us-mo__spf__2x12__16oc,us-mo,US,"Missouri, USA",spf,2x12,16,13.75,4.191
+us-mo__spf__2x12__24oc,us-mo,US,"Missouri, USA",spf,2x12,24,11.25,3.429
+us-mo__hf__2x6__12oc,us-mo,US,"Missouri, USA",hf,2x6,12,9,2.743
+us-mo__hf__2x6__16oc,us-mo,US,"Missouri, USA",hf,2x6,16,8,2.438
+us-mo__hf__2x6__24oc,us-mo,US,"Missouri, USA",hf,2x6,24,6.5,1.981
+us-mo__hf__2x8__12oc,us-mo,US,"Missouri, USA",hf,2x8,12,11.83,3.606
+us-mo__hf__2x8__16oc,us-mo,US,"Missouri, USA",hf,2x8,16,10.5,3.2
+us-mo__hf__2x8__24oc,us-mo,US,"Missouri, USA",hf,2x8,24,8.58,2.615
+us-mo__hf__2x10__12oc,us-mo,US,"Missouri, USA",hf,2x10,12,14.75,4.496
+us-mo__hf__2x10__16oc,us-mo,US,"Missouri, USA",hf,2x10,16,12.83,3.911
+us-mo__hf__2x10__24oc,us-mo,US,"Missouri, USA",hf,2x10,24,10.42,3.176
+us-mo__hf__2x12__12oc,us-mo,US,"Missouri, USA",hf,2x12,12,17.08,5.206
+us-mo__hf__2x12__16oc,us-mo,US,"Missouri, USA",hf,2x12,16,14.83,4.52
+us-mo__hf__2x12__24oc,us-mo,US,"Missouri, USA",hf,2x12,24,12.08,3.682
+us-mo__cedar__2x6__12oc,us-mo,US,"Missouri, USA",cedar,2x6,12,8,2.438
+us-mo__cedar__2x6__16oc,us-mo,US,"Missouri, USA",cedar,2x6,16,7.17,2.185
+us-mo__cedar__2x6__24oc,us-mo,US,"Missouri, USA",cedar,2x6,24,5.83,1.777
+us-mo__cedar__2x8__12oc,us-mo,US,"Missouri, USA",cedar,2x8,12,10.5,3.2
+us-mo__cedar__2x8__16oc,us-mo,US,"Missouri, USA",cedar,2x8,16,9.33,2.844
+us-mo__cedar__2x8__24oc,us-mo,US,"Missouri, USA",cedar,2x8,24,7.58,2.31
+us-mo__cedar__2x10__12oc,us-mo,US,"Missouri, USA",cedar,2x10,12,12.75,3.886
+us-mo__cedar__2x10__16oc,us-mo,US,"Missouri, USA",cedar,2x10,16,11.08,3.377
+us-mo__cedar__2x10__24oc,us-mo,US,"Missouri, USA",cedar,2x10,24,9,2.743
+us-mo__cedar__2x12__12oc,us-mo,US,"Missouri, USA",cedar,2x12,12,14.83,4.52
+us-mo__cedar__2x12__16oc,us-mo,US,"Missouri, USA",cedar,2x12,16,12.83,3.911
+us-mo__cedar__2x12__24oc,us-mo,US,"Missouri, USA",cedar,2x12,24,10.5,3.2
+us-tn__syp__2x6__12oc,us-tn,US,"Tennessee, USA",syp,2x6,12,9.92,3.024
+us-tn__syp__2x6__16oc,us-tn,US,"Tennessee, USA",syp,2x6,16,9,2.743
+us-tn__syp__2x6__24oc,us-tn,US,"Tennessee, USA",syp,2x6,24,7.58,2.31
+us-tn__syp__2x8__12oc,us-tn,US,"Tennessee, USA",syp,2x8,12,13.08,3.987
+us-tn__syp__2x8__16oc,us-tn,US,"Tennessee, USA",syp,2x8,16,11.83,3.606
+us-tn__syp__2x8__24oc,us-tn,US,"Tennessee, USA",syp,2x8,24,9.67,2.947
+us-tn__syp__2x10__12oc,us-tn,US,"Tennessee, USA",syp,2x10,12,16.17,4.929
+us-tn__syp__2x10__16oc,us-tn,US,"Tennessee, USA",syp,2x10,16,14,4.267
+us-tn__syp__2x10__24oc,us-tn,US,"Tennessee, USA",syp,2x10,24,11.42,3.481
+us-tn__syp__2x12__12oc,us-tn,US,"Tennessee, USA",syp,2x12,12,18,5.486
+us-tn__syp__2x12__16oc,us-tn,US,"Tennessee, USA",syp,2x12,16,16.5,5.029
+us-tn__syp__2x12__24oc,us-tn,US,"Tennessee, USA",syp,2x12,24,13.5,4.115
+us-tn__df__2x6__12oc,us-tn,US,"Tennessee, USA",df,2x6,12,9.5,2.896
+us-tn__df__2x6__16oc,us-tn,US,"Tennessee, USA",df,2x6,16,8.33,2.539
+us-tn__df__2x6__24oc,us-tn,US,"Tennessee, USA",df,2x6,24,6.83,2.082
+us-tn__df__2x8__12oc,us-tn,US,"Tennessee, USA",df,2x8,12,12.5,3.81
+us-tn__df__2x8__16oc,us-tn,US,"Tennessee, USA",df,2x8,16,11.08,3.377
+us-tn__df__2x8__24oc,us-tn,US,"Tennessee, USA",df,2x8,24,9.08,2.768
+us-tn__df__2x10__12oc,us-tn,US,"Tennessee, USA",df,2x10,12,15.67,4.776
+us-tn__df__2x10__16oc,us-tn,US,"Tennessee, USA",df,2x10,16,13.58,4.139
+us-tn__df__2x10__24oc,us-tn,US,"Tennessee, USA",df,2x10,24,11.08,3.377
+us-tn__df__2x12__12oc,us-tn,US,"Tennessee, USA",df,2x12,12,18,5.486
+us-tn__df__2x12__16oc,us-tn,US,"Tennessee, USA",df,2x12,16,15.75,4.801
+us-tn__df__2x12__24oc,us-tn,US,"Tennessee, USA",df,2x12,24,12.83,3.911
+us-tn__spf__2x6__12oc,us-tn,US,"Tennessee, USA",spf,2x6,12,8.5,2.591
+us-tn__spf__2x6__16oc,us-tn,US,"Tennessee, USA",spf,2x6,16,7.58,2.31
+us-tn__spf__2x6__24oc,us-tn,US,"Tennessee, USA",spf,2x6,24,6.17,1.881
+us-tn__spf__2x8__12oc,us-tn,US,"Tennessee, USA",spf,2x8,12,11.17,3.405
+us-tn__spf__2x8__16oc,us-tn,US,"Tennessee, USA",spf,2x8,16,9.83,2.996
+us-tn__spf__2x8__24oc,us-tn,US,"Tennessee, USA",spf,2x8,24,8,2.438
+us-tn__spf__2x10__12oc,us-tn,US,"Tennessee, USA",spf,2x10,12,13.67,4.167
+us-tn__spf__2x10__16oc,us-tn,US,"Tennessee, USA",spf,2x10,16,11.83,3.606
+us-tn__spf__2x10__24oc,us-tn,US,"Tennessee, USA",spf,2x10,24,9.67,2.947
+us-tn__spf__2x12__12oc,us-tn,US,"Tennessee, USA",spf,2x12,12,15.83,4.825
+us-tn__spf__2x12__16oc,us-tn,US,"Tennessee, USA",spf,2x12,16,13.75,4.191
+us-tn__spf__2x12__24oc,us-tn,US,"Tennessee, USA",spf,2x12,24,11.25,3.429
+us-tn__hf__2x6__12oc,us-tn,US,"Tennessee, USA",hf,2x6,12,9,2.743
+us-tn__hf__2x6__16oc,us-tn,US,"Tennessee, USA",hf,2x6,16,8,2.438
+us-tn__hf__2x6__24oc,us-tn,US,"Tennessee, USA",hf,2x6,24,6.5,1.981
+us-tn__hf__2x8__12oc,us-tn,US,"Tennessee, USA",hf,2x8,12,11.83,3.606
+us-tn__hf__2x8__16oc,us-tn,US,"Tennessee, USA",hf,2x8,16,10.5,3.2
+us-tn__hf__2x8__24oc,us-tn,US,"Tennessee, USA",hf,2x8,24,8.58,2.615
+us-tn__hf__2x10__12oc,us-tn,US,"Tennessee, USA",hf,2x10,12,14.75,4.496
+us-tn__hf__2x10__16oc,us-tn,US,"Tennessee, USA",hf,2x10,16,12.83,3.911
+us-tn__hf__2x10__24oc,us-tn,US,"Tennessee, USA",hf,2x10,24,10.42,3.176
+us-tn__hf__2x12__12oc,us-tn,US,"Tennessee, USA",hf,2x12,12,17.08,5.206
+us-tn__hf__2x12__16oc,us-tn,US,"Tennessee, USA",hf,2x12,16,14.83,4.52
+us-tn__hf__2x12__24oc,us-tn,US,"Tennessee, USA",hf,2x12,24,12.08,3.682
+us-tn__cedar__2x6__12oc,us-tn,US,"Tennessee, USA",cedar,2x6,12,8,2.438
+us-tn__cedar__2x6__16oc,us-tn,US,"Tennessee, USA",cedar,2x6,16,7.17,2.185
+us-tn__cedar__2x6__24oc,us-tn,US,"Tennessee, USA",cedar,2x6,24,5.83,1.777
+us-tn__cedar__2x8__12oc,us-tn,US,"Tennessee, USA",cedar,2x8,12,10.5,3.2
+us-tn__cedar__2x8__16oc,us-tn,US,"Tennessee, USA",cedar,2x8,16,9.33,2.844
+us-tn__cedar__2x8__24oc,us-tn,US,"Tennessee, USA",cedar,2x8,24,7.58,2.31
+us-tn__cedar__2x10__12oc,us-tn,US,"Tennessee, USA",cedar,2x10,12,12.75,3.886
+us-tn__cedar__2x10__16oc,us-tn,US,"Tennessee, USA",cedar,2x10,16,11.08,3.377
+us-tn__cedar__2x10__24oc,us-tn,US,"Tennessee, USA",cedar,2x10,24,9,2.743
+us-tn__cedar__2x12__12oc,us-tn,US,"Tennessee, USA",cedar,2x12,12,14.83,4.52
+us-tn__cedar__2x12__16oc,us-tn,US,"Tennessee, USA",cedar,2x12,16,12.83,3.911
+us-tn__cedar__2x12__24oc,us-tn,US,"Tennessee, USA",cedar,2x12,24,10.5,3.2
+us-in__syp__2x6__12oc,us-in,US,"Indiana, USA",syp,2x6,12,9.92,3.024
+us-in__syp__2x6__16oc,us-in,US,"Indiana, USA",syp,2x6,16,9,2.743
+us-in__syp__2x6__24oc,us-in,US,"Indiana, USA",syp,2x6,24,7.58,2.31
+us-in__syp__2x8__12oc,us-in,US,"Indiana, USA",syp,2x8,12,13.08,3.987
+us-in__syp__2x8__16oc,us-in,US,"Indiana, USA",syp,2x8,16,11.83,3.606
+us-in__syp__2x8__24oc,us-in,US,"Indiana, USA",syp,2x8,24,9.67,2.947
+us-in__syp__2x10__12oc,us-in,US,"Indiana, USA",syp,2x10,12,16.17,4.929
+us-in__syp__2x10__16oc,us-in,US,"Indiana, USA",syp,2x10,16,14,4.267
+us-in__syp__2x10__24oc,us-in,US,"Indiana, USA",syp,2x10,24,11.42,3.481
+us-in__syp__2x12__12oc,us-in,US,"Indiana, USA",syp,2x12,12,18,5.486
+us-in__syp__2x12__16oc,us-in,US,"Indiana, USA",syp,2x12,16,16.5,5.029
+us-in__syp__2x12__24oc,us-in,US,"Indiana, USA",syp,2x12,24,13.5,4.115
+us-in__df__2x6__12oc,us-in,US,"Indiana, USA",df,2x6,12,9.5,2.896
+us-in__df__2x6__16oc,us-in,US,"Indiana, USA",df,2x6,16,8.33,2.539
+us-in__df__2x6__24oc,us-in,US,"Indiana, USA",df,2x6,24,6.83,2.082
+us-in__df__2x8__12oc,us-in,US,"Indiana, USA",df,2x8,12,12.5,3.81
+us-in__df__2x8__16oc,us-in,US,"Indiana, USA",df,2x8,16,11.08,3.377
+us-in__df__2x8__24oc,us-in,US,"Indiana, USA",df,2x8,24,9.08,2.768
+us-in__df__2x10__12oc,us-in,US,"Indiana, USA",df,2x10,12,15.67,4.776
+us-in__df__2x10__16oc,us-in,US,"Indiana, USA",df,2x10,16,13.58,4.139
+us-in__df__2x10__24oc,us-in,US,"Indiana, USA",df,2x10,24,11.08,3.377
+us-in__df__2x12__12oc,us-in,US,"Indiana, USA",df,2x12,12,18,5.486
+us-in__df__2x12__16oc,us-in,US,"Indiana, USA",df,2x12,16,15.75,4.801
+us-in__df__2x12__24oc,us-in,US,"Indiana, USA",df,2x12,24,12.83,3.911
+us-in__spf__2x6__12oc,us-in,US,"Indiana, USA",spf,2x6,12,8.5,2.591
+us-in__spf__2x6__16oc,us-in,US,"Indiana, USA",spf,2x6,16,7.58,2.31
+us-in__spf__2x6__24oc,us-in,US,"Indiana, USA",spf,2x6,24,6.17,1.881
+us-in__spf__2x8__12oc,us-in,US,"Indiana, USA",spf,2x8,12,11.17,3.405
+us-in__spf__2x8__16oc,us-in,US,"Indiana, USA",spf,2x8,16,9.83,2.996
+us-in__spf__2x8__24oc,us-in,US,"Indiana, USA",spf,2x8,24,8,2.438
+us-in__spf__2x10__12oc,us-in,US,"Indiana, USA",spf,2x10,12,13.67,4.167
+us-in__spf__2x10__16oc,us-in,US,"Indiana, USA",spf,2x10,16,11.83,3.606
+us-in__spf__2x10__24oc,us-in,US,"Indiana, USA",spf,2x10,24,9.67,2.947
+us-in__spf__2x12__12oc,us-in,US,"Indiana, USA",spf,2x12,12,15.83,4.825
+us-in__spf__2x12__16oc,us-in,US,"Indiana, USA",spf,2x12,16,13.75,4.191
+us-in__spf__2x12__24oc,us-in,US,"Indiana, USA",spf,2x12,24,11.25,3.429
+us-in__hf__2x6__12oc,us-in,US,"Indiana, USA",hf,2x6,12,9,2.743
+us-in__hf__2x6__16oc,us-in,US,"Indiana, USA",hf,2x6,16,8,2.438
+us-in__hf__2x6__24oc,us-in,US,"Indiana, USA",hf,2x6,24,6.5,1.981
+us-in__hf__2x8__12oc,us-in,US,"Indiana, USA",hf,2x8,12,11.83,3.606
+us-in__hf__2x8__16oc,us-in,US,"Indiana, USA",hf,2x8,16,10.5,3.2
+us-in__hf__2x8__24oc,us-in,US,"Indiana, USA",hf,2x8,24,8.58,2.615
+us-in__hf__2x10__12oc,us-in,US,"Indiana, USA",hf,2x10,12,14.75,4.496
+us-in__hf__2x10__16oc,us-in,US,"Indiana, USA",hf,2x10,16,12.83,3.911
+us-in__hf__2x10__24oc,us-in,US,"Indiana, USA",hf,2x10,24,10.42,3.176
+us-in__hf__2x12__12oc,us-in,US,"Indiana, USA",hf,2x12,12,17.08,5.206
+us-in__hf__2x12__16oc,us-in,US,"Indiana, USA",hf,2x12,16,14.83,4.52
+us-in__hf__2x12__24oc,us-in,US,"Indiana, USA",hf,2x12,24,12.08,3.682
+us-in__cedar__2x6__12oc,us-in,US,"Indiana, USA",cedar,2x6,12,8,2.438
+us-in__cedar__2x6__16oc,us-in,US,"Indiana, USA",cedar,2x6,16,7.17,2.185
+us-in__cedar__2x6__24oc,us-in,US,"Indiana, USA",cedar,2x6,24,5.83,1.777
+us-in__cedar__2x8__12oc,us-in,US,"Indiana, USA",cedar,2x8,12,10.5,3.2
+us-in__cedar__2x8__16oc,us-in,US,"Indiana, USA",cedar,2x8,16,9.33,2.844
+us-in__cedar__2x8__24oc,us-in,US,"Indiana, USA",cedar,2x8,24,7.58,2.31
+us-in__cedar__2x10__12oc,us-in,US,"Indiana, USA",cedar,2x10,12,12.75,3.886
+us-in__cedar__2x10__16oc,us-in,US,"Indiana, USA",cedar,2x10,16,11.08,3.377
+us-in__cedar__2x10__24oc,us-in,US,"Indiana, USA",cedar,2x10,24,9,2.743
+us-in__cedar__2x12__12oc,us-in,US,"Indiana, USA",cedar,2x12,12,14.83,4.52
+us-in__cedar__2x12__16oc,us-in,US,"Indiana, USA",cedar,2x12,16,12.83,3.911
+us-in__cedar__2x12__24oc,us-in,US,"Indiana, USA",cedar,2x12,24,10.5,3.2
+us-md__syp__2x6__12oc,us-md,US,"Maryland, USA",syp,2x6,12,9.92,3.024
+us-md__syp__2x6__16oc,us-md,US,"Maryland, USA",syp,2x6,16,9,2.743
+us-md__syp__2x6__24oc,us-md,US,"Maryland, USA",syp,2x6,24,7.58,2.31
+us-md__syp__2x8__12oc,us-md,US,"Maryland, USA",syp,2x8,12,13.08,3.987
+us-md__syp__2x8__16oc,us-md,US,"Maryland, USA",syp,2x8,16,11.83,3.606
+us-md__syp__2x8__24oc,us-md,US,"Maryland, USA",syp,2x8,24,9.67,2.947
+us-md__syp__2x10__12oc,us-md,US,"Maryland, USA",syp,2x10,12,16.17,4.929
+us-md__syp__2x10__16oc,us-md,US,"Maryland, USA",syp,2x10,16,14,4.267
+us-md__syp__2x10__24oc,us-md,US,"Maryland, USA",syp,2x10,24,11.42,3.481
+us-md__syp__2x12__12oc,us-md,US,"Maryland, USA",syp,2x12,12,18,5.486
+us-md__syp__2x12__16oc,us-md,US,"Maryland, USA",syp,2x12,16,16.5,5.029
+us-md__syp__2x12__24oc,us-md,US,"Maryland, USA",syp,2x12,24,13.5,4.115
+us-md__df__2x6__12oc,us-md,US,"Maryland, USA",df,2x6,12,9.5,2.896
+us-md__df__2x6__16oc,us-md,US,"Maryland, USA",df,2x6,16,8.33,2.539
+us-md__df__2x6__24oc,us-md,US,"Maryland, USA",df,2x6,24,6.83,2.082
+us-md__df__2x8__12oc,us-md,US,"Maryland, USA",df,2x8,12,12.5,3.81
+us-md__df__2x8__16oc,us-md,US,"Maryland, USA",df,2x8,16,11.08,3.377
+us-md__df__2x8__24oc,us-md,US,"Maryland, USA",df,2x8,24,9.08,2.768
+us-md__df__2x10__12oc,us-md,US,"Maryland, USA",df,2x10,12,15.67,4.776
+us-md__df__2x10__16oc,us-md,US,"Maryland, USA",df,2x10,16,13.58,4.139
+us-md__df__2x10__24oc,us-md,US,"Maryland, USA",df,2x10,24,11.08,3.377
+us-md__df__2x12__12oc,us-md,US,"Maryland, USA",df,2x12,12,18,5.486
+us-md__df__2x12__16oc,us-md,US,"Maryland, USA",df,2x12,16,15.75,4.801
+us-md__df__2x12__24oc,us-md,US,"Maryland, USA",df,2x12,24,12.83,3.911
+us-md__spf__2x6__12oc,us-md,US,"Maryland, USA",spf,2x6,12,8.5,2.591
+us-md__spf__2x6__16oc,us-md,US,"Maryland, USA",spf,2x6,16,7.58,2.31
+us-md__spf__2x6__24oc,us-md,US,"Maryland, USA",spf,2x6,24,6.17,1.881
+us-md__spf__2x8__12oc,us-md,US,"Maryland, USA",spf,2x8,12,11.17,3.405
+us-md__spf__2x8__16oc,us-md,US,"Maryland, USA",spf,2x8,16,9.83,2.996
+us-md__spf__2x8__24oc,us-md,US,"Maryland, USA",spf,2x8,24,8,2.438
+us-md__spf__2x10__12oc,us-md,US,"Maryland, USA",spf,2x10,12,13.67,4.167
+us-md__spf__2x10__16oc,us-md,US,"Maryland, USA",spf,2x10,16,11.83,3.606
+us-md__spf__2x10__24oc,us-md,US,"Maryland, USA",spf,2x10,24,9.67,2.947
+us-md__spf__2x12__12oc,us-md,US,"Maryland, USA",spf,2x12,12,15.83,4.825
+us-md__spf__2x12__16oc,us-md,US,"Maryland, USA",spf,2x12,16,13.75,4.191
+us-md__spf__2x12__24oc,us-md,US,"Maryland, USA",spf,2x12,24,11.25,3.429
+us-md__hf__2x6__12oc,us-md,US,"Maryland, USA",hf,2x6,12,9,2.743
+us-md__hf__2x6__16oc,us-md,US,"Maryland, USA",hf,2x6,16,8,2.438
+us-md__hf__2x6__24oc,us-md,US,"Maryland, USA",hf,2x6,24,6.5,1.981
+us-md__hf__2x8__12oc,us-md,US,"Maryland, USA",hf,2x8,12,11.83,3.606
+us-md__hf__2x8__16oc,us-md,US,"Maryland, USA",hf,2x8,16,10.5,3.2
+us-md__hf__2x8__24oc,us-md,US,"Maryland, USA",hf,2x8,24,8.58,2.615
+us-md__hf__2x10__12oc,us-md,US,"Maryland, USA",hf,2x10,12,14.75,4.496
+us-md__hf__2x10__16oc,us-md,US,"Maryland, USA",hf,2x10,16,12.83,3.911
+us-md__hf__2x10__24oc,us-md,US,"Maryland, USA",hf,2x10,24,10.42,3.176
+us-md__hf__2x12__12oc,us-md,US,"Maryland, USA",hf,2x12,12,17.08,5.206
+us-md__hf__2x12__16oc,us-md,US,"Maryland, USA",hf,2x12,16,14.83,4.52
+us-md__hf__2x12__24oc,us-md,US,"Maryland, USA",hf,2x12,24,12.08,3.682
+us-md__cedar__2x6__12oc,us-md,US,"Maryland, USA",cedar,2x6,12,8,2.438
+us-md__cedar__2x6__16oc,us-md,US,"Maryland, USA",cedar,2x6,16,7.17,2.185
+us-md__cedar__2x6__24oc,us-md,US,"Maryland, USA",cedar,2x6,24,5.83,1.777
+us-md__cedar__2x8__12oc,us-md,US,"Maryland, USA",cedar,2x8,12,10.5,3.2
+us-md__cedar__2x8__16oc,us-md,US,"Maryland, USA",cedar,2x8,16,9.33,2.844
+us-md__cedar__2x8__24oc,us-md,US,"Maryland, USA",cedar,2x8,24,7.58,2.31
+us-md__cedar__2x10__12oc,us-md,US,"Maryland, USA",cedar,2x10,12,12.75,3.886
+us-md__cedar__2x10__16oc,us-md,US,"Maryland, USA",cedar,2x10,16,11.08,3.377
+us-md__cedar__2x10__24oc,us-md,US,"Maryland, USA",cedar,2x10,24,9,2.743
+us-md__cedar__2x12__12oc,us-md,US,"Maryland, USA",cedar,2x12,12,14.83,4.52
+us-md__cedar__2x12__16oc,us-md,US,"Maryland, USA",cedar,2x12,16,12.83,3.911
+us-md__cedar__2x12__24oc,us-md,US,"Maryland, USA",cedar,2x12,24,10.5,3.2
+us-ct__syp__2x6__12oc,us-ct,US,"Connecticut, USA",syp,2x6,12,9.92,3.024
+us-ct__syp__2x6__16oc,us-ct,US,"Connecticut, USA",syp,2x6,16,9,2.743
+us-ct__syp__2x6__24oc,us-ct,US,"Connecticut, USA",syp,2x6,24,7.58,2.31
+us-ct__syp__2x8__12oc,us-ct,US,"Connecticut, USA",syp,2x8,12,13.08,3.987
+us-ct__syp__2x8__16oc,us-ct,US,"Connecticut, USA",syp,2x8,16,11.83,3.606
+us-ct__syp__2x8__24oc,us-ct,US,"Connecticut, USA",syp,2x8,24,9.67,2.947
+us-ct__syp__2x10__12oc,us-ct,US,"Connecticut, USA",syp,2x10,12,16.17,4.929
+us-ct__syp__2x10__16oc,us-ct,US,"Connecticut, USA",syp,2x10,16,14,4.267
+us-ct__syp__2x10__24oc,us-ct,US,"Connecticut, USA",syp,2x10,24,11.42,3.481
+us-ct__syp__2x12__12oc,us-ct,US,"Connecticut, USA",syp,2x12,12,18,5.486
+us-ct__syp__2x12__16oc,us-ct,US,"Connecticut, USA",syp,2x12,16,16.5,5.029
+us-ct__syp__2x12__24oc,us-ct,US,"Connecticut, USA",syp,2x12,24,13.5,4.115
+us-ct__df__2x6__12oc,us-ct,US,"Connecticut, USA",df,2x6,12,9.5,2.896
+us-ct__df__2x6__16oc,us-ct,US,"Connecticut, USA",df,2x6,16,8.33,2.539
+us-ct__df__2x6__24oc,us-ct,US,"Connecticut, USA",df,2x6,24,6.83,2.082
+us-ct__df__2x8__12oc,us-ct,US,"Connecticut, USA",df,2x8,12,12.5,3.81
+us-ct__df__2x8__16oc,us-ct,US,"Connecticut, USA",df,2x8,16,11.08,3.377
+us-ct__df__2x8__24oc,us-ct,US,"Connecticut, USA",df,2x8,24,9.08,2.768
+us-ct__df__2x10__12oc,us-ct,US,"Connecticut, USA",df,2x10,12,15.67,4.776
+us-ct__df__2x10__16oc,us-ct,US,"Connecticut, USA",df,2x10,16,13.58,4.139
+us-ct__df__2x10__24oc,us-ct,US,"Connecticut, USA",df,2x10,24,11.08,3.377
+us-ct__df__2x12__12oc,us-ct,US,"Connecticut, USA",df,2x12,12,18,5.486
+us-ct__df__2x12__16oc,us-ct,US,"Connecticut, USA",df,2x12,16,15.75,4.801
+us-ct__df__2x12__24oc,us-ct,US,"Connecticut, USA",df,2x12,24,12.83,3.911
+us-ct__spf__2x6__12oc,us-ct,US,"Connecticut, USA",spf,2x6,12,8.5,2.591
+us-ct__spf__2x6__16oc,us-ct,US,"Connecticut, USA",spf,2x6,16,7.58,2.31
+us-ct__spf__2x6__24oc,us-ct,US,"Connecticut, USA",spf,2x6,24,6.17,1.881
+us-ct__spf__2x8__12oc,us-ct,US,"Connecticut, USA",spf,2x8,12,11.17,3.405
+us-ct__spf__2x8__16oc,us-ct,US,"Connecticut, USA",spf,2x8,16,9.83,2.996
+us-ct__spf__2x8__24oc,us-ct,US,"Connecticut, USA",spf,2x8,24,8,2.438
+us-ct__spf__2x10__12oc,us-ct,US,"Connecticut, USA",spf,2x10,12,13.67,4.167
+us-ct__spf__2x10__16oc,us-ct,US,"Connecticut, USA",spf,2x10,16,11.83,3.606
+us-ct__spf__2x10__24oc,us-ct,US,"Connecticut, USA",spf,2x10,24,9.67,2.947
+us-ct__spf__2x12__12oc,us-ct,US,"Connecticut, USA",spf,2x12,12,15.83,4.825
+us-ct__spf__2x12__16oc,us-ct,US,"Connecticut, USA",spf,2x12,16,13.75,4.191
+us-ct__spf__2x12__24oc,us-ct,US,"Connecticut, USA",spf,2x12,24,11.25,3.429
+us-ct__hf__2x6__12oc,us-ct,US,"Connecticut, USA",hf,2x6,12,9,2.743
+us-ct__hf__2x6__16oc,us-ct,US,"Connecticut, USA",hf,2x6,16,8,2.438
+us-ct__hf__2x6__24oc,us-ct,US,"Connecticut, USA",hf,2x6,24,6.5,1.981
+us-ct__hf__2x8__12oc,us-ct,US,"Connecticut, USA",hf,2x8,12,11.83,3.606
+us-ct__hf__2x8__16oc,us-ct,US,"Connecticut, USA",hf,2x8,16,10.5,3.2
+us-ct__hf__2x8__24oc,us-ct,US,"Connecticut, USA",hf,2x8,24,8.58,2.615
+us-ct__hf__2x10__12oc,us-ct,US,"Connecticut, USA",hf,2x10,12,14.75,4.496
+us-ct__hf__2x10__16oc,us-ct,US,"Connecticut, USA",hf,2x10,16,12.83,3.911
+us-ct__hf__2x10__24oc,us-ct,US,"Connecticut, USA",hf,2x10,24,10.42,3.176
+us-ct__hf__2x12__12oc,us-ct,US,"Connecticut, USA",hf,2x12,12,17.08,5.206
+us-ct__hf__2x12__16oc,us-ct,US,"Connecticut, USA",hf,2x12,16,14.83,4.52
+us-ct__hf__2x12__24oc,us-ct,US,"Connecticut, USA",hf,2x12,24,12.08,3.682
+us-ct__cedar__2x6__12oc,us-ct,US,"Connecticut, USA",cedar,2x6,12,8,2.438
+us-ct__cedar__2x6__16oc,us-ct,US,"Connecticut, USA",cedar,2x6,16,7.17,2.185
+us-ct__cedar__2x6__24oc,us-ct,US,"Connecticut, USA",cedar,2x6,24,5.83,1.777
+us-ct__cedar__2x8__12oc,us-ct,US,"Connecticut, USA",cedar,2x8,12,10.5,3.2
+us-ct__cedar__2x8__16oc,us-ct,US,"Connecticut, USA",cedar,2x8,16,9.33,2.844
+us-ct__cedar__2x8__24oc,us-ct,US,"Connecticut, USA",cedar,2x8,24,7.58,2.31
+us-ct__cedar__2x10__12oc,us-ct,US,"Connecticut, USA",cedar,2x10,12,12.75,3.886
+us-ct__cedar__2x10__16oc,us-ct,US,"Connecticut, USA",cedar,2x10,16,11.08,3.377
+us-ct__cedar__2x10__24oc,us-ct,US,"Connecticut, USA",cedar,2x10,24,9,2.743
+us-ct__cedar__2x12__12oc,us-ct,US,"Connecticut, USA",cedar,2x12,12,14.83,4.52
+us-ct__cedar__2x12__16oc,us-ct,US,"Connecticut, USA",cedar,2x12,16,12.83,3.911
+us-ct__cedar__2x12__24oc,us-ct,US,"Connecticut, USA",cedar,2x12,24,10.5,3.2
+us-ut__syp__2x6__12oc,us-ut,US,"Utah, USA",syp,2x6,12,9.92,3.024
+us-ut__syp__2x6__16oc,us-ut,US,"Utah, USA",syp,2x6,16,9,2.743
+us-ut__syp__2x6__24oc,us-ut,US,"Utah, USA",syp,2x6,24,7.58,2.31
+us-ut__syp__2x8__12oc,us-ut,US,"Utah, USA",syp,2x8,12,13.08,3.987
+us-ut__syp__2x8__16oc,us-ut,US,"Utah, USA",syp,2x8,16,11.83,3.606
+us-ut__syp__2x8__24oc,us-ut,US,"Utah, USA",syp,2x8,24,9.67,2.947
+us-ut__syp__2x10__12oc,us-ut,US,"Utah, USA",syp,2x10,12,16.17,4.929
+us-ut__syp__2x10__16oc,us-ut,US,"Utah, USA",syp,2x10,16,14,4.267
+us-ut__syp__2x10__24oc,us-ut,US,"Utah, USA",syp,2x10,24,11.42,3.481
+us-ut__syp__2x12__12oc,us-ut,US,"Utah, USA",syp,2x12,12,18,5.486
+us-ut__syp__2x12__16oc,us-ut,US,"Utah, USA",syp,2x12,16,16.5,5.029
+us-ut__syp__2x12__24oc,us-ut,US,"Utah, USA",syp,2x12,24,13.5,4.115
+us-ut__df__2x6__12oc,us-ut,US,"Utah, USA",df,2x6,12,9.5,2.896
+us-ut__df__2x6__16oc,us-ut,US,"Utah, USA",df,2x6,16,8.33,2.539
+us-ut__df__2x6__24oc,us-ut,US,"Utah, USA",df,2x6,24,6.83,2.082
+us-ut__df__2x8__12oc,us-ut,US,"Utah, USA",df,2x8,12,12.5,3.81
+us-ut__df__2x8__16oc,us-ut,US,"Utah, USA",df,2x8,16,11.08,3.377
+us-ut__df__2x8__24oc,us-ut,US,"Utah, USA",df,2x8,24,9.08,2.768
+us-ut__df__2x10__12oc,us-ut,US,"Utah, USA",df,2x10,12,15.67,4.776
+us-ut__df__2x10__16oc,us-ut,US,"Utah, USA",df,2x10,16,13.58,4.139
+us-ut__df__2x10__24oc,us-ut,US,"Utah, USA",df,2x10,24,11.08,3.377
+us-ut__df__2x12__12oc,us-ut,US,"Utah, USA",df,2x12,12,18,5.486
+us-ut__df__2x12__16oc,us-ut,US,"Utah, USA",df,2x12,16,15.75,4.801
+us-ut__df__2x12__24oc,us-ut,US,"Utah, USA",df,2x12,24,12.83,3.911
+us-ut__spf__2x6__12oc,us-ut,US,"Utah, USA",spf,2x6,12,8.5,2.591
+us-ut__spf__2x6__16oc,us-ut,US,"Utah, USA",spf,2x6,16,7.58,2.31
+us-ut__spf__2x6__24oc,us-ut,US,"Utah, USA",spf,2x6,24,6.17,1.881
+us-ut__spf__2x8__12oc,us-ut,US,"Utah, USA",spf,2x8,12,11.17,3.405
+us-ut__spf__2x8__16oc,us-ut,US,"Utah, USA",spf,2x8,16,9.83,2.996
+us-ut__spf__2x8__24oc,us-ut,US,"Utah, USA",spf,2x8,24,8,2.438
+us-ut__spf__2x10__12oc,us-ut,US,"Utah, USA",spf,2x10,12,13.67,4.167
+us-ut__spf__2x10__16oc,us-ut,US,"Utah, USA",spf,2x10,16,11.83,3.606
+us-ut__spf__2x10__24oc,us-ut,US,"Utah, USA",spf,2x10,24,9.67,2.947
+us-ut__spf__2x12__12oc,us-ut,US,"Utah, USA",spf,2x12,12,15.83,4.825
+us-ut__spf__2x12__16oc,us-ut,US,"Utah, USA",spf,2x12,16,13.75,4.191
+us-ut__spf__2x12__24oc,us-ut,US,"Utah, USA",spf,2x12,24,11.25,3.429
+us-ut__hf__2x6__12oc,us-ut,US,"Utah, USA",hf,2x6,12,9,2.743
+us-ut__hf__2x6__16oc,us-ut,US,"Utah, USA",hf,2x6,16,8,2.438
+us-ut__hf__2x6__24oc,us-ut,US,"Utah, USA",hf,2x6,24,6.5,1.981
+us-ut__hf__2x8__12oc,us-ut,US,"Utah, USA",hf,2x8,12,11.83,3.606
+us-ut__hf__2x8__16oc,us-ut,US,"Utah, USA",hf,2x8,16,10.5,3.2
+us-ut__hf__2x8__24oc,us-ut,US,"Utah, USA",hf,2x8,24,8.58,2.615
+us-ut__hf__2x10__12oc,us-ut,US,"Utah, USA",hf,2x10,12,14.75,4.496
+us-ut__hf__2x10__16oc,us-ut,US,"Utah, USA",hf,2x10,16,12.83,3.911
+us-ut__hf__2x10__24oc,us-ut,US,"Utah, USA",hf,2x10,24,10.42,3.176
+us-ut__hf__2x12__12oc,us-ut,US,"Utah, USA",hf,2x12,12,17.08,5.206
+us-ut__hf__2x12__16oc,us-ut,US,"Utah, USA",hf,2x12,16,14.83,4.52
+us-ut__hf__2x12__24oc,us-ut,US,"Utah, USA",hf,2x12,24,12.08,3.682
+us-ut__cedar__2x6__12oc,us-ut,US,"Utah, USA",cedar,2x6,12,8,2.438
+us-ut__cedar__2x6__16oc,us-ut,US,"Utah, USA",cedar,2x6,16,7.17,2.185
+us-ut__cedar__2x6__24oc,us-ut,US,"Utah, USA",cedar,2x6,24,5.83,1.777
+us-ut__cedar__2x8__12oc,us-ut,US,"Utah, USA",cedar,2x8,12,10.5,3.2
+us-ut__cedar__2x8__16oc,us-ut,US,"Utah, USA",cedar,2x8,16,9.33,2.844
+us-ut__cedar__2x8__24oc,us-ut,US,"Utah, USA",cedar,2x8,24,7.58,2.31
+us-ut__cedar__2x10__12oc,us-ut,US,"Utah, USA",cedar,2x10,12,12.75,3.886
+us-ut__cedar__2x10__16oc,us-ut,US,"Utah, USA",cedar,2x10,16,11.08,3.377
+us-ut__cedar__2x10__24oc,us-ut,US,"Utah, USA",cedar,2x10,24,9,2.743
+us-ut__cedar__2x12__12oc,us-ut,US,"Utah, USA",cedar,2x12,12,14.83,4.52
+us-ut__cedar__2x12__16oc,us-ut,US,"Utah, USA",cedar,2x12,16,12.83,3.911
+us-ut__cedar__2x12__24oc,us-ut,US,"Utah, USA",cedar,2x12,24,10.5,3.2
+ca-on-obc__syp__2x6__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x6,12,9.42,2.871
+ca-on-obc__syp__2x6__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x6,16,8.55,2.606
+ca-on-obc__syp__2x6__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x6,24,7.2,2.195
+ca-on-obc__syp__2x8__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x8,12,12.43,3.789
+ca-on-obc__syp__2x8__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x8,16,11.24,3.426
+ca-on-obc__syp__2x8__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x8,24,9.19,2.801
+ca-on-obc__syp__2x10__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x10,12,15.36,4.682
+ca-on-obc__syp__2x10__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x10,16,13.3,4.054
+ca-on-obc__syp__2x10__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x10,24,10.85,3.307
+ca-on-obc__syp__2x12__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x12,12,17.1,5.212
+ca-on-obc__syp__2x12__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x12,16,15.67,4.776
+ca-on-obc__syp__2x12__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",syp,2x12,24,12.82,3.908
+ca-on-obc__df__2x6__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x6,12,9.03,2.752
+ca-on-obc__df__2x6__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x6,16,7.91,2.411
+ca-on-obc__df__2x6__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x6,24,6.49,1.978
+ca-on-obc__df__2x8__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x8,12,11.88,3.621
+ca-on-obc__df__2x8__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x8,16,10.53,3.21
+ca-on-obc__df__2x8__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x8,24,8.63,2.63
+ca-on-obc__df__2x10__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x10,12,14.89,4.538
+ca-on-obc__df__2x10__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x10,16,12.9,3.932
+ca-on-obc__df__2x10__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x10,24,10.53,3.21
+ca-on-obc__df__2x12__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x12,12,17.1,5.212
+ca-on-obc__df__2x12__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x12,16,14.96,4.56
+ca-on-obc__df__2x12__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",df,2x12,24,12.19,3.716
+ca-on-obc__spf__2x6__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x6,12,8.07,2.46
+ca-on-obc__spf__2x6__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x6,16,7.2,2.195
+ca-on-obc__spf__2x6__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x6,24,5.86,1.786
+ca-on-obc__spf__2x8__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x8,12,10.61,3.234
+ca-on-obc__spf__2x8__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x8,16,9.34,2.847
+ca-on-obc__spf__2x8__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x8,24,7.6,2.316
+ca-on-obc__spf__2x10__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x10,12,12.99,3.959
+ca-on-obc__spf__2x10__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x10,16,11.24,3.426
+ca-on-obc__spf__2x10__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x10,24,9.19,2.801
+ca-on-obc__spf__2x12__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x12,12,15.04,4.584
+ca-on-obc__spf__2x12__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x12,16,13.06,3.981
+ca-on-obc__spf__2x12__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",spf,2x12,24,10.69,3.258
+ca-on-obc__hf__2x6__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x6,12,8.55,2.606
+ca-on-obc__hf__2x6__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x6,16,7.6,2.316
+ca-on-obc__hf__2x6__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x6,24,6.17,1.881
+ca-on-obc__hf__2x8__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x8,12,11.24,3.426
+ca-on-obc__hf__2x8__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x8,16,9.97,3.039
+ca-on-obc__hf__2x8__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x8,24,8.15,2.484
+ca-on-obc__hf__2x10__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x10,12,14.01,4.27
+ca-on-obc__hf__2x10__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x10,16,12.19,3.716
+ca-on-obc__hf__2x10__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x10,24,9.9,3.018
+ca-on-obc__hf__2x12__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x12,12,16.23,4.947
+ca-on-obc__hf__2x12__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x12,16,14.09,4.295
+ca-on-obc__hf__2x12__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",hf,2x12,24,11.48,3.499
+ca-on-obc__cedar__2x6__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x6,12,7.6,2.316
+ca-on-obc__cedar__2x6__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x6,16,6.81,2.076
+ca-on-obc__cedar__2x6__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x6,24,5.54,1.689
+ca-on-obc__cedar__2x8__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x8,12,9.97,3.039
+ca-on-obc__cedar__2x8__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x8,16,8.86,2.701
+ca-on-obc__cedar__2x8__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x8,24,7.2,2.195
+ca-on-obc__cedar__2x10__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x10,12,12.11,3.691
+ca-on-obc__cedar__2x10__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x10,16,10.53,3.21
+ca-on-obc__cedar__2x10__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x10,24,8.55,2.606
+ca-on-obc__cedar__2x12__12oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x12,12,14.09,4.295
+ca-on-obc__cedar__2x12__16oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x12,16,12.19,3.716
+ca-on-obc__cedar__2x12__24oc,ca-on-obc,CA,"Ontario, Canada (OBC SB-7)",cedar,2x12,24,9.97,3.039
+ca-bc-bcbc__syp__2x6__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x6,12,9.52,2.902
+ca-bc-bcbc__syp__2x6__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x6,16,8.64,2.633
+ca-bc-bcbc__syp__2x6__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x6,24,7.28,2.219
+ca-bc-bcbc__syp__2x8__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x8,12,12.56,3.828
+ca-bc-bcbc__syp__2x8__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x8,16,11.36,3.463
+ca-bc-bcbc__syp__2x8__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x8,24,9.28,2.829
+ca-bc-bcbc__syp__2x10__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x10,12,15.52,4.73
+ca-bc-bcbc__syp__2x10__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x10,16,13.44,4.097
+ca-bc-bcbc__syp__2x10__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x10,24,10.96,3.341
+ca-bc-bcbc__syp__2x12__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x12,12,17.28,5.267
+ca-bc-bcbc__syp__2x12__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x12,16,15.84,4.828
+ca-bc-bcbc__syp__2x12__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",syp,2x12,24,12.96,3.95
+ca-bc-bcbc__df__2x6__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x6,12,9.12,2.78
+ca-bc-bcbc__df__2x6__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x6,16,8,2.438
+ca-bc-bcbc__df__2x6__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x6,24,6.56,1.999
+ca-bc-bcbc__df__2x8__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x8,12,12,3.658
+ca-bc-bcbc__df__2x8__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x8,16,10.64,3.243
+ca-bc-bcbc__df__2x8__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x8,24,8.72,2.658
+ca-bc-bcbc__df__2x10__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x10,12,15.04,4.584
+ca-bc-bcbc__df__2x10__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x10,16,13.04,3.975
+ca-bc-bcbc__df__2x10__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x10,24,10.64,3.243
+ca-bc-bcbc__df__2x12__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x12,12,17.28,5.267
+ca-bc-bcbc__df__2x12__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x12,16,15.12,4.609
+ca-bc-bcbc__df__2x12__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",df,2x12,24,12.32,3.755
+ca-bc-bcbc__spf__2x6__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x6,12,8.16,2.487
+ca-bc-bcbc__spf__2x6__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x6,16,7.28,2.219
+ca-bc-bcbc__spf__2x6__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x6,24,5.92,1.804
+ca-bc-bcbc__spf__2x8__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x8,12,10.72,3.267
+ca-bc-bcbc__spf__2x8__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x8,16,9.44,2.877
+ca-bc-bcbc__spf__2x8__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x8,24,7.68,2.341
+ca-bc-bcbc__spf__2x10__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x10,12,13.12,3.999
+ca-bc-bcbc__spf__2x10__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x10,16,11.36,3.463
+ca-bc-bcbc__spf__2x10__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x10,24,9.28,2.829
+ca-bc-bcbc__spf__2x12__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x12,12,15.2,4.633
+ca-bc-bcbc__spf__2x12__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x12,16,13.2,4.023
+ca-bc-bcbc__spf__2x12__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",spf,2x12,24,10.8,3.292
+ca-bc-bcbc__hf__2x6__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x6,12,8.64,2.633
+ca-bc-bcbc__hf__2x6__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x6,16,7.68,2.341
+ca-bc-bcbc__hf__2x6__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x6,24,6.24,1.902
+ca-bc-bcbc__hf__2x8__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x8,12,11.36,3.463
+ca-bc-bcbc__hf__2x8__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x8,16,10.08,3.072
+ca-bc-bcbc__hf__2x8__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x8,24,8.24,2.512
+ca-bc-bcbc__hf__2x10__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x10,12,14.16,4.316
+ca-bc-bcbc__hf__2x10__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x10,16,12.32,3.755
+ca-bc-bcbc__hf__2x10__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x10,24,10,3.048
+ca-bc-bcbc__hf__2x12__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x12,12,16.4,4.999
+ca-bc-bcbc__hf__2x12__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x12,16,14.24,4.34
+ca-bc-bcbc__hf__2x12__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",hf,2x12,24,11.6,3.536
+ca-bc-bcbc__cedar__2x6__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x6,12,7.68,2.341
+ca-bc-bcbc__cedar__2x6__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x6,16,6.88,2.097
+ca-bc-bcbc__cedar__2x6__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x6,24,5.6,1.707
+ca-bc-bcbc__cedar__2x8__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x8,12,10.08,3.072
+ca-bc-bcbc__cedar__2x8__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x8,16,8.96,2.731
+ca-bc-bcbc__cedar__2x8__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x8,24,7.28,2.219
+ca-bc-bcbc__cedar__2x10__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x10,12,12.24,3.731
+ca-bc-bcbc__cedar__2x10__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x10,16,10.64,3.243
+ca-bc-bcbc__cedar__2x10__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x10,24,8.64,2.633
+ca-bc-bcbc__cedar__2x12__12oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x12,12,14.24,4.34
+ca-bc-bcbc__cedar__2x12__16oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x12,16,12.32,3.755
+ca-bc-bcbc__cedar__2x12__24oc,ca-bc-bcbc,CA,"British Columbia, Canada (BCBC)",cedar,2x12,24,10.08,3.072
+ca-ab-abc__syp__2x6__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x6,12,9.32,2.841
+ca-ab-abc__syp__2x6__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x6,16,8.46,2.579
+ca-ab-abc__syp__2x6__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x6,24,7.13,2.173
+ca-ab-abc__syp__2x8__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x8,12,12.3,3.749
+ca-ab-abc__syp__2x8__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x8,16,11.12,3.389
+ca-ab-abc__syp__2x8__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x8,24,9.09,2.771
+ca-ab-abc__syp__2x10__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x10,12,15.2,4.633
+ca-ab-abc__syp__2x10__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x10,16,13.16,4.011
+ca-ab-abc__syp__2x10__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x10,24,10.73,3.271
+ca-ab-abc__syp__2x12__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x12,12,16.92,5.157
+ca-ab-abc__syp__2x12__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x12,16,15.51,4.727
+ca-ab-abc__syp__2x12__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",syp,2x12,24,12.69,3.868
+ca-ab-abc__df__2x6__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x6,12,8.93,2.722
+ca-ab-abc__df__2x6__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x6,16,7.83,2.387
+ca-ab-abc__df__2x6__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x6,24,6.42,1.957
+ca-ab-abc__df__2x8__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x8,12,11.75,3.581
+ca-ab-abc__df__2x8__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x8,16,10.42,3.176
+ca-ab-abc__df__2x8__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x8,24,8.54,2.603
+ca-ab-abc__df__2x10__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x10,12,14.73,4.49
+ca-ab-abc__df__2x10__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x10,16,12.77,3.892
+ca-ab-abc__df__2x10__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x10,24,10.42,3.176
+ca-ab-abc__df__2x12__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x12,12,16.92,5.157
+ca-ab-abc__df__2x12__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x12,16,14.8,4.511
+ca-ab-abc__df__2x12__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",df,2x12,24,12.06,3.676
+ca-ab-abc__spf__2x6__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x6,12,7.99,2.435
+ca-ab-abc__spf__2x6__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x6,16,7.13,2.173
+ca-ab-abc__spf__2x6__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x6,24,5.8,1.768
+ca-ab-abc__spf__2x8__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x8,12,10.5,3.2
+ca-ab-abc__spf__2x8__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x8,16,9.24,2.816
+ca-ab-abc__spf__2x8__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x8,24,7.52,2.292
+ca-ab-abc__spf__2x10__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x10,12,12.85,3.917
+ca-ab-abc__spf__2x10__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x10,16,11.12,3.389
+ca-ab-abc__spf__2x10__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x10,24,9.09,2.771
+ca-ab-abc__spf__2x12__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x12,12,14.88,4.535
+ca-ab-abc__spf__2x12__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x12,16,12.92,3.938
+ca-ab-abc__spf__2x12__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",spf,2x12,24,10.57,3.222
+ca-ab-abc__hf__2x6__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x6,12,8.46,2.579
+ca-ab-abc__hf__2x6__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x6,16,7.52,2.292
+ca-ab-abc__hf__2x6__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x6,24,6.11,1.862
+ca-ab-abc__hf__2x8__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x8,12,11.12,3.389
+ca-ab-abc__hf__2x8__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x8,16,9.87,3.008
+ca-ab-abc__hf__2x8__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x8,24,8.07,2.46
+ca-ab-abc__hf__2x10__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x10,12,13.86,4.225
+ca-ab-abc__hf__2x10__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x10,16,12.06,3.676
+ca-ab-abc__hf__2x10__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x10,24,9.79,2.984
+ca-ab-abc__hf__2x12__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x12,12,16.06,4.895
+ca-ab-abc__hf__2x12__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x12,16,13.94,4.249
+ca-ab-abc__hf__2x12__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",hf,2x12,24,11.36,3.463
+ca-ab-abc__cedar__2x6__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x6,12,7.52,2.292
+ca-ab-abc__cedar__2x6__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x6,16,6.74,2.054
+ca-ab-abc__cedar__2x6__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x6,24,5.48,1.67
+ca-ab-abc__cedar__2x8__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x8,12,9.87,3.008
+ca-ab-abc__cedar__2x8__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x8,16,8.77,2.673
+ca-ab-abc__cedar__2x8__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x8,24,7.13,2.173
+ca-ab-abc__cedar__2x10__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x10,12,11.98,3.652
+ca-ab-abc__cedar__2x10__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x10,16,10.42,3.176
+ca-ab-abc__cedar__2x10__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x10,24,8.46,2.579
+ca-ab-abc__cedar__2x12__12oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x12,12,13.94,4.249
+ca-ab-abc__cedar__2x12__16oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x12,16,12.06,3.676
+ca-ab-abc__cedar__2x12__24oc,ca-ab-abc,CA,"Alberta, Canada (ABC / NBC-AE)",cedar,2x12,24,9.87,3.008
+ca-ns-nsbc__syp__2x6__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x6,12,9.23,2.813
+ca-ns-nsbc__syp__2x6__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x6,16,8.37,2.551
+ca-ns-nsbc__syp__2x6__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x6,24,7.05,2.149
+ca-ns-nsbc__syp__2x8__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x8,12,12.16,3.706
+ca-ns-nsbc__syp__2x8__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x8,16,11,3.353
+ca-ns-nsbc__syp__2x8__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x8,24,8.99,2.74
+ca-ns-nsbc__syp__2x10__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x10,12,15.04,4.584
+ca-ns-nsbc__syp__2x10__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x10,16,13.02,3.968
+ca-ns-nsbc__syp__2x10__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x10,24,10.62,3.237
+ca-ns-nsbc__syp__2x12__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x12,12,16.74,5.102
+ca-ns-nsbc__syp__2x12__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x12,16,15.35,4.679
+ca-ns-nsbc__syp__2x12__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",syp,2x12,24,12.56,3.828
+ca-ns-nsbc__df__2x6__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x6,12,8.84,2.694
+ca-ns-nsbc__df__2x6__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x6,16,7.75,2.362
+ca-ns-nsbc__df__2x6__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x6,24,6.35,1.935
+ca-ns-nsbc__df__2x8__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x8,12,11.62,3.542
+ca-ns-nsbc__df__2x8__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x8,16,10.3,3.139
+ca-ns-nsbc__df__2x8__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x8,24,8.44,2.573
+ca-ns-nsbc__df__2x10__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x10,12,14.57,4.441
+ca-ns-nsbc__df__2x10__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x10,16,12.63,3.85
+ca-ns-nsbc__df__2x10__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x10,24,10.3,3.139
+ca-ns-nsbc__df__2x12__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x12,12,16.74,5.102
+ca-ns-nsbc__df__2x12__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x12,16,14.65,4.465
+ca-ns-nsbc__df__2x12__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",df,2x12,24,11.93,3.636
+ca-ns-nsbc__spf__2x6__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x6,12,7.91,2.411
+ca-ns-nsbc__spf__2x6__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x6,16,7.05,2.149
+ca-ns-nsbc__spf__2x6__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x6,24,5.74,1.75
+ca-ns-nsbc__spf__2x8__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x8,12,10.39,3.167
+ca-ns-nsbc__spf__2x8__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x8,16,9.14,2.786
+ca-ns-nsbc__spf__2x8__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x8,24,7.44,2.268
+ca-ns-nsbc__spf__2x10__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x10,12,12.71,3.874
+ca-ns-nsbc__spf__2x10__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x10,16,11,3.353
+ca-ns-nsbc__spf__2x10__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x10,24,8.99,2.74
+ca-ns-nsbc__spf__2x12__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x12,12,14.72,4.487
+ca-ns-nsbc__spf__2x12__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x12,16,12.79,3.898
+ca-ns-nsbc__spf__2x12__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",spf,2x12,24,10.46,3.188
+ca-ns-nsbc__hf__2x6__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x6,12,8.37,2.551
+ca-ns-nsbc__hf__2x6__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x6,16,7.44,2.268
+ca-ns-nsbc__hf__2x6__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x6,24,6.04,1.841
+ca-ns-nsbc__hf__2x8__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x8,12,11,3.353
+ca-ns-nsbc__hf__2x8__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x8,16,9.77,2.978
+ca-ns-nsbc__hf__2x8__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x8,24,7.98,2.432
+ca-ns-nsbc__hf__2x10__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x10,12,13.72,4.182
+ca-ns-nsbc__hf__2x10__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x10,16,11.93,3.636
+ca-ns-nsbc__hf__2x10__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x10,24,9.69,2.954
+ca-ns-nsbc__hf__2x12__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x12,12,15.88,4.84
+ca-ns-nsbc__hf__2x12__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x12,16,13.79,4.203
+ca-ns-nsbc__hf__2x12__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",hf,2x12,24,11.23,3.423
+ca-ns-nsbc__cedar__2x6__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x6,12,7.44,2.268
+ca-ns-nsbc__cedar__2x6__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x6,16,6.67,2.033
+ca-ns-nsbc__cedar__2x6__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x6,24,5.42,1.652
+ca-ns-nsbc__cedar__2x8__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x8,12,9.77,2.978
+ca-ns-nsbc__cedar__2x8__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x8,16,8.68,2.646
+ca-ns-nsbc__cedar__2x8__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x8,24,7.05,2.149
+ca-ns-nsbc__cedar__2x10__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x10,12,11.86,3.615
+ca-ns-nsbc__cedar__2x10__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x10,16,10.3,3.139
+ca-ns-nsbc__cedar__2x10__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x10,24,8.37,2.551
+ca-ns-nsbc__cedar__2x12__12oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x12,12,13.79,4.203
+ca-ns-nsbc__cedar__2x12__16oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x12,16,11.93,3.636
+ca-ns-nsbc__cedar__2x12__24oc,ca-ns-nsbc,CA,"Nova Scotia, Canada (NSBC)",cedar,2x12,24,9.77,2.978
+uk-part-k__syp__2x6__12oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x6,12,10.4,3.17
+uk-part-k__syp__2x6__16oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x6,16,9.65,2.941
+uk-part-k__syp__2x6__24oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x6,24,8.45,2.576
+uk-part-k__syp__2x8__12oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x8,12,14.05,4.282
+uk-part-k__syp__2x8__16oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x8,16,12.95,3.947
+uk-part-k__syp__2x8__24oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x8,24,11.4,3.475
+uk-part-k__syp__2x10__12oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x10,12,16.4,4.999
+uk-part-k__syp__2x10__16oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x10,16,15.1,4.602
+uk-part-k__syp__2x10__24oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x10,24,13.2,4.023
+uk-part-k__syp__2x12__12oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x12,12,18.2,5.547
+uk-part-k__syp__2x12__16oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x12,16,16.8,5.121
+uk-part-k__syp__2x12__24oc,uk-part-k,UK,United Kingdom (Approved Document K),syp,2x12,24,14.7,4.481
+uk-part-k__df__2x6__12oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x6,12,10.4,3.17
+uk-part-k__df__2x6__16oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x6,16,9.65,2.941
+uk-part-k__df__2x6__24oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x6,24,8.45,2.576
+uk-part-k__df__2x8__12oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x8,12,14.05,4.282
+uk-part-k__df__2x8__16oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x8,16,12.95,3.947
+uk-part-k__df__2x8__24oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x8,24,11.4,3.475
+uk-part-k__df__2x10__12oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x10,12,16.4,4.999
+uk-part-k__df__2x10__16oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x10,16,15.1,4.602
+uk-part-k__df__2x10__24oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x10,24,13.2,4.023
+uk-part-k__df__2x12__12oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x12,12,18.2,5.547
+uk-part-k__df__2x12__16oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x12,16,16.8,5.121
+uk-part-k__df__2x12__24oc,uk-part-k,UK,United Kingdom (Approved Document K),df,2x12,24,14.7,4.481
+uk-part-k__spf__2x6__12oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x6,12,9.35,2.85
+uk-part-k__spf__2x6__16oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x6,16,8.65,2.637
+uk-part-k__spf__2x6__24oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x6,24,7.6,2.316
+uk-part-k__spf__2x8__12oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x8,12,12.6,3.84
+uk-part-k__spf__2x8__16oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x8,16,11.65,3.551
+uk-part-k__spf__2x8__24oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x8,24,10.25,3.124
+uk-part-k__spf__2x10__12oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x10,12,14.8,4.511
+uk-part-k__spf__2x10__16oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x10,16,13.65,4.161
+uk-part-k__spf__2x10__24oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x10,24,12,3.658
+uk-part-k__spf__2x12__12oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x12,12,16.5,5.029
+uk-part-k__spf__2x12__16oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x12,16,15.2,4.633
+uk-part-k__spf__2x12__24oc,uk-part-k,UK,United Kingdom (Approved Document K),spf,2x12,24,13.3,4.054
+uk-part-k__hf__2x6__12oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x6,12,9.35,2.85
+uk-part-k__hf__2x6__16oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x6,16,8.65,2.637
+uk-part-k__hf__2x6__24oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x6,24,7.6,2.316
+uk-part-k__hf__2x8__12oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x8,12,12.6,3.84
+uk-part-k__hf__2x8__16oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x8,16,11.65,3.551
+uk-part-k__hf__2x8__24oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x8,24,10.25,3.124
+uk-part-k__hf__2x10__12oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x10,12,14.8,4.511
+uk-part-k__hf__2x10__16oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x10,16,13.65,4.161
+uk-part-k__hf__2x10__24oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x10,24,12,3.658
+uk-part-k__hf__2x12__12oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x12,12,16.5,5.029
+uk-part-k__hf__2x12__16oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x12,16,15.2,4.633
+uk-part-k__hf__2x12__24oc,uk-part-k,UK,United Kingdom (Approved Document K),hf,2x12,24,13.3,4.054
+uk-part-k__cedar__2x6__12oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x6,12,8.2,2.499
+uk-part-k__cedar__2x6__16oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x6,16,7.55,2.301
+uk-part-k__cedar__2x6__24oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x6,24,6.5,1.981
+uk-part-k__cedar__2x8__12oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x8,12,11,3.353
+uk-part-k__cedar__2x8__16oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x8,16,10.15,3.094
+uk-part-k__cedar__2x8__24oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x8,24,8.85,2.697
+uk-part-k__cedar__2x10__12oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x10,12,13,3.962
+uk-part-k__cedar__2x10__16oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x10,16,11.95,3.642
+uk-part-k__cedar__2x10__24oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x10,24,10.4,3.17
+uk-part-k__cedar__2x12__12oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x12,12,14.6,4.45
+uk-part-k__cedar__2x12__16oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x12,16,13.4,4.084
+uk-part-k__cedar__2x12__24oc,uk-part-k,UK,United Kingdom (Approved Document K),cedar,2x12,24,11.7,3.566
+au-ncc__syp__2x6__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x6,12,9.84,2.999
+au-ncc__syp__2x6__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x6,16,9.19,2.801
+au-ncc__syp__2x6__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x6,24,7.87,2.399
+au-ncc__syp__2x8__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x8,12,13.12,3.999
+au-ncc__syp__2x8__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x8,16,12.14,3.7
+au-ncc__syp__2x8__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x8,24,10.5,3.2
+au-ncc__syp__2x10__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x10,12,16.08,4.901
+au-ncc__syp__2x10__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x10,16,14.76,4.499
+au-ncc__syp__2x10__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x10,24,12.47,3.801
+au-ncc__syp__2x12__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x12,12,18.37,5.599
+au-ncc__syp__2x12__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x12,16,16.73,5.099
+au-ncc__syp__2x12__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),syp,2x12,24,14.11,4.301
+au-ncc__df__2x6__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x6,12,9.19,2.801
+au-ncc__df__2x6__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x6,16,8.53,2.6
+au-ncc__df__2x6__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x6,24,7.22,2.201
+au-ncc__df__2x8__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x8,12,12.47,3.801
+au-ncc__df__2x8__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x8,16,11.81,3.6
+au-ncc__df__2x8__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x8,24,9.84,2.999
+au-ncc__df__2x10__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x10,12,15.09,4.599
+au-ncc__df__2x10__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x10,16,13.78,4.2
+au-ncc__df__2x10__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x10,24,11.81,3.6
+au-ncc__df__2x12__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x12,12,17.39,5.3
+au-ncc__df__2x12__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x12,16,15.75,4.801
+au-ncc__df__2x12__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),df,2x12,24,13.45,4.1
+au-ncc__spf__2x6__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x6,12,8.53,2.6
+au-ncc__spf__2x6__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x6,16,7.87,2.399
+au-ncc__spf__2x6__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x6,24,6.56,1.999
+au-ncc__spf__2x8__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x8,12,11.48,3.499
+au-ncc__spf__2x8__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x8,16,10.5,3.2
+au-ncc__spf__2x8__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x8,24,8.86,2.701
+au-ncc__spf__2x10__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x10,12,13.78,4.2
+au-ncc__spf__2x10__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x10,16,12.8,3.901
+au-ncc__spf__2x10__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x10,24,10.83,3.301
+au-ncc__spf__2x12__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x12,12,16.08,4.901
+au-ncc__spf__2x12__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x12,16,14.76,4.499
+au-ncc__spf__2x12__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),spf,2x12,24,12.47,3.801
+au-ncc__hf__2x6__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x6,12,8.53,2.6
+au-ncc__hf__2x6__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x6,16,7.87,2.399
+au-ncc__hf__2x6__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x6,24,6.56,1.999
+au-ncc__hf__2x8__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x8,12,11.48,3.499
+au-ncc__hf__2x8__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x8,16,10.5,3.2
+au-ncc__hf__2x8__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x8,24,8.86,2.701
+au-ncc__hf__2x10__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x10,12,13.78,4.2
+au-ncc__hf__2x10__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x10,16,12.8,3.901
+au-ncc__hf__2x10__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x10,24,10.83,3.301
+au-ncc__hf__2x12__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x12,12,16.08,4.901
+au-ncc__hf__2x12__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x12,16,14.76,4.499
+au-ncc__hf__2x12__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),hf,2x12,24,12.47,3.801
+au-ncc__cedar__2x6__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x6,12,7.87,2.399
+au-ncc__cedar__2x6__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x6,16,7.22,2.201
+au-ncc__cedar__2x6__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x6,24,5.91,1.801
+au-ncc__cedar__2x8__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x8,12,10.5,3.2
+au-ncc__cedar__2x8__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x8,16,9.51,2.899
+au-ncc__cedar__2x8__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x8,24,7.87,2.399
+au-ncc__cedar__2x10__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x10,12,12.8,3.901
+au-ncc__cedar__2x10__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x10,16,11.48,3.499
+au-ncc__cedar__2x10__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x10,24,9.51,2.899
+au-ncc__cedar__2x12__12oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x12,12,14.76,4.499
+au-ncc__cedar__2x12__16oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x12,16,13.45,4.1
+au-ncc__cedar__2x12__24oc,au-ncc,AU,Australia (NCC 2022 / AS 1684),cedar,2x12,24,11.15,3.399
+nz-nzs3604__syp__2x6__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x6,12,8.86,2.701
+nz-nzs3604__syp__2x6__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x6,16,8.2,2.499
+nz-nzs3604__syp__2x6__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x6,24,7.22,2.201
+nz-nzs3604__syp__2x8__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x8,12,12.14,3.7
+nz-nzs3604__syp__2x8__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x8,16,11.15,3.399
+nz-nzs3604__syp__2x8__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x8,24,9.68,2.95
+nz-nzs3604__syp__2x10__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x10,12,15.09,4.599
+nz-nzs3604__syp__2x10__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x10,16,14.11,4.301
+nz-nzs3604__syp__2x10__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x10,24,12.14,3.7
+nz-nzs3604__syp__2x12__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x12,12,17.72,5.401
+nz-nzs3604__syp__2x12__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x12,16,16.4,4.999
+nz-nzs3604__syp__2x12__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),syp,2x12,24,14.11,4.301
+nz-nzs3604__df__2x6__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x6,12,8.53,2.6
+nz-nzs3604__df__2x6__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x6,16,7.87,2.399
+nz-nzs3604__df__2x6__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x6,24,6.89,2.1
+nz-nzs3604__df__2x8__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x8,12,11.48,3.499
+nz-nzs3604__df__2x8__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x8,16,10.66,3.249
+nz-nzs3604__df__2x8__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x8,24,9.19,2.801
+nz-nzs3604__df__2x10__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x10,12,14.44,4.401
+nz-nzs3604__df__2x10__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x10,16,13.45,4.1
+nz-nzs3604__df__2x10__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x10,24,11.65,3.551
+nz-nzs3604__df__2x12__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x12,12,17.06,5.2
+nz-nzs3604__df__2x12__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x12,16,15.75,4.801
+nz-nzs3604__df__2x12__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),df,2x12,24,13.62,4.151
+nz-nzs3604__spf__2x6__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x6,12,8.2,2.499
+nz-nzs3604__spf__2x6__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x6,16,7.71,2.35
+nz-nzs3604__spf__2x6__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x6,24,6.73,2.051
+nz-nzs3604__spf__2x8__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x8,12,11.15,3.399
+nz-nzs3604__spf__2x8__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x8,16,10.5,3.2
+nz-nzs3604__spf__2x8__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x8,24,9.02,2.749
+nz-nzs3604__spf__2x10__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x10,12,14.11,4.301
+nz-nzs3604__spf__2x10__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x10,16,13.29,4.051
+nz-nzs3604__spf__2x10__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x10,24,11.48,3.499
+nz-nzs3604__spf__2x12__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x12,12,16.4,4.999
+nz-nzs3604__spf__2x12__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x12,16,15.42,4.7
+nz-nzs3604__spf__2x12__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),spf,2x12,24,13.29,4.051
+nz-nzs3604__hf__2x6__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x6,12,8.2,2.499
+nz-nzs3604__hf__2x6__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x6,16,7.71,2.35
+nz-nzs3604__hf__2x6__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x6,24,6.73,2.051
+nz-nzs3604__hf__2x8__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x8,12,11.15,3.399
+nz-nzs3604__hf__2x8__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x8,16,10.5,3.2
+nz-nzs3604__hf__2x8__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x8,24,9.02,2.749
+nz-nzs3604__hf__2x10__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x10,12,14.11,4.301
+nz-nzs3604__hf__2x10__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x10,16,13.29,4.051
+nz-nzs3604__hf__2x10__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x10,24,11.48,3.499
+nz-nzs3604__hf__2x12__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x12,12,16.4,4.999
+nz-nzs3604__hf__2x12__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x12,16,15.42,4.7
+nz-nzs3604__hf__2x12__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),hf,2x12,24,13.29,4.051
+nz-nzs3604__cedar__2x6__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x6,12,7.55,2.301
+nz-nzs3604__cedar__2x6__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x6,16,7.05,2.149
+nz-nzs3604__cedar__2x6__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x6,24,6.07,1.85
+nz-nzs3604__cedar__2x8__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x8,12,10.17,3.1
+nz-nzs3604__cedar__2x8__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x8,16,9.51,2.899
+nz-nzs3604__cedar__2x8__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x8,24,8.2,2.499
+nz-nzs3604__cedar__2x10__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x10,12,12.8,3.901
+nz-nzs3604__cedar__2x10__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x10,16,12.14,3.7
+nz-nzs3604__cedar__2x10__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x10,24,10.5,3.2
+nz-nzs3604__cedar__2x12__12oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x12,12,15.09,4.599
+nz-nzs3604__cedar__2x12__16oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x12,16,14.11,4.301
+nz-nzs3604__cedar__2x12__24oc,nz-nzs3604,NZ,New Zealand (NZBC D1 / NZS 3604),cedar,2x12,24,12.14,3.7

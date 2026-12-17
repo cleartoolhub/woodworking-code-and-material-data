@@ -1,0 +1,1126 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "woodworking-materials-mechanics",
+  "generatedAt": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "maintainer": "ClearToolHub",
+  "sourceWorkbench": "https://cut.cleartoolhub.com",
+  "attribution": "Compiled from USDA Forest Products Laboratory Wood Handbook, ANSI A208.1/A208.2, APA PS 1-19, AWC NDS, BS EN 338, AS/NZS 2269, and NZS 3604.",
+  "recordCount": 55,
+  "records": [
+    {
+      "id": "hd-mdf-34",
+      "name": "Home Depot 3/4\" MDF Panel (4x8)",
+      "category": "retail_preset",
+      "moePsi": 500000,
+      "moeMpa": 3447,
+      "densityLbPerFt3": 48,
+      "creepFactor1Yr": 1.5,
+      "creepFactor5Yr": 2,
+      "nominalSize": "3/4\" x 4' x 8'",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "WoodBin Sagulator MDF-HD (500,000 psi / ANSI A208.2 Grade 155) & Home Depot retail spec",
+      "notes": "Full 0.75 in actual thickness; smooth paintable surface but high long-term creep under permanent book loads."
+    },
+    {
+      "id": "hd-birch-ply-34",
+      "name": "Home Depot 3/4\" Birch Plywood (4x8)",
+      "category": "retail_preset",
+      "moePsi": 1400000,
+      "moeMpa": 9653,
+      "densityLbPerFt3": 42,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "3/4\" x 4' x 8' (23/32\" actual)",
+      "actualThicknessIn": 0.71875,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "Columbia Forest PureBond 7-ply hardwood veneer core, APA PS 1-19 & WoodBin Plywood reference",
+      "notes": "Actual thickness is 23/32 in (18.3 mm); orient face grain parallel to shelf span for rated stiffness."
+    },
+    {
+      "id": "ikea-melamine-34",
+      "name": "IKEA BILLY/LACK & Lowe's 3/4\" Melamine Particleboard",
+      "category": "retail_preset",
+      "moePsi": 400000,
+      "moeMpa": 2758,
+      "densityLbPerFt3": 45,
+      "creepFactor1Yr": 1.6,
+      "creepFactor5Yr": 2.2,
+      "nominalSize": "3/4\" x 12\" x 96\"",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 12,
+      "standardLengthsFt": [
+        4,
+        6,
+        8
+      ],
+      "sourceRef": "WoodBin Sagulator Particleboard M-3/HD (400,000 psi) & ANSI A208.1",
+      "notes": "Thermally fused melamine skin adds negligible bending stiffness; core particleboard governs deflection."
+    },
+    {
+      "id": "lowes-melamine-34",
+      "name": "Lowe's 3/4\" White Melamine Particleboard (4x8)",
+      "category": "retail_preset",
+      "moePsi": 320000,
+      "moeMpa": 2206,
+      "densityLbPerFt3": 45,
+      "creepFactor1Yr": 1.6,
+      "creepFactor5Yr": 2.3,
+      "nominalSize": "3/4\" x 4' x 8'",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "WoodBin Sagulator M-2 Particleboard (320,000 psi, ANSI A208.1) & Lowe's retail sheet spec",
+      "notes": "Commercial M-2 particleboard core; keep unsupported spans under 30 in for heavy books or dishes."
+    },
+    {
+      "id": "ikea-billy-18mm",
+      "name": "IKEA BILLY/LACK Particleboard Equivalent (18mm)",
+      "category": "retail_preset",
+      "moePsi": 290000,
+      "moeMpa": 1999,
+      "densityLbPerFt3": 43,
+      "creepFactor1Yr": 1.65,
+      "creepFactor5Yr": 2.35,
+      "nominalSize": "18mm x 280mm x 760mm",
+      "actualThicknessIn": 0.709,
+      "actualWidthIn": 11.02,
+      "standardLengthsFt": [
+        2.5,
+        4
+      ],
+      "sourceRef": "EN 312 Type P2 furniture particleboard / ANSI A208.1 M-1 to M-2 baseline (290,000 psi)",
+      "notes": "Standard 30 in (760 mm) BILLY shelf width is near the practical sag limit for loaded hardcovers."
+    },
+    {
+      "id": "hd-melamine-closet-12x48",
+      "name": "Home Depot 3/4\" x 12\" x 48\" White Melamine Closet Shelf",
+      "category": "retail_preset",
+      "moePsi": 250000,
+      "moeMpa": 1724,
+      "densityLbPerFt3": 44,
+      "creepFactor1Yr": 1.65,
+      "creepFactor5Yr": 2.35,
+      "nominalSize": "3/4\" x 12\" x 48\"",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.75,
+      "standardLengthsFt": [
+        4,
+        6,
+        8
+      ],
+      "sourceRef": "WoodBin Sagulator Melamine Note 8 (ANSI A208.1 M-1 grade, 250,000 psi)",
+      "notes": "Pre-edgebanded M-1 closet shelf; requires brackets spaced 24 in to 32 in on center."
+    },
+    {
+      "id": "lowes-pine-1x12",
+      "name": "Lowe's 1x12 Common Eastern White Pine Board",
+      "category": "retail_preset",
+      "moePsi": 1240000,
+      "moeMpa": 8549,
+      "densityLbPerFt3": 25,
+      "creepFactor1Yr": 1.2,
+      "creepFactor5Yr": 1.4,
+      "nominalSize": "1x12 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a (Eastern White Pine MOE 1,240,000 psi, SG 0.38)",
+      "notes": "Lightweight shelving board; inspect for knots near mid-span which locally reduce stiffness."
+    },
+    {
+      "id": "bunnings-18mm-pine-panel",
+      "name": "Bunnings 18mm Radiata Pine Project Panel (SpecRite)",
+      "category": "retail_preset",
+      "moePsi": 1480000,
+      "moeMpa": 10204,
+      "densityLbPerFt3": 31,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.48,
+      "nominalSize": "18mm x 600mm x 1200mm",
+      "actualThicknessIn": 0.709,
+      "actualWidthIn": 23.62,
+      "standardLengthsFt": [
+        4,
+        6,
+        8
+      ],
+      "sourceRef": "USDA Wood Handbook (Radiata Pine 1,480,000 psi) & Bunnings Australia SpecRite 18mm spec (~AUD $39)",
+      "notes": "Finger-jointed laminated Radiata Pine panel widely stocked at Bunnings Australia and New Zealand."
+    },
+    {
+      "id": "bq-18mm-mdf-sheet",
+      "name": "B&Q 18mm General Purpose MDF Board (2440x1220mm)",
+      "category": "retail_preset",
+      "moePsi": 350000,
+      "moeMpa": 2413,
+      "densityLbPerFt3": 46,
+      "creepFactor1Yr": 1.55,
+      "creepFactor5Yr": 2.2,
+      "nominalSize": "18mm x 1220mm x 2440mm",
+      "actualThicknessIn": 0.709,
+      "actualWidthIn": 48.03,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "BS EN 622-5 MDF standard / WoodBin Sagulator MDF-MD (350,000 psi) & B&Q UK spec (~GBP 44)",
+      "notes": "Standard UK 18 mm cabinet MDF; pair with solid hardwood lipping or 600 mm bracket spacing."
+    },
+    {
+      "id": "hd-edge-glued-radiata-34",
+      "name": "Home Depot 3/4\" Edge-Glued Radiata Pine Panel",
+      "category": "retail_preset",
+      "moePsi": 1480000,
+      "moeMpa": 10204,
+      "densityLbPerFt3": 31,
+      "creepFactor1Yr": 1.22,
+      "creepFactor5Yr": 1.45,
+      "nominalSize": "3/4\" x 12\" x 72\"",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.75,
+      "standardLengthsFt": [
+        4,
+        6,
+        8
+      ],
+      "sourceRef": "USDA Wood Handbook (Radiata Pine 1,480,000 psi) & Home Depot laminated project panel spec",
+      "notes": "Clear edge-glued staves resist cupping better than wide solid #2 pine boards."
+    },
+    {
+      "id": "hd-butcher-block-acacia-15",
+      "name": "Home Depot 1-1/2\" Acacia Butcher Block Countertop",
+      "category": "retail_preset",
+      "moePsi": 1650000,
+      "moeMpa": 11376,
+      "densityLbPerFt3": 47,
+      "creepFactor1Yr": 1.15,
+      "creepFactor5Yr": 1.35,
+      "nominalSize": "1-1/2\" x 25\" x 4'",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 25,
+      "standardLengthsFt": [
+        4,
+        6,
+        8
+      ],
+      "sourceRef": "Wood Database Acacia confusa/mangium engineering avg (1,650,000 psi) & Hampton Bay retail spec",
+      "notes": "Double thickness yields 8x moment of inertia over 3/4 in panels; ideal for wide desks and heavy floating shelves."
+    },
+    {
+      "id": "lowes-butcher-block-hevea-1",
+      "name": "Lowe's 1\" Butcher Block Hevea (Rubberwood) Panel",
+      "category": "retail_preset",
+      "moePsi": 1340000,
+      "moeMpa": 9239,
+      "densityLbPerFt3": 40,
+      "creepFactor1Yr": 1.18,
+      "creepFactor5Yr": 1.38,
+      "nominalSize": "1\" x 24\" x 4'",
+      "actualThicknessIn": 1,
+      "actualWidthIn": 24,
+      "standardLengthsFt": [
+        4,
+        6,
+        8
+      ],
+      "sourceRef": "USDA FPL Wood Handbook / Wood Database Hevea brasiliensis (1,340,000 psi) & Lowe's panel spec",
+      "notes": "1.0 in solid stave panel offers 2.37x the stiffness of 3/4 in stock of equal modulus."
+    },
+    {
+      "id": "hd-red-oak-ply-34",
+      "name": "Home Depot 3/4\" Red Oak Veneer Core Plywood (4x8)",
+      "category": "retail_preset",
+      "moePsi": 1420000,
+      "moeMpa": 9791,
+      "densityLbPerFt3": 41,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.55,
+      "nominalSize": "3/4\" x 4' x 8' (23/32\" actual)",
+      "actualThicknessIn": 0.71875,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "HPVA HP-1 Hardwood Plywood veneer core & WoodBin Sagulator plywood benchmark",
+      "notes": "Verify veneer core vs MDF/combination core at purchase; MDF-core oak ply behaves closer to 500,000 psi MDF."
+    },
+    {
+      "id": "hd-sanded-fir-ply-34",
+      "name": "Home Depot 3/4\" Sanded Douglas Fir Plywood (BCX 4x8)",
+      "category": "retail_preset",
+      "moePsi": 1200000,
+      "moeMpa": 8274,
+      "densityLbPerFt3": 35,
+      "creepFactor1Yr": 1.3,
+      "creepFactor5Yr": 1.6,
+      "nominalSize": "3/4\" x 4' x 8' (23/32\" actual)",
+      "actualThicknessIn": 0.71875,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "WoodBin Sagulator Plywood, fir (1,200,000 psi) & APA PS 1-19 Group 1",
+      "notes": "Workhorse utility plywood for shop cabinets, garage shelving, and stair treads under carpet."
+    },
+    {
+      "id": "hd-osb-structural-34",
+      "name": "Home Depot 3/4\" OSB Structural Subfloor Panel (23/32\" T&G)",
+      "category": "retail_preset",
+      "moePsi": 900000,
+      "moeMpa": 6205,
+      "densityLbPerFt3": 40,
+      "creepFactor1Yr": 1.4,
+      "creepFactor5Yr": 1.85,
+      "nominalSize": "23/32\" x 4' x 8'",
+      "actualThicknessIn": 0.71875,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        8
+      ],
+      "sourceRef": "WoodBin Sagulator OSB (700,000-1,200,000 psi range) & APA PS 2 Rated Sturd-I-Floor",
+      "notes": "Strongest along the 8 ft strength axis; avoid heavy moisture exposure on cut edges."
+    },
+    {
+      "id": "baltic-birch-18mm-13ply",
+      "name": "Baltic Birch 18mm 13-Ply Plywood (5x5)",
+      "category": "sheet_good",
+      "moePsi": 1650000,
+      "moeMpa": 11376,
+      "densityLbPerFt3": 43,
+      "creepFactor1Yr": 1.2,
+      "creepFactor5Yr": 1.45,
+      "nominalSize": "18mm x 5' x 5'",
+      "actualThicknessIn": 0.709,
+      "actualWidthIn": 60,
+      "standardLengthsFt": [
+        5,
+        8
+      ],
+      "sourceRef": "EN 636-2 / Finnish & Baltic All-Birch 13-Ply structural veneer datasheet (~11,400 MPa parallel)",
+      "notes": "Void-free 13-ply hardwood cross-bands deliver superior screw-holding and minimal warp."
+    },
+    {
+      "id": "baltic-birch-12mm-9ply",
+      "name": "Baltic Birch 12mm 9-Ply Plywood (5x5)",
+      "category": "sheet_good",
+      "moePsi": 1650000,
+      "moeMpa": 11376,
+      "densityLbPerFt3": 43,
+      "creepFactor1Yr": 1.2,
+      "creepFactor5Yr": 1.45,
+      "nominalSize": "12mm x 5' x 5'",
+      "actualThicknessIn": 0.472,
+      "actualWidthIn": 60,
+      "standardLengthsFt": [
+        5,
+        8
+      ],
+      "sourceRef": "EN 636-2 All-Birch 9-Ply structural plywood datasheet",
+      "notes": "Ideal for drawer boxes and short-span cubbies under 20 in; too thin for wide loaded bookshelves."
+    },
+    {
+      "id": "sanded-fir-ply-12",
+      "name": "1/2\" Sanded Douglas Fir Plywood (BCX 4x8)",
+      "category": "sheet_good",
+      "moePsi": 1200000,
+      "moeMpa": 8274,
+      "densityLbPerFt3": 35,
+      "creepFactor1Yr": 1.3,
+      "creepFactor5Yr": 1.6,
+      "nominalSize": "1/2\" x 4' x 8' (15/32\" actual)",
+      "actualThicknessIn": 0.46875,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "WoodBin Sagulator Plywood, fir (1,200,000 psi) & APA PS 1-19",
+      "notes": "Half-inch plywood has only ~28% of the bending stiffness of 3/4 in plywood (h^3 scaling)."
+    },
+    {
+      "id": "maple-veneer-ply-34",
+      "name": "3/4\" Hard Maple Veneer Core Plywood (A-1 Cabinet)",
+      "category": "sheet_good",
+      "moePsi": 1500000,
+      "moeMpa": 10342,
+      "densityLbPerFt3": 41,
+      "creepFactor1Yr": 1.22,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "3/4\" x 4' x 8' (23/32\" actual)",
+      "actualThicknessIn": 0.71875,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "HPVA HP-1 Hardwood Plywood veneer core & USDA Maple/Birch composite estimate",
+      "notes": "Preferred cabinetmaker sheet stock for built-in bookcases and kitchen uppers."
+    },
+    {
+      "id": "walnut-veneer-ply-34",
+      "name": "3/4\" Black Walnut Veneer Core Plywood (A-1 Cabinet)",
+      "category": "sheet_good",
+      "moePsi": 1450000,
+      "moeMpa": 9997,
+      "densityLbPerFt3": 40,
+      "creepFactor1Yr": 1.22,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "3/4\" x 4' x 8' (23/32\" actual)",
+      "actualThicknessIn": 0.71875,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "HPVA HP-1 Hardwood Plywood veneer core & Columbia Forest PureBond spec",
+      "notes": "Pair with solid 3/4 in x 1-1/2 in walnut front edging to hide plies and double shelf stiffness."
+    },
+    {
+      "id": "mdf-md-34",
+      "name": "3/4\" Standard Medium-Density MDF (ANSI Grade 130)",
+      "category": "sheet_good",
+      "moePsi": 350000,
+      "moeMpa": 2413,
+      "densityLbPerFt3": 46,
+      "creepFactor1Yr": 1.55,
+      "creepFactor5Yr": 2.25,
+      "nominalSize": "3/4\" x 4' x 8'",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "WoodBin Sagulator MDF-MD (350,000 psi) & ANSI A208.2 Grade 130",
+      "notes": "Lower stiffness than HD-MDF; never span past 28 in loaded without hardwood front cleats or center brackets."
+    },
+    {
+      "id": "mdf-hd-1in",
+      "name": "1\" High-Density Industrial MDF (ANSI Grade 155)",
+      "category": "sheet_good",
+      "moePsi": 500000,
+      "moeMpa": 3447,
+      "densityLbPerFt3": 50,
+      "creepFactor1Yr": 1.5,
+      "creepFactor5Yr": 2.1,
+      "nominalSize": "1\" x 4' x 8'",
+      "actualThicknessIn": 1,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "WoodBin Sagulator MDF-HD (500,000 psi) & ANSI A208.2 Grade 155",
+      "notes": "Heavy (133 lb per 4x8 sheet) but 2.37x stiffer than 3/4 in MDF; common for painted built-in mantels."
+    },
+    {
+      "id": "particleboard-m2-34",
+      "name": "3/4\" Industrial Particleboard (ANSI Grade M-2)",
+      "category": "sheet_good",
+      "moePsi": 320000,
+      "moeMpa": 2206,
+      "densityLbPerFt3": 45,
+      "creepFactor1Yr": 1.6,
+      "creepFactor5Yr": 2.35,
+      "nominalSize": "3/4\" x 4' x 8'",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        4,
+        8
+      ],
+      "sourceRef": "WoodBin Sagulator M-2 Particleboard (320,000 psi) & ANSI A208.1",
+      "notes": "Economical substrate for laminate counters and short shelves; severe sag risk past 30 in."
+    },
+    {
+      "id": "bunnings-17mm-cd-ply",
+      "name": "Bunnings 17mm Structural CD Plywood (2400x1200mm)",
+      "category": "sheet_good",
+      "moePsi": 1350000,
+      "moeMpa": 9308,
+      "densityLbPerFt3": 37,
+      "creepFactor1Yr": 1.28,
+      "creepFactor5Yr": 1.58,
+      "nominalSize": "17mm x 1200mm x 2400mm",
+      "actualThicknessIn": 0.669,
+      "actualWidthIn": 47.24,
+      "standardLengthsFt": [
+        8
+      ],
+      "sourceRef": "AS/NZS 2269 F11 Structural Softwood Plywood (~9,300 MPa) & Bunnings Australia spec",
+      "notes": "Australian/NZ metric structural ply rated F11 along face grain."
+    },
+    {
+      "id": "marine-okoume-ply-18mm",
+      "name": "18mm BS 1088 Marine Plywood (Okoume / Meranti)",
+      "category": "sheet_good",
+      "moePsi": 1380000,
+      "moeMpa": 9515,
+      "densityLbPerFt3": 36,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.52,
+      "nominalSize": "18mm x 4' x 8'",
+      "actualThicknessIn": 0.709,
+      "actualWidthIn": 48,
+      "standardLengthsFt": [
+        8
+      ],
+      "sourceRef": "BS 1088 Marine Plywood & USDA Wood Handbook Meranti/Okoume veneer composite",
+      "notes": "Waterproof WBP glue line and void-free plies suited for damp basements, vans, and exterior soffits."
+    },
+    {
+      "id": "red-oak-solid",
+      "name": "Northern Red Oak (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 1820000,
+      "moeMpa": 12548,
+      "densityLbPerFt3": 44,
+      "creepFactor1Yr": 1.15,
+      "creepFactor5Yr": 1.3,
+      "nominalSize": "1x12 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a & WoodBin Sagulator (Northern Red Oak MOE 1,820,000 psi)",
+      "notes": "Benchmark stiff domestic hardwood for library shelving and interior stair treads."
+    },
+    {
+      "id": "white-oak-solid",
+      "name": "White Oak (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 1780000,
+      "moeMpa": 12273,
+      "densityLbPerFt3": 47,
+      "creepFactor1Yr": 1.15,
+      "creepFactor5Yr": 1.3,
+      "nominalSize": "1x12 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a & WoodBin Sagulator (White Oak MOE 1,780,000 psi)",
+      "notes": "Closed-pore rot-resistant hardwood; top choice for floating shelves, treads, and exterior millwork."
+    },
+    {
+      "id": "hard-maple-solid",
+      "name": "Hard Maple / Sugar Maple (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 1830000,
+      "moeMpa": 12617,
+      "densityLbPerFt3": 44,
+      "creepFactor1Yr": 1.15,
+      "creepFactor5Yr": 1.3,
+      "nominalSize": "4/4 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8,
+        10
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a & WoodBin Sagulator (Sugar Maple MOE 1,830,000 psi)",
+      "notes": "High stiffness and abrasion resistance; widely used for workbenches, butcher block, and kitchen shelves."
+    },
+    {
+      "id": "black-walnut-solid",
+      "name": "American Black Walnut (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 1680000,
+      "moeMpa": 11583,
+      "densityLbPerFt3": 38,
+      "creepFactor1Yr": 1.15,
+      "creepFactor5Yr": 1.3,
+      "nominalSize": "4/4 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8,
+        10
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a & WoodBin Sagulator (Black Walnut MOE 1,680,000 psi)",
+      "notes": "Dimensionally stable dark cabinet hardwood with high stiffness-to-weight ratio."
+    },
+    {
+      "id": "black-cherry-solid",
+      "name": "American Black Cherry (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 1490000,
+      "moeMpa": 10273,
+      "densityLbPerFt3": 35,
+      "creepFactor1Yr": 1.18,
+      "creepFactor5Yr": 1.35,
+      "nominalSize": "4/4 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8,
+        10
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a & WoodBin Sagulator (Black Cherry MOE 1,490,000 psi)",
+      "notes": "Rich amber patina over time; ~18% less stiff than Red Oak so verify spans beyond 36 in."
+    },
+    {
+      "id": "white-ash-solid",
+      "name": "White Ash (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 1740000,
+      "moeMpa": 11997,
+      "densityLbPerFt3": 42,
+      "creepFactor1Yr": 1.15,
+      "creepFactor5Yr": 1.32,
+      "nominalSize": "4/4 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a & WoodBin Sagulator (White Ash MOE 1,740,000 psi)",
+      "notes": "Shock-resistant, cost-effective oak alternative with near-identical bending stiffness."
+    },
+    {
+      "id": "yellow-poplar-solid",
+      "name": "Yellow Poplar (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 1580000,
+      "moeMpa": 10894,
+      "densityLbPerFt3": 28,
+      "creepFactor1Yr": 1.2,
+      "creepFactor5Yr": 1.4,
+      "nominalSize": "1x12 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        4,
+        6,
+        8,
+        10
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a & WoodBin Sagulator (Yellow-Poplar MOE 1,580,000 psi)",
+      "notes": "Top budget paint-grade hardwood; more than 3x stiffer than 3/4 in MDF at half the weight."
+    },
+    {
+      "id": "yellow-birch-solid",
+      "name": "Yellow Birch (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 2010000,
+      "moeMpa": 13858,
+      "densityLbPerFt3": 43,
+      "creepFactor1Yr": 1.15,
+      "creepFactor5Yr": 1.3,
+      "nominalSize": "4/4 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8,
+        10
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a & WoodBin Sagulator (Yellow Birch MOE 2,010,000 psi)",
+      "notes": "Exceptionally high MOE among common North American hardwoods; superb for long bookshelves."
+    },
+    {
+      "id": "american-beech-solid",
+      "name": "American Beech (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 1720000,
+      "moeMpa": 11859,
+      "densityLbPerFt3": 45,
+      "creepFactor1Yr": 1.18,
+      "creepFactor5Yr": 1.35,
+      "nominalSize": "4/4 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8,
+        10
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a & WoodBin Sagulator (American Beech MOE 1,720,000 psi)",
+      "notes": "Hard, tight-grained European/US stair tread and butcher block hardwood; seal well against humidity swings."
+    },
+    {
+      "id": "honduran-mahogany-solid",
+      "name": "Genuine Honduran Mahogany (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 1500000,
+      "moeMpa": 10342,
+      "densityLbPerFt3": 34,
+      "creepFactor1Yr": 1.15,
+      "creepFactor5Yr": 1.32,
+      "nominalSize": "4/4 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8,
+        10
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-4a & WoodBin Sagulator (Mahogany, true MOE 1,500,000 psi)",
+      "notes": "Ultra-stable classic cabinet wood with minimal seasonal movement."
+    },
+    {
+      "id": "shagbark-hickory-solid",
+      "name": "Shagbark Hickory (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 2160000,
+      "moeMpa": 14893,
+      "densityLbPerFt3": 51,
+      "creepFactor1Yr": 1.14,
+      "creepFactor5Yr": 1.28,
+      "nominalSize": "4/4 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8,
+        10
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a & WoodBin Sagulator (Shagbark Hickory MOE 2,160,000 psi)",
+      "notes": "Stiffest common North American domestic hardwood; pre-drill all fasteners."
+    },
+    {
+      "id": "teak-solid",
+      "name": "Burmese / Plantation Teak (4/4 Solid Hardwood)",
+      "category": "hardwood",
+      "moePsi": 1550000,
+      "moeMpa": 10687,
+      "densityLbPerFt3": 41,
+      "creepFactor1Yr": 1.15,
+      "creepFactor5Yr": 1.3,
+      "nominalSize": "4/4 (3/4\" x 11-1/4\")",
+      "actualThicknessIn": 0.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-4a & WoodBin Sagulator (Teak MOE 1,550,000 psi)",
+      "notes": "Naturally oil-rich exterior and bathroom shelving wood; wipe glue joints with acetone before bonding."
+    },
+    {
+      "id": "red-oak-84-heavy",
+      "name": "Northern Red Oak 8/4 Heavy Timber (1-3/4\" Actual)",
+      "category": "hardwood",
+      "moePsi": 1820000,
+      "moeMpa": 12548,
+      "densityLbPerFt3": 44,
+      "creepFactor1Yr": 1.14,
+      "creepFactor5Yr": 1.28,
+      "nominalSize": "8/4 (1-3/4\" x 11-1/4\")",
+      "actualThicknessIn": 1.75,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        6,
+        8,
+        10
+      ],
+      "sourceRef": "USDA Wood Handbook Table 5-3a (Northern Red Oak MOE 1,820,000 psi)",
+      "notes": "Thick architectural mantel and heavy floating shelf slab (12.7x stiffer than 3/4 in board)."
+    },
+    {
+      "id": "spf-2-framing",
+      "name": "SPF #2 Framing Lumber (Kiln-Dried)",
+      "category": "softwood_framing",
+      "moePsi": 1400000,
+      "moeMpa": 9653,
+      "densityLbPerFt3": 28,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "2x12 (1-1/2\" x 11-1/4\")",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "sourceRef": "AWC NDS 2018/2024 Supplement Table 4A (Spruce-Pine-Fir No.1/No.2 E = 1,400,000 psi)",
+      "notes": "Primary US/Canada interior framing lumber for basement stair stringers, walls, and shed rafters."
+    },
+    {
+      "id": "syp-2-pt",
+      "name": "Southern Yellow Pine #2 Pressure-Treated (Ground Contact)",
+      "category": "softwood_framing",
+      "moePsi": 1600000,
+      "moeMpa": 11032,
+      "densityLbPerFt3": 36,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "2x12 (1-1/2\" x 11-1/4\")",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "sourceRef": "AWC NDS Supplement Table 4B (Southern Pine No.2 Dense E = 1,600,000 psi; IRC R507.6 deck benchmark)",
+      "notes": "Top Eastern/Midwest US deck framing and exterior stair stringer species; use hot-dip galvanized or stainless fasteners."
+    },
+    {
+      "id": "syp-1-pt",
+      "name": "Southern Yellow Pine #1 Prime Pressure-Treated",
+      "category": "softwood_framing",
+      "moePsi": 1700000,
+      "moeMpa": 11721,
+      "densityLbPerFt3": 38,
+      "creepFactor1Yr": 1.22,
+      "creepFactor5Yr": 1.45,
+      "nominalSize": "2x12 (1-1/2\" x 11-1/4\")",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 11.25,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "sourceRef": "AWC NDS Supplement Table 4B (Southern Pine No.1 / No.1 Dense E = 1,600,000-1,800,000 psi)",
+      "notes": "Fewer knots than #2 grade; recommended for notched exterior 2x12 stair stringers to prevent throat splitting."
+    },
+    {
+      "id": "syp-2-std-pt",
+      "name": "Southern Yellow Pine #2 Standard Pressure-Treated (UC4A)",
+      "category": "softwood_framing",
+      "moePsi": 1400000,
+      "moeMpa": 9653,
+      "densityLbPerFt3": 36,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "2x10 (1-1/2\" x 9-1/4\")",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 9.25,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "sourceRef": "AWC NDS 2018/2024 Supplement Table 4B (Southern Pine No.2 non-dense E = 1,400,000 psi)",
+      "notes": "Standard big-box deck joist and ledger lumber; apply 0.90 wet service factor Cm outdoors."
+    },
+    {
+      "id": "df-1-framing",
+      "name": "Douglas Fir-Larch #1 Structural Lumber",
+      "category": "softwood_framing",
+      "moePsi": 1700000,
+      "moeMpa": 11721,
+      "densityLbPerFt3": 33,
+      "creepFactor1Yr": 1.2,
+      "creepFactor5Yr": 1.45,
+      "nominalSize": "2x8 (1-1/2\" x 7-1/4\")",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 7.25,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        20
+      ],
+      "sourceRef": "AWC NDS 2018/2024 Supplement Table 4A (Douglas Fir-Larch No.1 E = 1,700,000 psi)",
+      "notes": "Premier West Coast rafter, ridge beam, and stair stringer timber."
+    },
+    {
+      "id": "df-2-framing",
+      "name": "Douglas Fir-Larch #2 Framing Lumber",
+      "category": "softwood_framing",
+      "moePsi": 1600000,
+      "moeMpa": 11032,
+      "densityLbPerFt3": 33,
+      "creepFactor1Yr": 1.22,
+      "creepFactor5Yr": 1.48,
+      "nominalSize": "2x6 (1-1/2\" x 5-1/2\")",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 5.5,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "sourceRef": "AWC NDS 2018/2024 Supplement Table 4A (Douglas Fir-Larch No.2 E = 1,600,000 psi)",
+      "notes": "Standard Western US framing lumber for shed rafters, roof framing, and incised PT deck joists."
+    },
+    {
+      "id": "wrc-2-deck",
+      "name": "Western Red Cedar #2 Deck & Structural Lumber",
+      "category": "softwood_framing",
+      "moePsi": 1000000,
+      "moeMpa": 6895,
+      "densityLbPerFt3": 23,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "2x8 (1-1/2\" x 7-1/4\")",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 7.25,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "sourceRef": "AWC NDS Supplement Table 4A (Western Cedars No.2 E = 1,000,000 psi; clear wood 1,110,000 psi)",
+      "notes": "Naturally rot-resistant but ~20% shorter allowable joist spans than Southern Pine per IRC Table R507.6."
+    },
+    {
+      "id": "hem-fir-2-framing",
+      "name": "Hem-Fir #2 Structural Framing Lumber",
+      "category": "softwood_framing",
+      "moePsi": 1300000,
+      "moeMpa": 8963,
+      "densityLbPerFt3": 29,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "2x8 (1-1/2\" x 7-1/4\")",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 7.25,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "sourceRef": "AWC NDS 2018/2024 Supplement Table 4A (Hem-Fir No.2 E = 1,300,000 psi)",
+      "notes": "Common Pacific Northwest interior framing lumber; often incised when pressure-treated for decks."
+    },
+    {
+      "id": "eastern-white-pine-2",
+      "name": "Eastern White Pine #2 Dimensional Lumber",
+      "category": "softwood_framing",
+      "moePsi": 1100000,
+      "moeMpa": 7584,
+      "densityLbPerFt3": 25,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "2x8 (1-1/2\" x 7-1/4\")",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 7.25,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        14
+      ],
+      "sourceRef": "AWC NDS Supplement Table 4A (Eastern White Pine No.2 E = 1,100,000 psi; clear 1,240,000 psi)",
+      "notes": "Easy to mill for rustic timber shelving and barn trim; check spans carefully when used structurally."
+    },
+    {
+      "id": "redwood-2-deck",
+      "name": "California Redwood #2 Deck Lumber",
+      "category": "softwood_framing",
+      "moePsi": 1100000,
+      "moeMpa": 7584,
+      "densityLbPerFt3": 28,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "2x8 (1-1/2\" x 7-1/4\")",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 7.25,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "sourceRef": "USDA Wood Handbook (Young-growth Redwood 1,100,000 psi) & IRC Table R507.6 Redwood group",
+      "notes": "Classic West Coast exterior deck timber; requires stainless steel fasteners to prevent tannin staining."
+    },
+    {
+      "id": "radiata-pine-structural",
+      "name": "Radiata Pine Structural / Millwork Lumber",
+      "category": "softwood_framing",
+      "moePsi": 1480000,
+      "moeMpa": 10204,
+      "densityLbPerFt3": 31,
+      "creepFactor1Yr": 1.24,
+      "creepFactor5Yr": 1.48,
+      "nominalSize": "2x6 (1-1/2\" x 5-1/2\")",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 5.5,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        16
+      ],
+      "sourceRef": "USDA Wood Handbook & WoodBin Sagulator (Radiata Pine MOE 1,480,000 psi)",
+      "notes": "Fast-grown plantation pine dominant in Australia, New Zealand, and US clear edge-glued boards."
+    },
+    {
+      "id": "uk-c16-treated-timber",
+      "name": "UK C16 Treated Regularised Timber (45x145mm)",
+      "category": "softwood_framing",
+      "moePsi": 1160302,
+      "moeMpa": 8000,
+      "densityLbPerFt3": 29,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.55,
+      "nominalSize": "47x150mm (45x145mm finished)",
+      "actualThicknessIn": 1.772,
+      "actualWidthIn": 5.709,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        16
+      ],
+      "sourceRef": "BS EN 338 Strength Class C16 (E_mean = 8,000 MPa) & TDUK/TRADA regularised span tables",
+      "notes": "Standard UK kiln-dried carcassing grade for garden decks and domestic rafters; 45x145 mm finished."
+    },
+    {
+      "id": "uk-c24-treated-timber",
+      "name": "UK C24 Treated Structural Timber (45x195mm)",
+      "category": "softwood_framing",
+      "moePsi": 1595415,
+      "moeMpa": 11000,
+      "densityLbPerFt3": 31,
+      "creepFactor1Yr": 1.22,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "47x200mm (45x195mm finished)",
+      "actualThicknessIn": 1.772,
+      "actualWidthIn": 7.677,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        16
+      ],
+      "sourceRef": "BS EN 338 Strength Class C24 (E_mean = 11,000 MPa) & TDUK/TRADA structural span tables",
+      "notes": "High-grade UK structural softwood permitting ~11% longer clear spans than C16 timber."
+    },
+    {
+      "id": "au-mgp10-treated-pine",
+      "name": "Australia MGP10 H3 Treated Radiata Pine (140x45mm)",
+      "category": "softwood_framing",
+      "moePsi": 1450377,
+      "moeMpa": 10000,
+      "densityLbPerFt3": 32,
+      "creepFactor1Yr": 1.24,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "140x45mm H3 Structural",
+      "actualThicknessIn": 1.772,
+      "actualWidthIn": 5.512,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        16,
+        20
+      ],
+      "sourceRef": "AS 1720.1 / AS 1684 Machine Graded Pine MGP10 (E = 10,000 MPa)",
+      "notes": "Australian workhorse structural pine; H3 treatment required for above-ground outdoor deck joists."
+    },
+    {
+      "id": "au-mgp12-treated-pine",
+      "name": "Australia MGP12 H3 Treated Radiata Pine (190x45mm)",
+      "category": "softwood_framing",
+      "moePsi": 1841979,
+      "moeMpa": 12700,
+      "densityLbPerFt3": 34,
+      "creepFactor1Yr": 1.2,
+      "creepFactor5Yr": 1.45,
+      "nominalSize": "190x45mm H3 Structural",
+      "actualThicknessIn": 1.772,
+      "actualWidthIn": 7.48,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        16,
+        20
+      ],
+      "sourceRef": "AS 1720.1 / AS 1684 Machine Graded Pine MGP12 (E = 12,700 MPa)",
+      "notes": "Higher-stiffness Australian pine grade used for longer verandah rafters, bearers, and deep joists."
+    },
+    {
+      "id": "au-f7-treated-pine",
+      "name": "Australia F7 H3 Seasoned Treated Pine (140x45mm)",
+      "category": "softwood_framing",
+      "moePsi": 1145798,
+      "moeMpa": 7900,
+      "densityLbPerFt3": 31,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.55,
+      "nominalSize": "140x45mm F7 H3 Treated",
+      "actualThicknessIn": 1.772,
+      "actualWidthIn": 5.512,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        16
+      ],
+      "sourceRef": "AS 1720.1 / AS 1684 Stress Grade F7 Seasoned Softwood (E = 7,900 MPa)",
+      "notes": "Common Australian outdoor treated pine deck framing grade at Bunnings."
+    },
+    {
+      "id": "nz-sg8-treated-pine",
+      "name": "New Zealand SG8 H3.2 Treated Radiata Pine (140x45mm)",
+      "category": "softwood_framing",
+      "moePsi": 1160302,
+      "moeMpa": 8000,
+      "densityLbPerFt3": 31,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.52,
+      "nominalSize": "140x45mm SG8 H3.2",
+      "actualThicknessIn": 1.772,
+      "actualWidthIn": 5.512,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        16,
+        20
+      ],
+      "sourceRef": "NZS 3603 / NZS 3604 Structural Grade SG8 (E = 8,000 MPa) H3.2 outdoor timber",
+      "notes": "New Zealand baseline framing grade; NZS 3604 requires min 190x45 mm joists when cantilevering balustrades."
+    }
+  ]
+}
