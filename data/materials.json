@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
   "datasetId": "woodworking-materials-mechanics",
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "license": "CC-BY-4.0",
   "maintainer": "ClearToolHub",
   "sourceWorkbench": "https://cut.cleartoolhub.com",
   "attribution": "Compiled from USDA Forest Products Laboratory Wood Handbook, ANSI A208.1/A208.2, APA PS 1-19, AWC NDS, BS EN 338, AS/NZS 2269, and NZS 3604.",
-  "recordCount": 55,
+  "recordCount": 61,
   "records": [
     {
       "id": "hd-mdf-34",
@@ -95,11 +95,11 @@
       "creepFactor1Yr": 1.65,
       "creepFactor5Yr": 2.35,
       "nominalSize": "18mm x 280mm x 760mm",
-      "actualThicknessIn": 0.709,
+      "actualThicknessIn": 0.7087,
       "actualWidthIn": 11.02,
       "standardLengthsFt": [
-        2.5,
-        4
+        2.49,
+        3.94
       ],
       "sourceRef": "EN 312 Type P2 furniture particleboard / ANSI A208.1 M-1 to M-2 baseline (290,000 psi)",
       "notes": "Standard 30 in (760 mm) BILLY shelf width is near the practical sag limit for loaded hardcovers."
@@ -156,14 +156,14 @@
       "creepFactor1Yr": 1.25,
       "creepFactor5Yr": 1.48,
       "nominalSize": "18mm x 600mm x 1200mm",
-      "actualThicknessIn": 0.709,
+      "actualThicknessIn": 0.7087,
       "actualWidthIn": 23.62,
       "standardLengthsFt": [
-        4,
-        6,
-        8
+        3.94,
+        5.91,
+        7.87
       ],
-      "sourceRef": "USDA Wood Handbook (Radiata Pine 1,480,000 psi) & Bunnings Australia SpecRite 18mm spec (~AUD $39)",
+      "sourceRef": "USDA Wood Handbook (Radiata Pine 1,480,000 psi) & Bunnings Australia SpecRite 18mm spec (~AUD 41)",
       "notes": "Finger-jointed laminated Radiata Pine panel widely stocked at Bunnings Australia and New Zealand."
     },
     {
@@ -176,11 +176,11 @@
       "creepFactor1Yr": 1.55,
       "creepFactor5Yr": 2.2,
       "nominalSize": "18mm x 1220mm x 2440mm",
-      "actualThicknessIn": 0.709,
+      "actualThicknessIn": 0.7087,
       "actualWidthIn": 48.03,
       "standardLengthsFt": [
         4,
-        8
+        8.01
       ],
       "sourceRef": "BS EN 622-5 MDF standard / WoodBin Sagulator MDF-MD (350,000 psi) & B&Q UK spec (~GBP 44)",
       "notes": "Standard UK 18 mm cabinet MDF; pair with solid hardwood lipping or 600 mm bracket spacing."
@@ -310,15 +310,14 @@
       "densityLbPerFt3": 43,
       "creepFactor1Yr": 1.2,
       "creepFactor5Yr": 1.45,
-      "nominalSize": "18mm x 5' x 5'",
-      "actualThicknessIn": 0.709,
+      "nominalSize": "18mm x 60\" x 60\" (1525 x 1525 mm)",
+      "actualThicknessIn": 0.7087,
       "actualWidthIn": 60,
       "standardLengthsFt": [
-        5,
-        8
+        5
       ],
       "sourceRef": "EN 636-2 / Finnish & Baltic All-Birch 13-Ply structural veneer datasheet (~11,400 MPa parallel)",
-      "notes": "Void-free 13-ply hardwood cross-bands deliver superior screw-holding and minimal warp."
+      "notes": "True Baltic Birch void-free 13-ply hardwood core is manufactured in 5'x5' (1525x1525 mm) metric squares, NOT 4'x8' or 5'x8' sheets."
     },
     {
       "id": "baltic-birch-12mm-9ply",
@@ -329,15 +328,14 @@
       "densityLbPerFt3": 43,
       "creepFactor1Yr": 1.2,
       "creepFactor5Yr": 1.45,
-      "nominalSize": "12mm x 5' x 5'",
-      "actualThicknessIn": 0.472,
+      "nominalSize": "12mm x 60\" x 60\" (1525 x 1525 mm)",
+      "actualThicknessIn": 0.4724,
       "actualWidthIn": 60,
       "standardLengthsFt": [
-        5,
-        8
+        5
       ],
       "sourceRef": "EN 636-2 All-Birch 9-Ply structural plywood datasheet",
-      "notes": "Ideal for drawer boxes and short-span cubbies under 20 in; too thin for wide loaded bookshelves."
+      "notes": "True 12 mm 9-ply Baltic Birch is sold in 60\" x 60\" (1525 x 1525 mm) panels, NOT 5'x8'."
     },
     {
       "id": "sanded-fir-ply-12",
@@ -463,10 +461,10 @@
       "creepFactor1Yr": 1.28,
       "creepFactor5Yr": 1.58,
       "nominalSize": "17mm x 1200mm x 2400mm",
-      "actualThicknessIn": 0.669,
+      "actualThicknessIn": 0.6693,
       "actualWidthIn": 47.24,
       "standardLengthsFt": [
-        8
+        7.87
       ],
       "sourceRef": "AS/NZS 2269 F11 Structural Softwood Plywood (~9,300 MPa) & Bunnings Australia spec",
       "notes": "Australian/NZ metric structural ply rated F11 along face grain."
@@ -481,7 +479,7 @@
       "creepFactor1Yr": 1.25,
       "creepFactor5Yr": 1.52,
       "nominalSize": "18mm x 4' x 8'",
-      "actualThicknessIn": 0.709,
+      "actualThicknessIn": 0.7087,
       "actualWidthIn": 48,
       "standardLengthsFt": [
         8
@@ -1003,13 +1001,15 @@
       "creepFactor1Yr": 1.25,
       "creepFactor5Yr": 1.55,
       "nominalSize": "47x150mm (45x145mm finished)",
-      "actualThicknessIn": 1.772,
-      "actualWidthIn": 5.709,
+      "actualThicknessIn": 1.7717,
+      "actualWidthIn": 5.7087,
       "standardLengthsFt": [
-        8,
-        10,
-        12,
-        16
+        7.87,
+        9.84,
+        11.81,
+        13.78,
+        15.75,
+        17.72
       ],
       "sourceRef": "BS EN 338 Strength Class C16 (E_mean = 8,000 MPa) & TDUK/TRADA regularised span tables",
       "notes": "Standard UK kiln-dried carcassing grade for garden decks and domestic rafters; 45x145 mm finished."
@@ -1024,13 +1024,15 @@
       "creepFactor1Yr": 1.22,
       "creepFactor5Yr": 1.5,
       "nominalSize": "47x200mm (45x195mm finished)",
-      "actualThicknessIn": 1.772,
-      "actualWidthIn": 7.677,
+      "actualThicknessIn": 1.7717,
+      "actualWidthIn": 7.6772,
       "standardLengthsFt": [
-        8,
-        10,
-        12,
-        16
+        7.87,
+        9.84,
+        11.81,
+        13.78,
+        15.75,
+        17.72
       ],
       "sourceRef": "BS EN 338 Strength Class C24 (E_mean = 11,000 MPa) & TDUK/TRADA structural span tables",
       "notes": "High-grade UK structural softwood permitting ~11% longer clear spans than C16 timber."
@@ -1045,14 +1047,16 @@
       "creepFactor1Yr": 1.24,
       "creepFactor5Yr": 1.5,
       "nominalSize": "140x45mm H3 Structural",
-      "actualThicknessIn": 1.772,
-      "actualWidthIn": 5.512,
+      "actualThicknessIn": 1.7717,
+      "actualWidthIn": 5.5118,
       "standardLengthsFt": [
-        8,
-        10,
-        12,
-        16,
-        20
+        7.87,
+        9.84,
+        11.81,
+        13.78,
+        15.75,
+        17.72,
+        19.69
       ],
       "sourceRef": "AS 1720.1 / AS 1684 Machine Graded Pine MGP10 (E = 10,000 MPa)",
       "notes": "Australian workhorse structural pine; H3 treatment required for above-ground outdoor deck joists."
@@ -1067,14 +1071,16 @@
       "creepFactor1Yr": 1.2,
       "creepFactor5Yr": 1.45,
       "nominalSize": "190x45mm H3 Structural",
-      "actualThicknessIn": 1.772,
-      "actualWidthIn": 7.48,
+      "actualThicknessIn": 1.7717,
+      "actualWidthIn": 7.4803,
       "standardLengthsFt": [
-        8,
-        10,
-        12,
-        16,
-        20
+        7.87,
+        9.84,
+        11.81,
+        13.78,
+        15.75,
+        17.72,
+        19.69
       ],
       "sourceRef": "AS 1720.1 / AS 1684 Machine Graded Pine MGP12 (E = 12,700 MPa)",
       "notes": "Higher-stiffness Australian pine grade used for longer verandah rafters, bearers, and deep joists."
@@ -1089,13 +1095,16 @@
       "creepFactor1Yr": 1.25,
       "creepFactor5Yr": 1.55,
       "nominalSize": "140x45mm F7 H3 Treated",
-      "actualThicknessIn": 1.772,
-      "actualWidthIn": 5.512,
+      "actualThicknessIn": 1.7717,
+      "actualWidthIn": 5.5118,
       "standardLengthsFt": [
-        8,
-        10,
-        12,
-        16
+        7.87,
+        9.84,
+        11.81,
+        13.78,
+        15.75,
+        17.72,
+        19.69
       ],
       "sourceRef": "AS 1720.1 / AS 1684 Stress Grade F7 Seasoned Softwood (E = 7,900 MPa)",
       "notes": "Common Australian outdoor treated pine deck framing grade at Bunnings."
@@ -1110,17 +1119,146 @@
       "creepFactor1Yr": 1.25,
       "creepFactor5Yr": 1.52,
       "nominalSize": "140x45mm SG8 H3.2",
-      "actualThicknessIn": 1.772,
-      "actualWidthIn": 5.512,
+      "actualThicknessIn": 1.7717,
+      "actualWidthIn": 5.5118,
+      "standardLengthsFt": [
+        11.81,
+        13.78,
+        15.75,
+        17.72,
+        19.69,
+        23.62
+      ],
+      "sourceRef": "NZS 3603 / NZS 3604 Structural Grade SG8 (E = 8,000 MPa) H3.2 outdoor timber",
+      "notes": "New Zealand baseline framing grade; NZS 3604 requires min 190x45 mm joists when cantilevering balustrades."
+    },
+    {
+      "id": "uk-birch-ply-18mm",
+      "name": "UK 18 mm Hardwood / Birch Plywood (2440 x 1220 mm)",
+      "category": "sheet_good",
+      "moePsi": 1450000,
+      "moeMpa": 9997,
+      "densityLbPerFt3": 42.5,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "18mm x 1220mm x 2440mm (EN 636-2)",
+      "actualThicknessIn": 0.7087,
+      "actualWidthIn": 48.03,
+      "standardLengthsFt": [
+        4,
+        8.01
+      ],
+      "sourceRef": "BS EN 636-2 Structural / Joinery Birch Plywood (18 mm full metric thickness, 2440 x 1220 mm)",
+      "notes": "Standard UK merchant 18 mm birch-faced / multi-ply structural sheet (full 18.0 mm metric gauge, unlike 23/32 in US plywood)."
+    },
+    {
+      "id": "uk-c24-45x220-timber",
+      "name": "UK C24 Treated Carcassing 45x220 mm (47x225 Regularised)",
+      "category": "softwood_framing",
+      "moePsi": 1595415,
+      "moeMpa": 11000,
+      "densityLbPerFt3": 29,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "47x225mm (45x220mm finished, C24 UC3)",
+      "actualThicknessIn": 1.7717,
+      "actualWidthIn": 8.6614,
+      "standardLengthsFt": [
+        7.87,
+        9.84,
+        11.81,
+        13.78,
+        15.75,
+        17.72
+      ],
+      "sourceRef": "BS EN 338 C24 (E0,mean = 11,000 MPa) & TDUK Eurocode 5 Span Tables (1 July 2023)",
+      "notes": "Deep UK C24 regularised section for long-span roof rafters (up to 5.15 m @ 400 mm) and raised deck double beams (2.7 m clear span per TDCA Table 2)."
+    },
+    {
+      "id": "nz-sg10-treated-pine",
+      "name": "NZ SG10 H3.2 Treated Structural Pine (190x45 mm)",
+      "category": "softwood_framing",
+      "moePsi": 1450377,
+      "moeMpa": 10000,
+      "densityLbPerFt3": 31,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "190x45mm SG10 H3.2 Gauged Radiata Pine",
+      "actualThicknessIn": 1.7717,
+      "actualWidthIn": 7.4803,
+      "standardLengthsFt": [
+        11.81,
+        13.78,
+        15.75,
+        17.72,
+        19.69,
+        23.62
+      ],
+      "sourceRef": "NZS 3604:2011 / Northpine BRANZ Appraisal 986 — SG10 (E = 10,000 MPa, fb = 20 MPa)",
+      "notes": "Higher stiffness SG10 structural radiata pine for NZS 3604 cantilevered deck balustrades (min 190x45 mm per Table 7.2) and longer roof rafter spans (Table A10.1)."
+    },
+    {
+      "id": "nz-17mm-cd-ply",
+      "name": "NZ 17 mm CD Structural Radiata Plywood (2400 x 1200 mm)",
+      "category": "sheet_good",
+      "moePsi": 1522896,
+      "moeMpa": 10500,
+      "densityLbPerFt3": 36,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "17mm x 1200mm x 2400mm (AS/NZS 2269 F8/F11)",
+      "actualThicknessIn": 0.6693,
+      "actualWidthIn": 47.24,
+      "standardLengthsFt": [
+        7.87
+      ],
+      "sourceRef": "AS/NZS 2269 Structural Plywood (NZ Radiata Pine, 17 mm x 2400 x 1200 mm)",
+      "notes": "Standard New Zealand structural sheet panel in 2400 x 1200 mm metric module (also available H3.2 LOSP/CCA treated for exterior subfloors)."
+    },
+    {
+      "id": "ca-spf-38x184-pt",
+      "name": "Canada S-P-F No.2 Pressure-Treated 38x184 mm (2x8 Metric)",
+      "category": "softwood_framing",
+      "moePsi": 1377858,
+      "moeMpa": 9500,
+      "densityLbPerFt3": 28,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "38x184 mm (2x8 Metric, CSA O86 S-P-F No.2 Incised)",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 7.25,
       "standardLengthsFt": [
         8,
         10,
         12,
+        14,
+        16
+      ],
+      "sourceRef": "CSA O86-14 Table 6.3.1A (S-P-F No.2 E = 9,500 MPa, fb = 11.8 MPa) & CWC Deck Span Guide Table 3a",
+      "notes": "Minimum joist/rim depth required under Ontario Building Code SB-7 & CWC Note 2 wherever deck guards are installed (38x184 mm)."
+    },
+    {
+      "id": "ca-df-38x235-framing",
+      "name": "Canada Douglas Fir-Larch No.2 38x235 mm (2x10 Metric)",
+      "category": "softwood_framing",
+      "moePsi": 1595415,
+      "moeMpa": 11000,
+      "densityLbPerFt3": 33,
+      "creepFactor1Yr": 1.25,
+      "creepFactor5Yr": 1.5,
+      "nominalSize": "38x235 mm (2x10 Metric, CSA O86 DF-L No.2)",
+      "actualThicknessIn": 1.5,
+      "actualWidthIn": 9.25,
+      "standardLengthsFt": [
+        8,
+        10,
+        12,
+        14,
         16,
         20
       ],
-      "sourceRef": "NZS 3603 / NZS 3604 Structural Grade SG8 (E = 8,000 MPa) H3.2 outdoor timber",
-      "notes": "New Zealand baseline framing grade; NZS 3604 requires min 190x45 mm joists when cantilevering balustrades."
+      "sourceRef": "CSA O86-14 Table 6.3.1A (DF-L No.2 E = 11,000 MPa, fb = 10.0 MPa) & NBC 2020 Tables 9.23.4.2.-F/-G",
+      "notes": "Western Canadian structural framing grade commonly stocked in BC and Alberta for stair stringers (min 235 mm depth per NBC 9.8.9.4) and snow-zone roof rafters."
     }
   ]
 }
