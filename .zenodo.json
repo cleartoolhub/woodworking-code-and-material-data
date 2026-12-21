@@ -1,0 +1,40 @@
+{
+  "title": "Woodworking Building Codes, Deck Joist Spans, and Material Properties",
+  "upload_type": "dataset",
+  "description": "Verified residential building codes (5 countries, 66 jurisdictions), 3,894 deck joist span rows, and 61 lumber/sheet-goods mechanical properties (JSON + CSV).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "ClearToolHub Maintainers",
+      "affiliation": "ClearToolHub"
+    }
+  ],
+  "keywords": [
+    "woodworking",
+    "building-codes",
+    "deck-calculator",
+    "structural-engineering",
+    "open-data",
+    "dataset"
+  ],
+  "communities": [
+    {
+      "identifier": "cleartoolhub"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://cut.cleartoolhub.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cleartoolhub.com",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}

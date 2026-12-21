@@ -1,9 +1,9 @@
 {
   "name": "@cleartoolhub/woodworking-code-and-material-data",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "Verified residential building codes (US/CA/UK/AU/NZ), deck joist span tables, and lumber/sheet-goods MOE mechanics data powering CutBlueprint.",
+  "description": "Verified residential building codes (5 countries, 66 jurisdictions), 3,894 deck joist span rows, and 61 lumber/sheet-goods mechanical properties (JSON + CSV).",
   "homepage": "https://cut.cleartoolhub.com",
   "license": "CC-BY-4.0",
   "scripts": {

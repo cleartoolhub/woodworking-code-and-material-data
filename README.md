@@ -46,7 +46,7 @@ Verified, machine-readable engineering reference datasets covering **66 resident
 
 - **Solid Wood Mechanics:** USDA Forest Products Laboratory *Wood Handbook* (Tables 4-3a & 5-3a) and AWC NDS 2018/2024 Supplement Tables 4A/4B.
 - **Engineered Sheet Goods:** ANSI A208.1 (Particleboard), ANSI A208.2 (MDF), APA PS 1-19 (Structural Plywood), EN 636-2, BS EN 622-5, and AS/NZS 2269.
-- **Residential Codes:** ICC IRC 2021/2024 + 25 US State residential amendments, Ontario Building Code (OBC), BCBC 2024, NBC Alberta Edition, UK Approved Document K & BS EN 338, Australia NCC 2022 & AS 1684, and New Zealand NZBC D1 & NZS 3604.
+- **Residential Codes:** ICC IRC 2021/2024 + 52 US residential jurisdictions (50 states, DC & IRC baseline), 10 Canadian provincial codes (OBC/BCBC/ABC/QCC/NSBC/etc.), UK Approved Document K & BS EN 338, Australia NCC 2022 & AS 1684, and New Zealand NZBC D1 & NZS 3604.
 
 ## Quick Start
 
